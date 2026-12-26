@@ -1,0 +1,14 @@
+{
+  "_comment": "수동 선수 매칭 보정 파일. unmatched_report.json을 보고 필요한 항목만 추가하세요.",
+  "overrides": {
+    "__example_sofascore_to_understat": {
+      "enabled": false,
+      "source": "sofascore",
+      "source_id": "123456",
+      "source_key": "normalized_name|normalized_team",
+      "target_player_id": "us_9999",
+      "note": "예시 항목 (enabled: false 이므로 무시됨)"
+    }
+  },
+  "ignore": []
+}

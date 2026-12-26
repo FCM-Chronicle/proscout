@@ -1,0 +1,1896 @@
+[2026-12-26 22:30:33] INFO    | 수집 시작 | 리그=EPL (Premier League) | 시즌=2026/27 (경로:2026-27) | 출처=understat,sofascore,transfermarkt | refresh=False
+[2026-12-26 22:30:33] INFO    | [GET] https://understat.com/league/EPL/2026 (시도 1/4)
+[2026-12-26 22:30:33] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://understat.com/league/EPL/2026)
+[2026-12-26 22:30:33] DEBUG   | 랜덤 딜레이 대기: 1.99초
+[2026-12-26 22:30:35] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 1/4)
+[2026-12-26 22:30:35] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 22:30:35] ERROR   | Understat 선수 목록 추출 실패 (구조 변경 또는 시즌 미개시 가능)
+[2026-12-26 22:30:35] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 22:30:37] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/17/seasons (시도 1/4)
+[2026-12-26 22:30:37] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/17/seasons)
+[2026-12-26 22:30:37] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 22:30:37] DEBUG   | 랜덤 딜레이 대기: 2.72초
+[2026-12-26 22:30:40] INFO    | [GET] https://www.transfermarkt.com/premier-league/startseite/wettbewerb/GB1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 22:30:40] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.transfermarkt.com/premier-league/startseite/wettbewerb/GB1/plus/?saison_id=2026)
+[2026-12-26 22:30:40] ERROR   | Transfermarkt 리그 개요 페이지 조회 실패
+[2026-12-26 22:30:40] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 22:31:12] INFO    | 수집 시작 | 리그=EPL (Premier League) | 시즌=2026/27 (경로:2026-27) | 출처=understat,sofascore,transfermarkt | refresh=False
+[2026-12-26 22:31:12] INFO    | [GET] https://understat.com/league/EPL/2026 (시도 1/4)
+[2026-12-26 22:31:13] WARNING | Understat HTML 내 playersData 미발견 -> AJAX 폴백 시도
+[2026-12-26 22:31:13] DEBUG   | 랜덤 딜레이 대기: 3.48초
+[2026-12-26 22:31:17] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 1/4)
+[2026-12-26 22:31:17] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 22:31:17] DEBUG   | 재시도 백오프 대기: 2.68초 (attempt=1)
+[2026-12-26 22:31:20] DEBUG   | 랜덤 딜레이 대기: 2.42초
+[2026-12-26 22:31:22] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 2/4)
+[2026-12-26 22:31:22] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 22:31:22] DEBUG   | 재시도 백오프 대기: 4.50초 (attempt=2)
+[2026-12-26 22:31:27] DEBUG   | 랜덤 딜레이 대기: 1.72초
+[2026-12-26 22:31:29] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 3/4)
+[2026-12-26 22:31:29] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 22:31:29] DEBUG   | 재시도 백오프 대기: 8.80초 (attempt=3)
+[2026-12-26 22:31:38] DEBUG   | 랜덤 딜레이 대기: 1.89초
+[2026-12-26 22:31:40] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 4/4)
+[2026-12-26 22:31:40] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 22:31:40] ERROR   | 최종 요청 실패 (https://understat.com/getLeagueData/EPL/2026) | 원인: JSON 파싱 실패: Expecting value: line 1 column 1 (char 0)
+[2026-12-26 22:31:40] ERROR   | Understat 선수 목록 추출 실패 (구조 변경 또는 시즌 미개시 가능)
+[2026-12-26 22:31:40] DEBUG   | 랜덤 딜레이 대기: 1.65초
+[2026-12-26 22:31:42] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/17/seasons (시도 1/4)
+[2026-12-26 22:31:42] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/17/seasons)
+[2026-12-26 22:31:42] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 22:31:42] DEBUG   | 랜덤 딜레이 대기: 2.38초
+[2026-12-26 22:31:44] INFO    | [GET] https://www.transfermarkt.com/premier-league/startseite/wettbewerb/GB1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 22:31:45] DEBUG   | 랜덤 딜레이 대기: 2.36초
+[2026-12-26 22:31:48] INFO    | [GET] https://www.transfermarkt.com/manchester-city/kader/verein/281/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:31:48] INFO    | [1/20] Transfermarkt Manchester City: 누적 26명
+[2026-12-26 22:31:48] DEBUG   | 랜덤 딜레이 대기: 2.36초
+[2026-12-26 22:31:51] INFO    | [GET] https://www.transfermarkt.com/fc-arsenal/kader/verein/11/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:31:51] INFO    | [2/20] Transfermarkt Arsenal FC: 누적 50명
+[2026-12-26 22:31:51] DEBUG   | 랜덤 딜레이 대기: 1.79초
+[2026-12-26 22:31:53] INFO    | [GET] https://www.transfermarkt.com/fc-liverpool/kader/verein/31/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:31:54] INFO    | [3/20] Transfermarkt Liverpool FC: 누적 81명
+[2026-12-26 22:31:54] DEBUG   | 랜덤 딜레이 대기: 2.31초
+[2026-12-26 22:31:56] INFO    | [GET] https://www.transfermarkt.com/fc-chelsea/kader/verein/631/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:31:56] INFO    | [4/20] Transfermarkt Chelsea FC: 누적 109명
+[2026-12-26 22:31:56] DEBUG   | 랜덤 딜레이 대기: 2.86초
+[2026-12-26 22:31:59] INFO    | [GET] https://www.transfermarkt.com/tottenham-hotspur/kader/verein/148/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:00] INFO    | [5/20] Transfermarkt Tottenham Hotspur: 누적 138명
+[2026-12-26 22:32:00] DEBUG   | 랜덤 딜레이 대기: 2.36초
+[2026-12-26 22:32:02] INFO    | [GET] https://www.transfermarkt.com/manchester-united/kader/verein/985/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:03] INFO    | [6/20] Transfermarkt Manchester United: 누적 167명
+[2026-12-26 22:32:03] DEBUG   | 랜덤 딜레이 대기: 1.63초
+[2026-12-26 22:32:04] INFO    | [GET] https://www.transfermarkt.com/brighton-amp-hove-albion/kader/verein/1237/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:05] INFO    | [7/20] Transfermarkt Brighton & Hove Albion: 누적 197명
+[2026-12-26 22:32:05] DEBUG   | 랜덤 딜레이 대기: 2.21초
+[2026-12-26 22:32:08] INFO    | [GET] https://www.transfermarkt.com/afc-bournemouth/kader/verein/989/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:08] INFO    | [8/20] Transfermarkt AFC Bournemouth: 누적 225명
+[2026-12-26 22:32:08] DEBUG   | 랜덤 딜레이 대기: 3.18초
+[2026-12-26 22:32:12] INFO    | [GET] https://www.transfermarkt.com/newcastle-united/kader/verein/762/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:12] INFO    | [9/20] Transfermarkt Newcastle United: 누적 250명
+[2026-12-26 22:32:12] DEBUG   | 랜덤 딜레이 대기: 1.85초
+[2026-12-26 22:32:14] INFO    | [GET] https://www.transfermarkt.com/aston-villa/kader/verein/405/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:14] INFO    | [10/20] Transfermarkt Aston Villa: 누적 278명
+[2026-12-26 22:32:14] DEBUG   | 랜덤 딜레이 대기: 3.07초
+[2026-12-26 22:32:18] INFO    | [GET] https://www.transfermarkt.com/fc-brentford/kader/verein/1148/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:18] INFO    | [11/20] Transfermarkt Brentford FC: 누적 307명
+[2026-12-26 22:32:18] DEBUG   | 랜덤 딜레이 대기: 2.54초
+[2026-12-26 22:32:21] INFO    | [GET] https://www.transfermarkt.com/nottingham-forest/kader/verein/703/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:21] INFO    | [12/20] Transfermarkt Nottingham Forest: 누적 331명
+[2026-12-26 22:32:21] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 22:32:23] INFO    | [GET] https://www.transfermarkt.com/crystal-palace/kader/verein/873/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:24] INFO    | [13/20] Transfermarkt Crystal Palace: 누적 359명
+[2026-12-26 22:32:24] DEBUG   | 랜덤 딜레이 대기: 3.39초
+[2026-12-26 22:32:28] INFO    | [GET] https://www.transfermarkt.com/leeds-united/kader/verein/399/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:28] INFO    | [14/20] Transfermarkt Leeds United: 누적 383명
+[2026-12-26 22:32:28] DEBUG   | 랜덤 딜레이 대기: 3.44초
+[2026-12-26 22:32:32] INFO    | [GET] https://www.transfermarkt.com/afc-sunderland/kader/verein/289/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:32] INFO    | [15/20] Transfermarkt Sunderland AFC: 누적 412명
+[2026-12-26 22:32:32] DEBUG   | 랜덤 딜레이 대기: 1.97초
+[2026-12-26 22:32:34] INFO    | [GET] https://www.transfermarkt.com/fc-everton/kader/verein/29/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:34] INFO    | [16/20] Transfermarkt Everton FC: 누적 434명
+[2026-12-26 22:32:34] DEBUG   | 랜덤 딜레이 대기: 3.17초
+[2026-12-26 22:32:38] INFO    | [GET] https://www.transfermarkt.com/fc-fulham/kader/verein/931/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:38] INFO    | [17/20] Transfermarkt Fulham FC: 누적 460명
+[2026-12-26 22:32:38] DEBUG   | 랜덤 딜레이 대기: 1.72초
+[2026-12-26 22:32:40] INFO    | [GET] https://www.transfermarkt.com/ipswich-town/kader/verein/677/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:40] INFO    | [18/20] Transfermarkt Ipswich Town: 누적 488명
+[2026-12-26 22:32:40] DEBUG   | 랜덤 딜레이 대기: 1.55초
+[2026-12-26 22:32:42] INFO    | [GET] https://www.transfermarkt.com/coventry-city/kader/verein/990/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:42] INFO    | [19/20] Transfermarkt Coventry City: 누적 517명
+[2026-12-26 22:32:42] DEBUG   | 랜덤 딜레이 대기: 2.76초
+[2026-12-26 22:32:45] INFO    | [GET] https://www.transfermarkt.com/hull-city/kader/verein/3008/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:32:46] INFO    | [20/20] Transfermarkt Hull City: 누적 550명
+[2026-12-26 22:32:46] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 22:33:46] INFO    | 수집 시작 | 리그=EPL (Premier League) | 시즌=2026/27 (경로:2026-27) | 출처=fotmob | refresh=False
+[2026-12-26 22:33:46] INFO    | [GET] https://www.fotmob.com/api/data/leagues (시도 1/4)
+[2026-12-26 22:33:47] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.fotmob.com/api/data/leagues)
+[2026-12-26 22:33:47] ERROR   | FotMob 리그 정보 조회 실패
+[2026-12-26 22:33:47] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 22:33:53] INFO    | 수집 시작 | 리그=EPL (Premier League) | 시즌=2026/27 (경로:2026-27) | 출처=transfermarkt | refresh=False
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\league_overview.json
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_281.json
+[2026-12-26 22:33:53] INFO    | [1/20] Transfermarkt Manchester City: 누적 26명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_11.json
+[2026-12-26 22:33:53] INFO    | [2/20] Transfermarkt Arsenal FC: 누적 50명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_31.json
+[2026-12-26 22:33:53] INFO    | [3/20] Transfermarkt Liverpool FC: 누적 81명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_631.json
+[2026-12-26 22:33:53] INFO    | [4/20] Transfermarkt Chelsea FC: 누적 109명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_148.json
+[2026-12-26 22:33:53] INFO    | [5/20] Transfermarkt Tottenham Hotspur: 누적 138명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_985.json
+[2026-12-26 22:33:53] INFO    | [6/20] Transfermarkt Manchester United: 누적 167명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1237.json
+[2026-12-26 22:33:53] INFO    | [7/20] Transfermarkt Brighton & Hove Albion: 누적 197명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_989.json
+[2026-12-26 22:33:53] INFO    | [8/20] Transfermarkt AFC Bournemouth: 누적 225명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_762.json
+[2026-12-26 22:33:53] INFO    | [9/20] Transfermarkt Newcastle United: 누적 250명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_405.json
+[2026-12-26 22:33:53] INFO    | [10/20] Transfermarkt Aston Villa: 누적 278명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1148.json
+[2026-12-26 22:33:53] INFO    | [11/20] Transfermarkt Brentford FC: 누적 307명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_703.json
+[2026-12-26 22:33:53] INFO    | [12/20] Transfermarkt Nottingham Forest: 누적 331명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_873.json
+[2026-12-26 22:33:53] INFO    | [13/20] Transfermarkt Crystal Palace: 누적 359명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_399.json
+[2026-12-26 22:33:53] INFO    | [14/20] Transfermarkt Leeds United: 누적 383명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_289.json
+[2026-12-26 22:33:53] INFO    | [15/20] Transfermarkt Sunderland AFC: 누적 412명
+[2026-12-26 22:33:53] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_29.json
+[2026-12-26 22:33:53] INFO    | [16/20] Transfermarkt Everton FC: 누적 434명
+[2026-12-26 22:33:54] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_931.json
+[2026-12-26 22:33:54] INFO    | [17/20] Transfermarkt Fulham FC: 누적 460명
+[2026-12-26 22:33:54] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_677.json
+[2026-12-26 22:33:54] INFO    | [18/20] Transfermarkt Ipswich Town: 누적 488명
+[2026-12-26 22:33:54] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_990.json
+[2026-12-26 22:33:54] INFO    | [19/20] Transfermarkt Coventry City: 누적 517명
+[2026-12-26 22:33:54] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_3008.json
+[2026-12-26 22:33:54] INFO    | [20/20] Transfermarkt Hull City: 누적 550명
+[2026-12-26 22:33:54] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 22:51:24] INFO    | 수집 시작 | 리그=EPL | 시즌=2026/27 (경로:2026-27) | 출처=transfermarkt | refresh=False
+[2026-12-26 22:51:24] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\league_overview.json
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_281.json
+[2026-12-26 22:51:25] INFO    | [1/20] Transfermarkt EPL Manchester City: 누적 26명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_11.json
+[2026-12-26 22:51:25] INFO    | [2/20] Transfermarkt EPL Arsenal FC: 누적 50명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_31.json
+[2026-12-26 22:51:25] INFO    | [3/20] Transfermarkt EPL Liverpool FC: 누적 81명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_631.json
+[2026-12-26 22:51:25] INFO    | [4/20] Transfermarkt EPL Chelsea FC: 누적 109명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_148.json
+[2026-12-26 22:51:25] INFO    | [5/20] Transfermarkt EPL Tottenham Hotspur: 누적 138명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_985.json
+[2026-12-26 22:51:25] INFO    | [6/20] Transfermarkt EPL Manchester United: 누적 167명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1237.json
+[2026-12-26 22:51:25] INFO    | [7/20] Transfermarkt EPL Brighton & Hove Albion: 누적 197명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_989.json
+[2026-12-26 22:51:25] INFO    | [8/20] Transfermarkt EPL AFC Bournemouth: 누적 225명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_762.json
+[2026-12-26 22:51:25] INFO    | [9/20] Transfermarkt EPL Newcastle United: 누적 250명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_405.json
+[2026-12-26 22:51:25] INFO    | [10/20] Transfermarkt EPL Aston Villa: 누적 278명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1148.json
+[2026-12-26 22:51:25] INFO    | [11/20] Transfermarkt EPL Brentford FC: 누적 307명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_703.json
+[2026-12-26 22:51:25] INFO    | [12/20] Transfermarkt EPL Nottingham Forest: 누적 331명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_873.json
+[2026-12-26 22:51:25] INFO    | [13/20] Transfermarkt EPL Crystal Palace: 누적 359명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_399.json
+[2026-12-26 22:51:25] INFO    | [14/20] Transfermarkt EPL Leeds United: 누적 383명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_289.json
+[2026-12-26 22:51:25] INFO    | [15/20] Transfermarkt EPL Sunderland AFC: 누적 412명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_29.json
+[2026-12-26 22:51:25] INFO    | [16/20] Transfermarkt EPL Everton FC: 누적 434명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_931.json
+[2026-12-26 22:51:25] INFO    | [17/20] Transfermarkt EPL Fulham FC: 누적 460명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_677.json
+[2026-12-26 22:51:25] INFO    | [18/20] Transfermarkt EPL Ipswich Town: 누적 488명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_990.json
+[2026-12-26 22:51:25] INFO    | [19/20] Transfermarkt EPL Coventry City: 누적 517명
+[2026-12-26 22:51:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_3008.json
+[2026-12-26 22:51:25] INFO    | [20/20] Transfermarkt EPL Hull City: 누적 550명
+[2026-12-26 22:51:25] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:51:26] DEBUG   | 랜덤 딜레이 대기: 1.53초
+[2026-12-26 22:51:27] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 22:51:27] DEBUG   | 랜덤 딜레이 대기: 2.56초
+[2026-12-26 22:51:30] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 22:51:30] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 22:51:33] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 22:51:34] DEBUG   | 랜덤 딜레이 대기: 2.99초
+[2026-12-26 22:51:37] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 22:51:37] DEBUG   | 랜덤 딜레이 대기: 2.50초
+[2026-12-26 22:51:40] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 22:51:40] DEBUG   | 랜덤 딜레이 대기: 2.56초
+[2026-12-26 22:51:42] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 22:51:43] DEBUG   | 랜덤 딜레이 대기: 1.69초
+[2026-12-26 22:51:45] INFO    | [GET] https://www.transfermarkt.com/premier-league/torschuetzenliste/wettbewerb/GB1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 22:51:45] INFO    | Transfermarkt EPL [stats_scorers]: 194건 파싱 -> 193명 결합
+[2026-12-26 22:51:45] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 22:51:47] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:51:48] DEBUG   | 랜덤 딜레이 대기: 3.47초
+[2026-12-26 22:51:51] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 22:51:52] DEBUG   | 랜덤 딜레이 대기: 3.50초
+[2026-12-26 22:51:55] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 22:51:55] DEBUG   | 랜덤 딜레이 대기: 3.43초
+[2026-12-26 22:51:59] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 22:51:59] DEBUG   | 랜덤 딜레이 대기: 2.02초
+[2026-12-26 22:52:01] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 22:52:02] DEBUG   | 랜덤 딜레이 대기: 2.02초
+[2026-12-26 22:52:04] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 22:52:04] DEBUG   | 랜덤 딜레이 대기: 2.68초
+[2026-12-26 22:52:07] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 22:52:07] DEBUG   | 랜덤 딜레이 대기: 3.05초
+[2026-12-26 22:52:10] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 22:52:10] DEBUG   | 랜덤 딜레이 대기: 3.01초
+[2026-12-26 22:52:13] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 22:52:14] DEBUG   | 랜덤 딜레이 대기: 2.68초
+[2026-12-26 22:52:17] INFO    | [GET] https://www.transfermarkt.com/premier-league/scorerliste/wettbewerb/GB1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 22:52:17] INFO    | Transfermarkt EPL [stats_ga]: 250건 파싱 -> 248명 결합
+[2026-12-26 22:52:17] DEBUG   | 랜덤 딜레이 대기: 1.75초
+[2026-12-26 22:52:19] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:52:19] DEBUG   | 랜덤 딜레이 대기: 2.19초
+[2026-12-26 22:52:21] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 22:52:22] DEBUG   | 랜덤 딜레이 대기: 2.71초
+[2026-12-26 22:52:24] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 22:52:25] DEBUG   | 랜덤 딜레이 대기: 3.44초
+[2026-12-26 22:52:28] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 22:52:28] DEBUG   | 랜덤 딜레이 대기: 2.19초
+[2026-12-26 22:52:31] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 22:52:32] DEBUG   | 랜덤 딜레이 대기: 1.89초
+[2026-12-26 22:52:33] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 22:52:34] DEBUG   | 랜덤 딜레이 대기: 2.30초
+[2026-12-26 22:52:36] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 22:52:37] DEBUG   | 랜덤 딜레이 대기: 3.14초
+[2026-12-26 22:52:40] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 22:52:40] DEBUG   | 랜덤 딜레이 대기: 1.95초
+[2026-12-26 22:52:42] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 22:52:42] DEBUG   | 랜덤 딜레이 대기: 3.47초
+[2026-12-26 22:52:46] INFO    | [GET] https://www.transfermarkt.com/premier-league/suenderkartei/wettbewerb/GB1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 22:52:46] INFO    | Transfermarkt EPL [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 22:52:46] DEBUG   | 랜덤 딜레이 대기: 2.18초
+[2026-12-26 22:52:48] INFO    | [GET] https://www.transfermarkt.com/premier-league/weisseweste/wettbewerb/GB1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 22:52:49] DEBUG   | 랜덤 딜레이 대기: 1.64초
+[2026-12-26 22:52:51] INFO    | [GET] https://www.transfermarkt.com/premier-league/weisseweste/wettbewerb/GB1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 22:52:51] INFO    | Transfermarkt EPL [stats_gk]: 27건 파싱 -> 26명 결합
+[2026-12-26 22:52:51] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 23:16:44] INFO    | 수집 시작 | 리그=EPL,LA_LIGA,BUNDESLIGA,SERIE_A,LIGUE_1 | 시즌=2026/27 (경로:2026-27) | 출처=transfermarkt | refresh=False
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\league_overview.json
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_281.json
+[2026-12-26 23:16:44] INFO    | [1/20] Transfermarkt EPL Manchester City: 누적 26명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_11.json
+[2026-12-26 23:16:44] INFO    | [2/20] Transfermarkt EPL Arsenal FC: 누적 50명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_31.json
+[2026-12-26 23:16:44] INFO    | [3/20] Transfermarkt EPL Liverpool FC: 누적 81명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_631.json
+[2026-12-26 23:16:44] INFO    | [4/20] Transfermarkt EPL Chelsea FC: 누적 109명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_148.json
+[2026-12-26 23:16:44] INFO    | [5/20] Transfermarkt EPL Tottenham Hotspur: 누적 138명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_985.json
+[2026-12-26 23:16:44] INFO    | [6/20] Transfermarkt EPL Manchester United: 누적 167명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1237.json
+[2026-12-26 23:16:44] INFO    | [7/20] Transfermarkt EPL Brighton & Hove Albion: 누적 197명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_989.json
+[2026-12-26 23:16:44] INFO    | [8/20] Transfermarkt EPL AFC Bournemouth: 누적 225명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_762.json
+[2026-12-26 23:16:44] INFO    | [9/20] Transfermarkt EPL Newcastle United: 누적 250명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_405.json
+[2026-12-26 23:16:44] INFO    | [10/20] Transfermarkt EPL Aston Villa: 누적 278명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1148.json
+[2026-12-26 23:16:44] INFO    | [11/20] Transfermarkt EPL Brentford FC: 누적 307명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_703.json
+[2026-12-26 23:16:44] INFO    | [12/20] Transfermarkt EPL Nottingham Forest: 누적 331명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_873.json
+[2026-12-26 23:16:44] INFO    | [13/20] Transfermarkt EPL Crystal Palace: 누적 359명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_399.json
+[2026-12-26 23:16:44] INFO    | [14/20] Transfermarkt EPL Leeds United: 누적 383명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_289.json
+[2026-12-26 23:16:44] INFO    | [15/20] Transfermarkt EPL Sunderland AFC: 누적 412명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_29.json
+[2026-12-26 23:16:44] INFO    | [16/20] Transfermarkt EPL Everton FC: 누적 434명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_931.json
+[2026-12-26 23:16:44] INFO    | [17/20] Transfermarkt EPL Fulham FC: 누적 460명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_677.json
+[2026-12-26 23:16:44] INFO    | [18/20] Transfermarkt EPL Ipswich Town: 누적 488명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_990.json
+[2026-12-26 23:16:44] INFO    | [19/20] Transfermarkt EPL Coventry City: 누적 517명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_3008.json
+[2026-12-26 23:16:44] INFO    | [20/20] Transfermarkt EPL Hull City: 누적 550명
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:16:44] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:16:45] INFO    | Transfermarkt EPL [stats_scorers]: 194건 파싱 -> 193명 결합
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:16:45] INFO    | Transfermarkt EPL [stats_ga]: 250건 파싱 -> 248명 결합
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:16:45] INFO    | Transfermarkt EPL [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:16:45] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:16:45] INFO    | Transfermarkt EPL [stats_gk]: 27건 파싱 -> 26명 결합
+[2026-12-26 23:16:45] INFO    | [GET] https://www.transfermarkt.com/laliga/startseite/wettbewerb/ES1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:16:46] DEBUG   | 랜덤 딜레이 대기: 2.43초
+[2026-12-26 23:16:48] INFO    | [GET] https://www.transfermarkt.com/real-madrid/kader/verein/418/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:16:48] INFO    | [1/20] Transfermarkt LA_LIGA Real Madrid: 누적 26명
+[2026-12-26 23:16:48] DEBUG   | 랜덤 딜레이 대기: 2.31초
+[2026-12-26 23:16:51] INFO    | [GET] https://www.transfermarkt.com/fc-barcelona/kader/verein/131/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:16:51] INFO    | [2/20] Transfermarkt LA_LIGA FC Barcelona: 누적 53명
+[2026-12-26 23:16:51] DEBUG   | 랜덤 딜레이 대기: 3.18초
+[2026-12-26 23:16:54] INFO    | [GET] https://www.transfermarkt.com/atletico-madrid/kader/verein/13/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:16:55] INFO    | [3/20] Transfermarkt LA_LIGA Atlético de Madrid: 누적 78명
+[2026-12-26 23:16:55] DEBUG   | 랜덤 딜레이 대기: 2.35초
+[2026-12-26 23:16:57] INFO    | [GET] https://www.transfermarkt.com/fc-villarreal/kader/verein/1050/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:16:57] INFO    | [4/20] Transfermarkt LA_LIGA Villarreal CF: 누적 103명
+[2026-12-26 23:16:57] DEBUG   | 랜덤 딜레이 대기: 2.68초
+[2026-12-26 23:17:00] INFO    | [GET] https://www.transfermarkt.com/real-sociedad-san-sebastian/kader/verein/681/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:01] INFO    | [5/20] Transfermarkt LA_LIGA Real Sociedad: 누적 129명
+[2026-12-26 23:17:01] DEBUG   | 랜덤 딜레이 대기: 3.05초
+[2026-12-26 23:17:04] INFO    | [GET] https://www.transfermarkt.com/real-betis-sevilla/kader/verein/150/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:04] INFO    | [6/20] Transfermarkt LA_LIGA Real Betis Balompié: 누적 155명
+[2026-12-26 23:17:04] DEBUG   | 랜덤 딜레이 대기: 3.27초
+[2026-12-26 23:17:07] INFO    | [GET] https://www.transfermarkt.com/athletic-bilbao/kader/verein/621/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:08] INFO    | [7/20] Transfermarkt LA_LIGA Athletic Bilbao: 누적 182명
+[2026-12-26 23:17:08] DEBUG   | 랜덤 딜레이 대기: 2.84초
+[2026-12-26 23:17:10] INFO    | [GET] https://www.transfermarkt.com/celta-vigo/kader/verein/940/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:11] INFO    | [8/20] Transfermarkt LA_LIGA Celta de Vigo: 누적 208명
+[2026-12-26 23:17:11] DEBUG   | 랜덤 딜레이 대기: 1.93초
+[2026-12-26 23:17:13] INFO    | [GET] https://www.transfermarkt.com/fc-sevilla/kader/verein/368/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:13] INFO    | [9/20] Transfermarkt LA_LIGA Sevilla FC: 누적 234명
+[2026-12-26 23:17:13] DEBUG   | 랜덤 딜레이 대기: 1.87초
+[2026-12-26 23:17:15] INFO    | [GET] https://www.transfermarkt.com/espanyol-barcelona/kader/verein/714/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:16] INFO    | [10/20] Transfermarkt LA_LIGA RCD Espanyol Barcelona: 누적 260명
+[2026-12-26 23:17:16] DEBUG   | 랜덤 딜레이 대기: 2.96초
+[2026-12-26 23:17:18] INFO    | [GET] https://www.transfermarkt.com/fc-valencia/kader/verein/1049/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:19] INFO    | [11/20] Transfermarkt LA_LIGA Valencia CF: 누적 290명
+[2026-12-26 23:17:19] DEBUG   | 랜덤 딜레이 대기: 3.27초
+[2026-12-26 23:17:22] INFO    | [GET] https://www.transfermarkt.com/deportivo-la-coruna/kader/verein/897/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:23] INFO    | [12/20] Transfermarkt LA_LIGA Deportivo A Coruña: 누적 317명
+[2026-12-26 23:17:23] DEBUG   | 랜덤 딜레이 대기: 1.77초
+[2026-12-26 23:17:24] INFO    | [GET] https://www.transfermarkt.com/racing-santander/kader/verein/630/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:25] INFO    | [13/20] Transfermarkt LA_LIGA Racing Santander: 누적 341명
+[2026-12-26 23:17:25] DEBUG   | 랜덤 딜레이 대기: 2.80초
+[2026-12-26 23:17:28] INFO    | [GET] https://www.transfermarkt.com/ud-levante/kader/verein/3368/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:28] INFO    | [14/20] Transfermarkt LA_LIGA Levante UD: 누적 365명
+[2026-12-26 23:17:28] DEBUG   | 랜덤 딜레이 대기: 2.03초
+[2026-12-26 23:17:30] INFO    | [GET] https://www.transfermarkt.com/rayo-vallecano/kader/verein/367/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:31] INFO    | [15/20] Transfermarkt LA_LIGA Rayo Vallecano: 누적 392명
+[2026-12-26 23:17:31] DEBUG   | 랜덤 딜레이 대기: 3.06초
+[2026-12-26 23:17:34] INFO    | [GET] https://www.transfermarkt.com/fc-getafe/kader/verein/3709/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:35] INFO    | [16/20] Transfermarkt LA_LIGA Getafe CF: 누적 417명
+[2026-12-26 23:17:35] DEBUG   | 랜덤 딜레이 대기: 2.28초
+[2026-12-26 23:17:37] INFO    | [GET] https://www.transfermarkt.com/fc-elche/kader/verein/1531/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:37] INFO    | [17/20] Transfermarkt LA_LIGA Elche CF: 누적 445명
+[2026-12-26 23:17:37] DEBUG   | 랜덤 딜레이 대기: 1.88초
+[2026-12-26 23:17:39] INFO    | [GET] https://www.transfermarkt.com/deportivo-alaves/kader/verein/1108/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:40] INFO    | [18/20] Transfermarkt LA_LIGA Deportivo Alavés: 누적 470명
+[2026-12-26 23:17:40] DEBUG   | 랜덤 딜레이 대기: 2.33초
+[2026-12-26 23:17:42] INFO    | [GET] https://www.transfermarkt.com/ca-osasuna/kader/verein/331/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:42] INFO    | [19/20] Transfermarkt LA_LIGA CA Osasuna: 누적 495명
+[2026-12-26 23:17:42] DEBUG   | 랜덤 딜레이 대기: 1.67초
+[2026-12-26 23:17:44] INFO    | [GET] https://www.transfermarkt.com/fc-malaga/kader/verein/1084/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:44] INFO    | [20/20] Transfermarkt LA_LIGA Málaga CF: 누적 523명
+[2026-12-26 23:17:44] DEBUG   | 랜덤 딜레이 대기: 1.90초
+[2026-12-26 23:17:46] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:17:47] DEBUG   | 랜덤 딜레이 대기: 1.72초
+[2026-12-26 23:17:48] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:17:49] DEBUG   | 랜덤 딜레이 대기: 2.13초
+[2026-12-26 23:17:51] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:17:52] DEBUG   | 랜덤 딜레이 대기: 2.42초
+[2026-12-26 23:17:54] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:17:54] DEBUG   | 랜덤 딜레이 대기: 3.36초
+[2026-12-26 23:17:58] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:17:58] DEBUG   | 랜덤 딜레이 대기: 2.04초
+[2026-12-26 23:18:00] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:18:01] DEBUG   | 랜덤 딜레이 대기: 3.10초
+[2026-12-26 23:18:04] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:18:04] DEBUG   | 랜덤 딜레이 대기: 3.19초
+[2026-12-26 23:18:07] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:18:08] DEBUG   | 랜덤 딜레이 대기: 2.28초
+[2026-12-26 23:18:10] INFO    | [GET] https://www.transfermarkt.com/laliga/torschuetzenliste/wettbewerb/ES1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:18:10] INFO    | Transfermarkt LA_LIGA [stats_scorers]: 202건 파싱 -> 198명 결합
+[2026-12-26 23:18:10] DEBUG   | 랜덤 딜레이 대기: 2.26초
+[2026-12-26 23:18:12] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:18:13] DEBUG   | 랜덤 딜레이 대기: 3.02초
+[2026-12-26 23:18:16] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:18:17] DEBUG   | 랜덤 딜레이 대기: 3.49초
+[2026-12-26 23:18:20] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:18:20] DEBUG   | 랜덤 딜레이 대기: 2.05초
+[2026-12-26 23:18:22] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:18:23] DEBUG   | 랜덤 딜레이 대기: 1.94초
+[2026-12-26 23:18:25] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:18:25] DEBUG   | 랜덤 딜레이 대기: 2.63초
+[2026-12-26 23:18:28] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:18:28] DEBUG   | 랜덤 딜레이 대기: 2.96초
+[2026-12-26 23:18:31] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:18:32] DEBUG   | 랜덤 딜레이 대기: 2.61초
+[2026-12-26 23:18:34] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:18:35] DEBUG   | 랜덤 딜레이 대기: 2.59초
+[2026-12-26 23:18:37] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:18:38] DEBUG   | 랜덤 딜레이 대기: 3.36초
+[2026-12-26 23:18:41] INFO    | [GET] https://www.transfermarkt.com/laliga/scorerliste/wettbewerb/ES1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:18:42] INFO    | Transfermarkt LA_LIGA [stats_ga]: 250건 파싱 -> 246명 결합
+[2026-12-26 23:18:42] DEBUG   | 랜덤 딜레이 대기: 3.13초
+[2026-12-26 23:18:45] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:18:46] DEBUG   | 랜덤 딜레이 대기: 2.31초
+[2026-12-26 23:18:48] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:18:49] DEBUG   | 랜덤 딜레이 대기: 2.96초
+[2026-12-26 23:18:52] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:18:52] DEBUG   | 랜덤 딜레이 대기: 2.07초
+[2026-12-26 23:18:54] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:18:55] DEBUG   | 랜덤 딜레이 대기: 3.40초
+[2026-12-26 23:18:58] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:18:59] DEBUG   | 랜덤 딜레이 대기: 2.25초
+[2026-12-26 23:19:01] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:19:01] DEBUG   | 랜덤 딜레이 대기: 1.63초
+[2026-12-26 23:19:03] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:19:03] DEBUG   | 랜덤 딜레이 대기: 2.56초
+[2026-12-26 23:19:06] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:19:06] DEBUG   | 랜덤 딜레이 대기: 3.33초
+[2026-12-26 23:19:09] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:19:10] DEBUG   | 랜덤 딜레이 대기: 3.33초
+[2026-12-26 23:19:13] INFO    | [GET] https://www.transfermarkt.com/laliga/suenderkartei/wettbewerb/ES1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:19:14] INFO    | Transfermarkt LA_LIGA [stats_cards]: 250건 파싱 -> 250명 결합
+[2026-12-26 23:19:14] DEBUG   | 랜덤 딜레이 대기: 1.63초
+[2026-12-26 23:19:16] INFO    | [GET] https://www.transfermarkt.com/laliga/weisseweste/wettbewerb/ES1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:16] DEBUG   | 랜덤 딜레이 대기: 2.92초
+[2026-12-26 23:19:19] INFO    | [GET] https://www.transfermarkt.com/laliga/weisseweste/wettbewerb/ES1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:19:20] INFO    | Transfermarkt LA_LIGA [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:19:20] DEBUG   | 랜덤 딜레이 대기: 3.45초
+[2026-12-26 23:19:23] INFO    | [GET] https://www.transfermarkt.com/bundesliga/startseite/wettbewerb/L1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:19:24] DEBUG   | 랜덤 딜레이 대기: 2.59초
+[2026-12-26 23:19:27] INFO    | [GET] https://www.transfermarkt.com/fc-bayern-munchen/kader/verein/27/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:27] INFO    | [1/18] Transfermarkt BUNDESLIGA FC Bayern Munich: 누적 26명
+[2026-12-26 23:19:27] DEBUG   | 랜덤 딜레이 대기: 2.66초
+[2026-12-26 23:19:30] INFO    | [GET] https://www.transfermarkt.com/borussia-dortmund/kader/verein/16/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:30] INFO    | [2/18] Transfermarkt BUNDESLIGA Borussia Dortmund: 누적 56명
+[2026-12-26 23:19:30] DEBUG   | 랜덤 딜레이 대기: 2.44초
+[2026-12-26 23:19:33] INFO    | [GET] https://www.transfermarkt.com/rasenballsport-leipzig/kader/verein/23826/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:33] INFO    | [3/18] Transfermarkt BUNDESLIGA RB Leipzig: 누적 85명
+[2026-12-26 23:19:33] DEBUG   | 랜덤 딜레이 대기: 2.31초
+[2026-12-26 23:19:36] INFO    | [GET] https://www.transfermarkt.com/bayer-04-leverkusen/kader/verein/15/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:36] INFO    | [4/18] Transfermarkt BUNDESLIGA Bayer 04 Leverkusen: 누적 113명
+[2026-12-26 23:19:36] DEBUG   | 랜덤 딜레이 대기: 2.81초
+[2026-12-26 23:19:39] INFO    | [GET] https://www.transfermarkt.com/vfb-stuttgart/kader/verein/79/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:40] INFO    | [5/18] Transfermarkt BUNDESLIGA VfB Stuttgart: 누적 143명
+[2026-12-26 23:19:40] DEBUG   | 랜덤 딜레이 대기: 2.19초
+[2026-12-26 23:19:42] INFO    | [GET] https://www.transfermarkt.com/eintracht-frankfurt/kader/verein/24/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:42] INFO    | [6/18] Transfermarkt BUNDESLIGA Eintracht Frankfurt: 누적 170명
+[2026-12-26 23:19:42] DEBUG   | 랜덤 딜레이 대기: 3.00초
+[2026-12-26 23:19:45] INFO    | [GET] https://www.transfermarkt.com/tsg-1899-hoffenheim/kader/verein/533/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:46] INFO    | [7/18] Transfermarkt BUNDESLIGA TSG 1899 Hoffenheim: 누적 197명
+[2026-12-26 23:19:46] DEBUG   | 랜덤 딜레이 대기: 2.94초
+[2026-12-26 23:19:49] INFO    | [GET] https://www.transfermarkt.com/sc-freiburg/kader/verein/60/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:50] INFO    | [8/18] Transfermarkt BUNDESLIGA SC Freiburg: 누적 224명
+[2026-12-26 23:19:50] DEBUG   | 랜덤 딜레이 대기: 3.06초
+[2026-12-26 23:19:53] INFO    | [GET] https://www.transfermarkt.com/fc-augsburg/kader/verein/167/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:53] INFO    | [9/18] Transfermarkt BUNDESLIGA FC Augsburg: 누적 252명
+[2026-12-26 23:19:53] DEBUG   | 랜덤 딜레이 대기: 2.62초
+[2026-12-26 23:19:56] INFO    | [GET] https://www.transfermarkt.com/1-fc-koln/kader/verein/3/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:19:56] INFO    | [10/18] Transfermarkt BUNDESLIGA 1.FC Köln: 누적 281명
+[2026-12-26 23:19:56] DEBUG   | 랜덤 딜레이 대기: 3.00초
+[2026-12-26 23:19:59] INFO    | [GET] https://www.transfermarkt.com/hamburger-sv/kader/verein/41/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:00] INFO    | [11/18] Transfermarkt BUNDESLIGA Hamburger SV: 누적 310명
+[2026-12-26 23:20:00] DEBUG   | 랜덤 딜레이 대기: 2.37초
+[2026-12-26 23:20:02] INFO    | [GET] https://www.transfermarkt.com/1-fsv-mainz-05/kader/verein/39/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:03] INFO    | [12/18] Transfermarkt BUNDESLIGA 1.FSV Mainz 05: 누적 337명
+[2026-12-26 23:20:03] DEBUG   | 랜덤 딜레이 대기: 1.60초
+[2026-12-26 23:20:04] INFO    | [GET] https://www.transfermarkt.com/sv-werder-bremen/kader/verein/86/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:05] INFO    | [13/18] Transfermarkt BUNDESLIGA SV Werder Bremen: 누적 368명
+[2026-12-26 23:20:05] DEBUG   | 랜덤 딜레이 대기: 1.92초
+[2026-12-26 23:20:07] INFO    | [GET] https://www.transfermarkt.com/borussia-monchengladbach/kader/verein/18/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:08] INFO    | [14/18] Transfermarkt BUNDESLIGA Borussia Mönchengladbach: 누적 398명
+[2026-12-26 23:20:08] DEBUG   | 랜덤 딜레이 대기: 3.16초
+[2026-12-26 23:20:11] INFO    | [GET] https://www.transfermarkt.com/1-fc-union-berlin/kader/verein/89/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:12] INFO    | [15/18] Transfermarkt BUNDESLIGA 1.FC Union Berlin: 누적 428명
+[2026-12-26 23:20:12] DEBUG   | 랜덤 딜레이 대기: 2.84초
+[2026-12-26 23:20:14] INFO    | [GET] https://www.transfermarkt.com/sv-07-elversberg/kader/verein/64/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:15] INFO    | [16/18] Transfermarkt BUNDESLIGA SV 07 Elversberg: 누적 455명
+[2026-12-26 23:20:15] DEBUG   | 랜덤 딜레이 대기: 1.93초
+[2026-12-26 23:20:17] INFO    | [GET] https://www.transfermarkt.com/fc-schalke-04/kader/verein/33/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:17] INFO    | [17/18] Transfermarkt BUNDESLIGA FC Schalke 04: 누적 482명
+[2026-12-26 23:20:17] DEBUG   | 랜덤 딜레이 대기: 2.74초
+[2026-12-26 23:20:20] INFO    | [GET] https://www.transfermarkt.com/sc-paderborn-07/kader/verein/127/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:21] INFO    | [18/18] Transfermarkt BUNDESLIGA SC Paderborn 07: 누적 514명
+[2026-12-26 23:20:21] DEBUG   | 랜덤 딜레이 대기: 1.55초
+[2026-12-26 23:20:22] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:23] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 23:20:25] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:20:25] DEBUG   | 랜덤 딜레이 대기: 1.97초
+[2026-12-26 23:20:27] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:20:27] DEBUG   | 랜덤 딜레이 대기: 3.40초
+[2026-12-26 23:20:31] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:20:31] DEBUG   | 랜덤 딜레이 대기: 2.15초
+[2026-12-26 23:20:33] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:20:34] DEBUG   | 랜덤 딜레이 대기: 2.59초
+[2026-12-26 23:20:36] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:20:36] DEBUG   | 랜덤 딜레이 대기: 2.04초
+[2026-12-26 23:20:39] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:20:39] DEBUG   | 랜덤 딜레이 대기: 1.76초
+[2026-12-26 23:20:41] INFO    | [GET] https://www.transfermarkt.com/bundesliga/torschuetzenliste/wettbewerb/L1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:20:41] INFO    | Transfermarkt BUNDESLIGA [stats_scorers]: 180건 파싱 -> 179명 결합
+[2026-12-26 23:20:41] DEBUG   | 랜덤 딜레이 대기: 1.54초
+[2026-12-26 23:20:43] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:20:43] DEBUG   | 랜덤 딜레이 대기: 1.63초
+[2026-12-26 23:20:45] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:20:45] DEBUG   | 랜덤 딜레이 대기: 2.12초
+[2026-12-26 23:20:48] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:20:48] DEBUG   | 랜덤 딜레이 대기: 3.18초
+[2026-12-26 23:20:51] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:20:52] DEBUG   | 랜덤 딜레이 대기: 2.66초
+[2026-12-26 23:20:54] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:20:55] DEBUG   | 랜덤 딜레이 대기: 3.03초
+[2026-12-26 23:20:58] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:20:58] DEBUG   | 랜덤 딜레이 대기: 3.42초
+[2026-12-26 23:21:02] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:21:02] DEBUG   | 랜덤 딜레이 대기: 1.93초
+[2026-12-26 23:21:04] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:21:04] DEBUG   | 랜덤 딜레이 대기: 3.06초
+[2026-12-26 23:21:07] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:21:08] DEBUG   | 랜덤 딜레이 대기: 2.87초
+[2026-12-26 23:21:10] INFO    | [GET] https://www.transfermarkt.com/bundesliga/scorerliste/wettbewerb/L1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:21:11] INFO    | Transfermarkt BUNDESLIGA [stats_ga]: 245건 파싱 -> 244명 결합
+[2026-12-26 23:21:11] DEBUG   | 랜덤 딜레이 대기: 2.95초
+[2026-12-26 23:21:14] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:21:15] DEBUG   | 랜덤 딜레이 대기: 2.17초
+[2026-12-26 23:21:17] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:21:17] DEBUG   | 랜덤 딜레이 대기: 2.19초
+[2026-12-26 23:21:19] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:21:20] DEBUG   | 랜덤 딜레이 대기: 2.83초
+[2026-12-26 23:21:23] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:21:23] DEBUG   | 랜덤 딜레이 대기: 1.61초
+[2026-12-26 23:21:25] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:21:25] DEBUG   | 랜덤 딜레이 대기: 3.22초
+[2026-12-26 23:21:28] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:21:29] DEBUG   | 랜덤 딜레이 대기: 2.52초
+[2026-12-26 23:21:31] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:21:32] DEBUG   | 랜덤 딜레이 대기: 3.11초
+[2026-12-26 23:21:35] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:21:36] DEBUG   | 랜덤 딜레이 대기: 2.67초
+[2026-12-26 23:21:38] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:21:39] DEBUG   | 랜덤 딜레이 대기: 3.04초
+[2026-12-26 23:21:42] INFO    | [GET] https://www.transfermarkt.com/bundesliga/suenderkartei/wettbewerb/L1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:21:42] INFO    | Transfermarkt BUNDESLIGA [stats_cards]: 245건 파싱 -> 245명 결합
+[2026-12-26 23:21:42] DEBUG   | 랜덤 딜레이 대기: 1.72초
+[2026-12-26 23:21:44] INFO    | [GET] https://www.transfermarkt.com/bundesliga/weisseweste/wettbewerb/L1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:21:45] DEBUG   | 랜덤 딜레이 대기: 2.82초
+[2026-12-26 23:21:47] INFO    | [GET] https://www.transfermarkt.com/bundesliga/weisseweste/wettbewerb/L1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:21:48] INFO    | Transfermarkt BUNDESLIGA [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:21:48] DEBUG   | 랜덤 딜레이 대기: 3.16초
+[2026-12-26 23:21:51] INFO    | [GET] https://www.transfermarkt.com/serie-a/startseite/wettbewerb/IT1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:21:52] DEBUG   | 랜덤 딜레이 대기: 2.09초
+[2026-12-26 23:21:54] INFO    | [GET] https://www.transfermarkt.com/inter-mailand/kader/verein/46/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:21:54] INFO    | [1/20] Transfermarkt SERIE_A Inter Milan: 누적 24명
+[2026-12-26 23:21:54] DEBUG   | 랜덤 딜레이 대기: 2.64초
+[2026-12-26 23:21:57] INFO    | [GET] https://www.transfermarkt.com/como-1907/kader/verein/1047/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:21:57] INFO    | [2/20] Transfermarkt SERIE_A Como 1907: 누적 51명
+[2026-12-26 23:21:57] DEBUG   | 랜덤 딜레이 대기: 2.10초
+[2026-12-26 23:22:00] INFO    | [GET] https://www.transfermarkt.com/juventus-turin/kader/verein/506/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:00] INFO    | [3/20] Transfermarkt SERIE_A Juventus FC: 누적 80명
+[2026-12-26 23:22:00] DEBUG   | 랜덤 딜레이 대기: 2.70초
+[2026-12-26 23:22:03] INFO    | [GET] https://www.transfermarkt.com/as-rom/kader/verein/12/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:04] INFO    | [4/20] Transfermarkt SERIE_A AS Roma: 누적 105명
+[2026-12-26 23:22:04] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:22:06] INFO    | [GET] https://www.transfermarkt.com/ac-mailand/kader/verein/5/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:07] INFO    | [5/20] Transfermarkt SERIE_A AC Milan: 누적 133명
+[2026-12-26 23:22:07] DEBUG   | 랜덤 딜레이 대기: 3.17초
+[2026-12-26 23:22:10] INFO    | [GET] https://www.transfermarkt.com/atalanta-bergamo/kader/verein/800/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:11] INFO    | [6/20] Transfermarkt SERIE_A Atalanta BC: 누적 158명
+[2026-12-26 23:22:11] DEBUG   | 랜덤 딜레이 대기: 1.94초
+[2026-12-26 23:22:13] INFO    | [GET] https://www.transfermarkt.com/ssc-neapel/kader/verein/6195/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:13] INFO    | [7/20] Transfermarkt SERIE_A SSC Napoli: 누적 185명
+[2026-12-26 23:22:13] DEBUG   | 랜덤 딜레이 대기: 1.58초
+[2026-12-26 23:22:15] INFO    | [GET] https://www.transfermarkt.com/lazio-rom/kader/verein/398/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:15] INFO    | [8/20] Transfermarkt SERIE_A SS Lazio: 누적 218명
+[2026-12-26 23:22:15] DEBUG   | 랜덤 딜레이 대기: 2.84초
+[2026-12-26 23:22:18] INFO    | [GET] https://www.transfermarkt.com/ac-florenz/kader/verein/430/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:18] INFO    | [9/20] Transfermarkt SERIE_A ACF Fiorentina: 누적 243명
+[2026-12-26 23:22:18] DEBUG   | 랜덤 딜레이 대기: 2.77초
+[2026-12-26 23:22:21] INFO    | [GET] https://www.transfermarkt.com/fc-bologna/kader/verein/1025/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:22] INFO    | [10/20] Transfermarkt SERIE_A Bologna FC 1909: 누적 271명
+[2026-12-26 23:22:22] DEBUG   | 랜덤 딜레이 대기: 3.44초
+[2026-12-26 23:22:25] INFO    | [GET] https://www.transfermarkt.com/us-sassuolo/kader/verein/6574/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:26] INFO    | [11/20] Transfermarkt SERIE_A US Sassuolo: 누적 303명
+[2026-12-26 23:22:26] DEBUG   | 랜덤 딜레이 대기: 1.52초
+[2026-12-26 23:22:27] INFO    | [GET] https://www.transfermarkt.com/genua-cfc/kader/verein/252/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:28] INFO    | [12/20] Transfermarkt SERIE_A Genoa CFC: 누적 336명
+[2026-12-26 23:22:28] DEBUG   | 랜덤 딜레이 대기: 3.00초
+[2026-12-26 23:22:31] INFO    | [GET] https://www.transfermarkt.com/parma-calcio-1913/kader/verein/130/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:32] INFO    | [13/20] Transfermarkt SERIE_A Parma Calcio 1913: 누적 364명
+[2026-12-26 23:22:32] DEBUG   | 랜덤 딜레이 대기: 2.66초
+[2026-12-26 23:22:35] INFO    | [GET] https://www.transfermarkt.com/frosinone-calcio/kader/verein/8970/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:36] INFO    | [14/20] Transfermarkt SERIE_A Frosinone Calcio: 누적 393명
+[2026-12-26 23:22:36] DEBUG   | 랜덤 딜레이 대기: 2.58초
+[2026-12-26 23:22:38] INFO    | [GET] https://www.transfermarkt.com/fc-turin/kader/verein/416/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:39] INFO    | [15/20] Transfermarkt SERIE_A Torino FC: 누적 422명
+[2026-12-26 23:22:39] DEBUG   | 랜덤 딜레이 대기: 3.12초
+[2026-12-26 23:22:42] INFO    | [GET] https://www.transfermarkt.com/cagliari-calcio/kader/verein/1390/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:42] INFO    | [16/20] Transfermarkt SERIE_A Cagliari Calcio: 누적 452명
+[2026-12-26 23:22:42] DEBUG   | 랜덤 딜레이 대기: 2.34초
+[2026-12-26 23:22:45] INFO    | [GET] https://www.transfermarkt.com/udinese-calcio/kader/verein/410/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:45] INFO    | [17/20] Transfermarkt SERIE_A Udinese Calcio: 누적 480명
+[2026-12-26 23:22:45] DEBUG   | 랜덤 딜레이 대기: 2.60초
+[2026-12-26 23:22:48] INFO    | [GET] https://www.transfermarkt.com/ac-monza/kader/verein/2919/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:48] INFO    | [18/20] Transfermarkt SERIE_A AC Monza: 누적 511명
+[2026-12-26 23:22:48] DEBUG   | 랜덤 딜레이 대기: 2.03초
+[2026-12-26 23:22:50] INFO    | [GET] https://www.transfermarkt.com/venezia-fc/kader/verein/607/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:51] INFO    | [19/20] Transfermarkt SERIE_A Venezia FC: 누적 546명
+[2026-12-26 23:22:51] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 23:22:53] INFO    | [GET] https://www.transfermarkt.com/us-lecce/kader/verein/1005/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:54] INFO    | [20/20] Transfermarkt SERIE_A US Lecce: 누적 578명
+[2026-12-26 23:22:54] DEBUG   | 랜덤 딜레이 대기: 2.32초
+[2026-12-26 23:22:56] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:22:56] DEBUG   | 랜덤 딜레이 대기: 1.67초
+[2026-12-26 23:22:58] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:22:58] DEBUG   | 랜덤 딜레이 대기: 2.11초
+[2026-12-26 23:23:00] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:23:01] DEBUG   | 랜덤 딜레이 대기: 3.31초
+[2026-12-26 23:23:04] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:23:04] DEBUG   | 랜덤 딜레이 대기: 2.63초
+[2026-12-26 23:23:07] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:23:08] DEBUG   | 랜덤 딜레이 대기: 2.50초
+[2026-12-26 23:23:10] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:23:11] DEBUG   | 랜덤 딜레이 대기: 1.80초
+[2026-12-26 23:23:12] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:23:13] DEBUG   | 랜덤 딜레이 대기: 1.87초
+[2026-12-26 23:23:15] INFO    | [GET] https://www.transfermarkt.com/serie-a/torschuetzenliste/wettbewerb/IT1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:23:15] INFO    | Transfermarkt SERIE_A [stats_scorers]: 199건 파싱 -> 199명 결합
+[2026-12-26 23:23:15] DEBUG   | 랜덤 딜레이 대기: 3.32초
+[2026-12-26 23:23:18] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:23:19] DEBUG   | 랜덤 딜레이 대기: 2.10초
+[2026-12-26 23:23:21] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:23:22] DEBUG   | 랜덤 딜레이 대기: 3.02초
+[2026-12-26 23:23:25] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:23:25] DEBUG   | 랜덤 딜레이 대기: 2.93초
+[2026-12-26 23:23:28] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:23:28] DEBUG   | 랜덤 딜레이 대기: 1.51초
+[2026-12-26 23:23:30] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:23:30] DEBUG   | 랜덤 딜레이 대기: 2.29초
+[2026-12-26 23:23:33] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:23:33] DEBUG   | 랜덤 딜레이 대기: 3.12초
+[2026-12-26 23:23:36] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:23:37] DEBUG   | 랜덤 딜레이 대기: 2.79초
+[2026-12-26 23:23:39] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:23:40] DEBUG   | 랜덤 딜레이 대기: 2.71초
+[2026-12-26 23:23:42] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:23:43] DEBUG   | 랜덤 딜레이 대기: 3.10초
+[2026-12-26 23:23:46] INFO    | [GET] https://www.transfermarkt.com/serie-a/scorerliste/wettbewerb/IT1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:23:46] INFO    | Transfermarkt SERIE_A [stats_ga]: 250건 파싱 -> 250명 결합
+[2026-12-26 23:23:46] DEBUG   | 랜덤 딜레이 대기: 2.35초
+[2026-12-26 23:23:49] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:23:49] DEBUG   | 랜덤 딜레이 대기: 3.40초
+[2026-12-26 23:23:53] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:23:53] DEBUG   | 랜덤 딜레이 대기: 2.51초
+[2026-12-26 23:23:55] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:23:56] DEBUG   | 랜덤 딜레이 대기: 1.88초
+[2026-12-26 23:23:58] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:23:59] DEBUG   | 랜덤 딜레이 대기: 2.32초
+[2026-12-26 23:24:01] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:24:01] DEBUG   | 랜덤 딜레이 대기: 1.95초
+[2026-12-26 23:24:03] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:24:03] DEBUG   | 랜덤 딜레이 대기: 2.81초
+[2026-12-26 23:24:06] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:24:07] DEBUG   | 랜덤 딜레이 대기: 2.31초
+[2026-12-26 23:24:09] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:24:09] DEBUG   | 랜덤 딜레이 대기: 2.21초
+[2026-12-26 23:24:11] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:24:12] DEBUG   | 랜덤 딜레이 대기: 2.53초
+[2026-12-26 23:24:14] INFO    | [GET] https://www.transfermarkt.com/serie-a/suenderkartei/wettbewerb/IT1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:24:15] INFO    | Transfermarkt SERIE_A [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:24:15] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 23:24:17] INFO    | [GET] https://www.transfermarkt.com/serie-a/weisseweste/wettbewerb/IT1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:17] DEBUG   | 랜덤 딜레이 대기: 2.03초
+[2026-12-26 23:24:19] INFO    | [GET] https://www.transfermarkt.com/serie-a/weisseweste/wettbewerb/IT1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:24:20] INFO    | Transfermarkt SERIE_A [stats_gk]: 34건 파싱 -> 32명 결합
+[2026-12-26 23:24:20] DEBUG   | 랜덤 딜레이 대기: 2.56초
+[2026-12-26 23:24:22] INFO    | [GET] https://www.transfermarkt.com/ligue-1/startseite/wettbewerb/FR1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:24:23] DEBUG   | 랜덤 딜레이 대기: 2.28초
+[2026-12-26 23:24:25] INFO    | [GET] https://www.transfermarkt.com/fc-paris-saint-germain/kader/verein/583/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:26] INFO    | [1/18] Transfermarkt LIGUE_1 Paris Saint-Germain: 누적 25명
+[2026-12-26 23:24:26] DEBUG   | 랜덤 딜레이 대기: 1.53초
+[2026-12-26 23:24:27] INFO    | [GET] https://www.transfermarkt.com/as-monaco/kader/verein/162/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:28] INFO    | [2/18] Transfermarkt LIGUE_1 AS Monaco: 누적 51명
+[2026-12-26 23:24:28] DEBUG   | 랜덤 딜레이 대기: 1.73초
+[2026-12-26 23:24:30] INFO    | [GET] https://www.transfermarkt.com/rc-strassburg-alsace/kader/verein/667/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:31] INFO    | [3/18] Transfermarkt LIGUE_1 RC Strasbourg Alsace: 누적 81명
+[2026-12-26 23:24:31] DEBUG   | 랜덤 딜레이 대기: 3.19초
+[2026-12-26 23:24:34] INFO    | [GET] https://www.transfermarkt.com/olympique-lyon/kader/verein/1041/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:34] INFO    | [4/18] Transfermarkt LIGUE_1 Olympique Lyon: 누적 110명
+[2026-12-26 23:24:34] DEBUG   | 랜덤 딜레이 대기: 2.18초
+[2026-12-26 23:24:37] INFO    | [GET] https://www.transfermarkt.com/losc-lille/kader/verein/1082/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:37] INFO    | [5/18] Transfermarkt LIGUE_1 LOSC Lille: 누적 136명
+[2026-12-26 23:24:37] DEBUG   | 랜덤 딜레이 대기: 2.38초
+[2026-12-26 23:24:39] INFO    | [GET] https://www.transfermarkt.com/fc-stade-rennes/kader/verein/273/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:40] INFO    | [6/18] Transfermarkt LIGUE_1 Stade Rennais FC: 누적 162명
+[2026-12-26 23:24:40] DEBUG   | 랜덤 딜레이 대기: 2.39초
+[2026-12-26 23:24:42] INFO    | [GET] https://www.transfermarkt.com/rc-lens/kader/verein/826/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:43] INFO    | [7/18] Transfermarkt LIGUE_1 RC Lens: 누적 191명
+[2026-12-26 23:24:43] DEBUG   | 랜덤 딜레이 대기: 3.06초
+[2026-12-26 23:24:46] INFO    | [GET] https://www.transfermarkt.com/paris-fc/kader/verein/10004/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:47] INFO    | [8/18] Transfermarkt LIGUE_1 Paris FC: 누적 216명
+[2026-12-26 23:24:47] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 23:24:49] INFO    | [GET] https://www.transfermarkt.com/olympique-marseille/kader/verein/244/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:49] INFO    | [9/18] Transfermarkt LIGUE_1 Olympique Marseille: 누적 242명
+[2026-12-26 23:24:49] DEBUG   | 랜덤 딜레이 대기: 3.28초
+[2026-12-26 23:24:52] INFO    | [GET] https://www.transfermarkt.com/ogc-nizza/kader/verein/417/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:53] INFO    | [10/18] Transfermarkt LIGUE_1 OGC Nice: 누적 271명
+[2026-12-26 23:24:53] DEBUG   | 랜덤 딜레이 대기: 2.17초
+[2026-12-26 23:24:55] INFO    | [GET] https://www.transfermarkt.com/fc-toulouse/kader/verein/415/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:55] INFO    | [11/18] Transfermarkt LIGUE_1 FC Toulouse: 누적 295명
+[2026-12-26 23:24:55] DEBUG   | 랜덤 딜레이 대기: 1.56초
+[2026-12-26 23:24:57] INFO    | [GET] https://www.transfermarkt.com/fc-lorient/kader/verein/1158/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:24:58] INFO    | [12/18] Transfermarkt LIGUE_1 FC Lorient: 누적 321명
+[2026-12-26 23:24:58] DEBUG   | 랜덤 딜레이 대기: 2.43초
+[2026-12-26 23:25:00] INFO    | [GET] https://www.transfermarkt.com/aj-auxerre/kader/verein/290/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:01] INFO    | [13/18] Transfermarkt LIGUE_1 AJ Auxerre: 누적 354명
+[2026-12-26 23:25:01] DEBUG   | 랜덤 딜레이 대기: 1.61초
+[2026-12-26 23:25:02] INFO    | [GET] https://www.transfermarkt.com/stade-brest-29/kader/verein/3911/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:03] INFO    | [14/18] Transfermarkt LIGUE_1 Stade Brestois 29: 누적 378명
+[2026-12-26 23:25:03] DEBUG   | 랜덤 딜레이 대기: 2.77초
+[2026-12-26 23:25:06] INFO    | [GET] https://www.transfermarkt.com/ac-le-havre/kader/verein/738/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:06] INFO    | [15/18] Transfermarkt LIGUE_1 Le Havre AC: 누적 407명
+[2026-12-26 23:25:06] DEBUG   | 랜덤 딜레이 대기: 1.83초
+[2026-12-26 23:25:08] INFO    | [GET] https://www.transfermarkt.com/sco-angers/kader/verein/1420/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:09] INFO    | [16/18] Transfermarkt LIGUE_1 Angers SCO: 누적 430명
+[2026-12-26 23:25:09] DEBUG   | 랜덤 딜레이 대기: 2.11초
+[2026-12-26 23:25:11] INFO    | [GET] https://www.transfermarkt.com/es-troyes-ac/kader/verein/1095/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:11] INFO    | [17/18] Transfermarkt LIGUE_1 ESTAC Troyes: 누적 458명
+[2026-12-26 23:25:11] DEBUG   | 랜덤 딜레이 대기: 3.45초
+[2026-12-26 23:25:15] INFO    | [GET] https://www.transfermarkt.com/le-mans-fc/kader/verein/1164/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:15] INFO    | [18/18] Transfermarkt LIGUE_1 Le Mans FC: 누적 486명
+[2026-12-26 23:25:15] DEBUG   | 랜덤 딜레이 대기: 3.44초
+[2026-12-26 23:25:19] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:19] DEBUG   | 랜덤 딜레이 대기: 1.86초
+[2026-12-26 23:25:21] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:25:21] DEBUG   | 랜덤 딜레이 대기: 1.57초
+[2026-12-26 23:25:23] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:25:23] DEBUG   | 랜덤 딜레이 대기: 2.10초
+[2026-12-26 23:25:25] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:25:26] DEBUG   | 랜덤 딜레이 대기: 2.53초
+[2026-12-26 23:25:28] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:25:28] DEBUG   | 랜덤 딜레이 대기: 3.36초
+[2026-12-26 23:25:32] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:25:32] DEBUG   | 랜덤 딜레이 대기: 1.52초
+[2026-12-26 23:25:34] INFO    | [GET] https://www.transfermarkt.com/ligue-1/torschuetzenliste/wettbewerb/FR1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:25:34] INFO    | Transfermarkt LIGUE_1 [stats_scorers]: 164건 파싱 -> 162명 결합
+[2026-12-26 23:25:34] DEBUG   | 랜덤 딜레이 대기: 2.05초
+[2026-12-26 23:25:36] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:25:37] DEBUG   | 랜덤 딜레이 대기: 2.40초
+[2026-12-26 23:25:39] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:25:40] DEBUG   | 랜덤 딜레이 대기: 2.26초
+[2026-12-26 23:25:42] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:25:42] DEBUG   | 랜덤 딜레이 대기: 2.48초
+[2026-12-26 23:25:45] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:25:45] DEBUG   | 랜덤 딜레이 대기: 2.88초
+[2026-12-26 23:25:48] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:25:48] DEBUG   | 랜덤 딜레이 대기: 2.60초
+[2026-12-26 23:25:51] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:25:51] DEBUG   | 랜덤 딜레이 대기: 1.58초
+[2026-12-26 23:25:53] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:25:53] DEBUG   | 랜덤 딜레이 대기: 3.24초
+[2026-12-26 23:25:57] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:25:57] DEBUG   | 랜덤 딜레이 대기: 2.56초
+[2026-12-26 23:26:00] INFO    | [GET] https://www.transfermarkt.com/ligue-1/scorerliste/wettbewerb/FR1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:26:00] INFO    | Transfermarkt LIGUE_1 [stats_ga]: 219건 파싱 -> 215명 결합
+[2026-12-26 23:26:00] DEBUG   | 랜덤 딜레이 대기: 1.52초
+[2026-12-26 23:26:01] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:26:02] DEBUG   | 랜덤 딜레이 대기: 2.62초
+[2026-12-26 23:26:05] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:26:05] DEBUG   | 랜덤 딜레이 대기: 2.55초
+[2026-12-26 23:26:08] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:26:08] DEBUG   | 랜덤 딜레이 대기: 1.57초
+[2026-12-26 23:26:10] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:26:10] DEBUG   | 랜덤 딜레이 대기: 2.21초
+[2026-12-26 23:26:13] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:26:13] DEBUG   | 랜덤 딜레이 대기: 2.54초
+[2026-12-26 23:26:16] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:26:16] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:26:19] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:26:19] DEBUG   | 랜덤 딜레이 대기: 2.20초
+[2026-12-26 23:26:21] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:26:21] DEBUG   | 랜덤 딜레이 대기: 3.35초
+[2026-12-26 23:26:25] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:26:25] DEBUG   | 랜덤 딜레이 대기: 3.26초
+[2026-12-26 23:26:28] INFO    | [GET] https://www.transfermarkt.com/ligue-1/suenderkartei/wettbewerb/FR1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:26:29] INFO    | Transfermarkt LIGUE_1 [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:26:29] DEBUG   | 랜덤 딜레이 대기: 2.04초
+[2026-12-26 23:26:31] INFO    | [GET] https://www.transfermarkt.com/ligue-1/weisseweste/wettbewerb/FR1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:26:31] DEBUG   | 랜덤 딜레이 대기: 2.09초
+[2026-12-26 23:26:34] INFO    | [GET] https://www.transfermarkt.com/ligue-1/weisseweste/wettbewerb/FR1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:26:34] INFO    | Transfermarkt LIGUE_1 [stats_gk]: 29건 파싱 -> 29명 결합
+[2026-12-26 23:26:34] INFO    | 다중 리그 합본 저장: data\raw_transfermarkt.json (2651명)
+[2026-12-26 23:26:34] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 23:35:55] INFO    | 수집 시작 | 리그=EPL,EREDIVISIE,LIGA_PORTUGAL,JUPILER_PRO | 시즌=2026/27 (경로:2026-27) | 출처=understat,sofascore,transfermarkt | refresh=False
+[2026-12-26 23:35:55] INFO    | [GET] https://understat.com/league/EPL/2026 (시도 1/4)
+[2026-12-26 23:35:56] WARNING | 차단/인증 페이지 감지됨 (우회하지 않고 건너뜀): https://understat.com/league/EPL/2026
+[2026-12-26 23:35:56] DEBUG   | 랜덤 딜레이 대기: 1.81초
+[2026-12-26 23:35:58] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 1/4)
+[2026-12-26 23:35:58] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 23:35:58] DEBUG   | 재시도 백오프 대기: 2.45초 (attempt=1)
+[2026-12-26 23:36:00] DEBUG   | 랜덤 딜레이 대기: 2.33초
+[2026-12-26 23:36:03] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 2/4)
+[2026-12-26 23:36:03] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 23:36:03] DEBUG   | 재시도 백오프 대기: 4.90초 (attempt=2)
+[2026-12-26 23:36:08] DEBUG   | 랜덤 딜레이 대기: 2.91초
+[2026-12-26 23:36:11] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 3/4)
+[2026-12-26 23:36:11] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 23:36:11] DEBUG   | 재시도 백오프 대기: 8.90초 (attempt=3)
+[2026-12-26 23:36:20] DEBUG   | 랜덤 딜레이 대기: 2.67초
+[2026-12-26 23:36:23] INFO    | [GET] https://understat.com/getLeagueData/EPL/2026 (시도 4/4)
+[2026-12-26 23:36:23] WARNING | JSON 파싱 실패: Expecting value: line 1 column 1 (char 0) (https://understat.com/getLeagueData/EPL/2026)
+[2026-12-26 23:36:23] ERROR   | 최종 요청 실패 (https://understat.com/getLeagueData/EPL/2026) | 원인: JSON 파싱 실패: Expecting value: line 1 column 1 (char 0)
+[2026-12-26 23:36:23] ERROR   | Understat 선수 목록 추출 실패 (구조 변경 또는 시즌 미개시 가능)
+[2026-12-26 23:36:23] DEBUG   | 랜덤 딜레이 대기: 2.04초
+[2026-12-26 23:36:25] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/17/seasons (시도 1/4)
+[2026-12-26 23:36:25] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/17/seasons)
+[2026-12-26 23:36:25] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\league_overview.json
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_281.json
+[2026-12-26 23:36:25] INFO    | [1/20] Transfermarkt EPL Manchester City: 누적 26명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_11.json
+[2026-12-26 23:36:25] INFO    | [2/20] Transfermarkt EPL Arsenal FC: 누적 50명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_31.json
+[2026-12-26 23:36:25] INFO    | [3/20] Transfermarkt EPL Liverpool FC: 누적 81명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_631.json
+[2026-12-26 23:36:25] INFO    | [4/20] Transfermarkt EPL Chelsea FC: 누적 109명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_148.json
+[2026-12-26 23:36:25] INFO    | [5/20] Transfermarkt EPL Tottenham Hotspur: 누적 138명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_985.json
+[2026-12-26 23:36:25] INFO    | [6/20] Transfermarkt EPL Manchester United: 누적 167명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1237.json
+[2026-12-26 23:36:25] INFO    | [7/20] Transfermarkt EPL Brighton & Hove Albion: 누적 197명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_989.json
+[2026-12-26 23:36:25] INFO    | [8/20] Transfermarkt EPL AFC Bournemouth: 누적 225명
+[2026-12-26 23:36:25] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_762.json
+[2026-12-26 23:36:26] INFO    | [9/20] Transfermarkt EPL Newcastle United: 누적 250명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_405.json
+[2026-12-26 23:36:26] INFO    | [10/20] Transfermarkt EPL Aston Villa: 누적 278명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1148.json
+[2026-12-26 23:36:26] INFO    | [11/20] Transfermarkt EPL Brentford FC: 누적 307명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_703.json
+[2026-12-26 23:36:26] INFO    | [12/20] Transfermarkt EPL Nottingham Forest: 누적 331명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_873.json
+[2026-12-26 23:36:26] INFO    | [13/20] Transfermarkt EPL Crystal Palace: 누적 359명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_399.json
+[2026-12-26 23:36:26] INFO    | [14/20] Transfermarkt EPL Leeds United: 누적 383명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_289.json
+[2026-12-26 23:36:26] INFO    | [15/20] Transfermarkt EPL Sunderland AFC: 누적 412명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_29.json
+[2026-12-26 23:36:26] INFO    | [16/20] Transfermarkt EPL Everton FC: 누적 434명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_931.json
+[2026-12-26 23:36:26] INFO    | [17/20] Transfermarkt EPL Fulham FC: 누적 460명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_677.json
+[2026-12-26 23:36:26] INFO    | [18/20] Transfermarkt EPL Ipswich Town: 누적 488명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_990.json
+[2026-12-26 23:36:26] INFO    | [19/20] Transfermarkt EPL Coventry City: 누적 517명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_3008.json
+[2026-12-26 23:36:26] INFO    | [20/20] Transfermarkt EPL Hull City: 누적 550명
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:36:26] INFO    | Transfermarkt EPL [stats_scorers]: 194건 파싱 -> 193명 결합
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:36:26] INFO    | Transfermarkt EPL [stats_ga]: 250건 파싱 -> 248명 결합
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:36:26] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:36:27] INFO    | Transfermarkt EPL [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:36:27] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:36:27] INFO    | Transfermarkt EPL [stats_gk]: 27건 파싱 -> 26명 결합
+[2026-12-26 23:36:27] INFO    | Understat 미지원 리그 건너뜀: EREDIVISIE (5대 리그만 지원)
+[2026-12-26 23:36:27] DEBUG   | 랜덤 딜레이 대기: 2.54초
+[2026-12-26 23:36:29] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/37/seasons (시도 1/4)
+[2026-12-26 23:36:29] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/37/seasons)
+[2026-12-26 23:36:29] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 23:36:29] DEBUG   | 랜덤 딜레이 대기: 2.12초
+[2026-12-26 23:36:31] INFO    | [GET] https://www.transfermarkt.com/eredivisie/startseite/wettbewerb/NL1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:36:32] DEBUG   | 랜덤 딜레이 대기: 3.33초
+[2026-12-26 23:36:36] INFO    | [GET] https://www.transfermarkt.com/psv-eindhoven/kader/verein/383/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:37] INFO    | [1/18] Transfermarkt EREDIVISIE PSV Eindhoven: 누적 31명
+[2026-12-26 23:36:37] DEBUG   | 랜덤 딜레이 대기: 3.34초
+[2026-12-26 23:36:40] INFO    | [GET] https://www.transfermarkt.com/feyenoord-rotterdam/kader/verein/234/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:40] INFO    | [2/18] Transfermarkt EREDIVISIE Feyenoord Rotterdam: 누적 62명
+[2026-12-26 23:36:40] DEBUG   | 랜덤 딜레이 대기: 1.58초
+[2026-12-26 23:36:42] INFO    | [GET] https://www.transfermarkt.com/ajax-amsterdam/kader/verein/610/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:43] INFO    | [3/18] Transfermarkt EREDIVISIE Ajax Amsterdam: 누적 91명
+[2026-12-26 23:36:43] DEBUG   | 랜덤 딜레이 대기: 2.72초
+[2026-12-26 23:36:45] INFO    | [GET] https://www.transfermarkt.com/az-alkmaar/kader/verein/1090/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:46] INFO    | [4/18] Transfermarkt EREDIVISIE AZ Alkmaar: 누적 121명
+[2026-12-26 23:36:46] DEBUG   | 랜덤 딜레이 대기: 2.39초
+[2026-12-26 23:36:48] INFO    | [GET] https://www.transfermarkt.com/fc-twente-enschede/kader/verein/317/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:49] INFO    | [5/18] Transfermarkt EREDIVISIE FC Twente Enschede: 누적 149명
+[2026-12-26 23:36:49] DEBUG   | 랜덤 딜레이 대기: 3.45초
+[2026-12-26 23:36:52] INFO    | [GET] https://www.transfermarkt.com/sc-heerenveen/kader/verein/306/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:53] INFO    | [6/18] Transfermarkt EREDIVISIE SC Heerenveen: 누적 174명
+[2026-12-26 23:36:53] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 23:36:55] INFO    | [GET] https://www.transfermarkt.com/nec-nijmegen/kader/verein/467/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:55] INFO    | [7/18] Transfermarkt EREDIVISIE NEC Nijmegen: 누적 204명
+[2026-12-26 23:36:55] DEBUG   | 랜덤 딜레이 대기: 2.35초
+[2026-12-26 23:36:58] INFO    | [GET] https://www.transfermarkt.com/fc-utrecht/kader/verein/200/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:36:58] INFO    | [8/18] Transfermarkt EREDIVISIE FC Utrecht: 누적 234명
+[2026-12-26 23:36:58] DEBUG   | 랜덤 딜레이 대기: 2.69초
+[2026-12-26 23:37:01] INFO    | [GET] https://www.transfermarkt.com/fc-groningen/kader/verein/202/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:01] INFO    | [9/18] Transfermarkt EREDIVISIE FC Groningen: 누적 263명
+[2026-12-26 23:37:01] DEBUG   | 랜덤 딜레이 대기: 3.11초
+[2026-12-26 23:37:04] INFO    | [GET] https://www.transfermarkt.com/sparta-rotterdam/kader/verein/468/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:05] INFO    | [10/18] Transfermarkt EREDIVISIE Sparta Rotterdam: 누적 288명
+[2026-12-26 23:37:05] DEBUG   | 랜덤 딜레이 대기: 2.41초
+[2026-12-26 23:37:08] INFO    | [GET] https://www.transfermarkt.com/go-ahead-eagles-deventer/kader/verein/1435/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:08] INFO    | [11/18] Transfermarkt EREDIVISIE Go Ahead Eagles: 누적 318명
+[2026-12-26 23:37:08] DEBUG   | 랜덤 딜레이 대기: 2.95초
+[2026-12-26 23:37:11] INFO    | [GET] https://www.transfermarkt.com/sc-cambuur-leeuwarden/kader/verein/133/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:12] INFO    | [12/18] Transfermarkt EREDIVISIE SC Cambuur Leeuwarden: 누적 347명
+[2026-12-26 23:37:12] DEBUG   | 랜덤 딜레이 대기: 2.25초
+[2026-12-26 23:37:14] INFO    | [GET] https://www.transfermarkt.com/fortuna-sittard/kader/verein/385/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:15] INFO    | [13/18] Transfermarkt EREDIVISIE Fortuna Sittard: 누적 372명
+[2026-12-26 23:37:15] DEBUG   | 랜덤 딜레이 대기: 2.02초
+[2026-12-26 23:37:17] INFO    | [GET] https://www.transfermarkt.com/pec-zwolle/kader/verein/1269/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:17] INFO    | [14/18] Transfermarkt EREDIVISIE PEC Zwolle: 누적 399명
+[2026-12-26 23:37:17] DEBUG   | 랜덤 딜레이 대기: 2.91초
+[2026-12-26 23:37:20] INFO    | [GET] https://www.transfermarkt.com/willem-ii-tilburg/kader/verein/403/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:21] INFO    | [15/18] Transfermarkt EREDIVISIE Willem II Tilburg: 누적 428명
+[2026-12-26 23:37:21] DEBUG   | 랜덤 딜레이 대기: 2.11초
+[2026-12-26 23:37:23] INFO    | [GET] https://www.transfermarkt.com/ado-den-haag/kader/verein/1268/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:24] INFO    | [16/18] Transfermarkt EREDIVISIE ADO Den Haag: 누적 457명
+[2026-12-26 23:37:24] DEBUG   | 랜덤 딜레이 대기: 2.80초
+[2026-12-26 23:37:26] INFO    | [GET] https://www.transfermarkt.com/sbv-excelsior-rotterdam/kader/verein/798/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:27] INFO    | [17/18] Transfermarkt EREDIVISIE Excelsior Rotterdam: 누적 483명
+[2026-12-26 23:37:27] DEBUG   | 랜덤 딜레이 대기: 2.55초
+[2026-12-26 23:37:30] INFO    | [GET] https://www.transfermarkt.com/sc-telstar/kader/verein/1434/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:30] INFO    | [18/18] Transfermarkt EREDIVISIE SC Telstar: 누적 510명
+[2026-12-26 23:37:30] DEBUG   | 랜덤 딜레이 대기: 1.96초
+[2026-12-26 23:37:32] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:33] DEBUG   | 랜덤 딜레이 대기: 2.44초
+[2026-12-26 23:37:35] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:37:36] DEBUG   | 랜덤 딜레이 대기: 3.28초
+[2026-12-26 23:37:39] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:37:40] DEBUG   | 랜덤 딜레이 대기: 2.68초
+[2026-12-26 23:37:42] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:37:43] DEBUG   | 랜덤 딜레이 대기: 1.56초
+[2026-12-26 23:37:44] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:37:45] DEBUG   | 랜덤 딜레이 대기: 2.37초
+[2026-12-26 23:37:47] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:37:48] DEBUG   | 랜덤 딜레이 대기: 1.88초
+[2026-12-26 23:37:50] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:37:50] DEBUG   | 랜덤 딜레이 대기: 2.13초
+[2026-12-26 23:37:52] INFO    | [GET] https://www.transfermarkt.com/eredivisie/torschuetzenliste/wettbewerb/NL1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:37:52] INFO    | Transfermarkt EREDIVISIE [stats_scorers]: 199건 파싱 -> 198명 결합
+[2026-12-26 23:37:52] DEBUG   | 랜덤 딜레이 대기: 2.02초
+[2026-12-26 23:37:54] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:37:55] DEBUG   | 랜덤 딜레이 대기: 1.55초
+[2026-12-26 23:37:56] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:37:57] DEBUG   | 랜덤 딜레이 대기: 2.77초
+[2026-12-26 23:37:59] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:38:00] DEBUG   | 랜덤 딜레이 대기: 3.13초
+[2026-12-26 23:38:03] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:38:03] DEBUG   | 랜덤 딜레이 대기: 2.60초
+[2026-12-26 23:38:06] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:38:06] DEBUG   | 랜덤 딜레이 대기: 3.36초
+[2026-12-26 23:38:10] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:38:10] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:38:13] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:38:13] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 23:38:15] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:38:16] DEBUG   | 랜덤 딜레이 대기: 1.56초
+[2026-12-26 23:38:17] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:38:17] DEBUG   | 랜덤 딜레이 대기: 3.48초
+[2026-12-26 23:38:21] INFO    | [GET] https://www.transfermarkt.com/eredivisie/scorerliste/wettbewerb/NL1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:38:21] INFO    | Transfermarkt EREDIVISIE [stats_ga]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:38:21] DEBUG   | 랜덤 딜레이 대기: 1.79초
+[2026-12-26 23:38:23] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:38:24] DEBUG   | 랜덤 딜레이 대기: 1.59초
+[2026-12-26 23:38:25] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:38:26] DEBUG   | 랜덤 딜레이 대기: 1.88초
+[2026-12-26 23:38:28] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:38:28] DEBUG   | 랜덤 딜레이 대기: 1.55초
+[2026-12-26 23:38:30] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:38:30] DEBUG   | 랜덤 딜레이 대기: 2.54초
+[2026-12-26 23:38:33] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:38:33] DEBUG   | 랜덤 딜레이 대기: 2.61초
+[2026-12-26 23:38:36] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:38:36] DEBUG   | 랜덤 딜레이 대기: 3.14초
+[2026-12-26 23:38:39] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:38:40] DEBUG   | 랜덤 딜레이 대기: 1.69초
+[2026-12-26 23:38:41] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:38:42] DEBUG   | 랜덤 딜레이 대기: 1.80초
+[2026-12-26 23:38:44] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:38:44] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 23:38:46] INFO    | [GET] https://www.transfermarkt.com/eredivisie/suenderkartei/wettbewerb/NL1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:38:46] INFO    | Transfermarkt EREDIVISIE [stats_cards]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:38:46] DEBUG   | 랜덤 딜레이 대기: 2.67초
+[2026-12-26 23:38:49] INFO    | [GET] https://www.transfermarkt.com/eredivisie/weisseweste/wettbewerb/NL1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:38:50] DEBUG   | 랜덤 딜레이 대기: 3.19초
+[2026-12-26 23:38:53] INFO    | [GET] https://www.transfermarkt.com/eredivisie/weisseweste/wettbewerb/NL1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:38:54] INFO    | Transfermarkt EREDIVISIE [stats_gk]: 31건 파싱 -> 31명 결합
+[2026-12-26 23:38:54] INFO    | Understat 미지원 리그 건너뜀: LIGA_PORTUGAL (5대 리그만 지원)
+[2026-12-26 23:38:54] DEBUG   | 랜덤 딜레이 대기: 1.57초
+[2026-12-26 23:38:56] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/238/seasons (시도 1/4)
+[2026-12-26 23:38:56] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/238/seasons)
+[2026-12-26 23:38:56] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 23:38:56] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 23:38:58] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/startseite/wettbewerb/PO1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:38:58] DEBUG   | 랜덤 딜레이 대기: 2.21초
+[2026-12-26 23:39:00] INFO    | [GET] https://www.transfermarkt.com/fc-porto/kader/verein/720/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:01] INFO    | [1/18] Transfermarkt LIGA_PORTUGAL FC Porto: 누적 29명
+[2026-12-26 23:39:01] DEBUG   | 랜덤 딜레이 대기: 2.95초
+[2026-12-26 23:39:04] INFO    | [GET] https://www.transfermarkt.com/benfica-lissabon/kader/verein/294/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:04] INFO    | [2/18] Transfermarkt LIGA_PORTUGAL SL Benfica: 누적 55명
+[2026-12-26 23:39:04] DEBUG   | 랜덤 딜레이 대기: 2.08초
+[2026-12-26 23:39:06] INFO    | [GET] https://www.transfermarkt.com/sporting-lissabon/kader/verein/336/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:07] INFO    | [3/18] Transfermarkt LIGA_PORTUGAL Sporting CP: 누적 84명
+[2026-12-26 23:39:07] DEBUG   | 랜덤 딜레이 대기: 3.25초
+[2026-12-26 23:39:10] INFO    | [GET] https://www.transfermarkt.com/sc-braga/kader/verein/1075/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:11] INFO    | [4/18] Transfermarkt LIGA_PORTUGAL SC Braga: 누적 111명
+[2026-12-26 23:39:11] DEBUG   | 랜덤 딜레이 대기: 2.72초
+[2026-12-26 23:39:14] INFO    | [GET] https://www.transfermarkt.com/fc-famalicao/kader/verein/3329/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:14] INFO    | [5/18] Transfermarkt LIGA_PORTUGAL FC Famalicão: 누적 137명
+[2026-12-26 23:39:14] DEBUG   | 랜덤 딜레이 대기: 1.56초
+[2026-12-26 23:39:16] INFO    | [GET] https://www.transfermarkt.com/vitoria-guimaraes-sc/kader/verein/2420/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:16] INFO    | [6/18] Transfermarkt LIGA_PORTUGAL Vitória Guimarães SC: 누적 167명
+[2026-12-26 23:39:16] DEBUG   | 랜덤 딜레이 대기: 2.81초
+[2026-12-26 23:39:19] INFO    | [GET] https://www.transfermarkt.com/fc-alverca/kader/verein/2521/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:20] INFO    | [7/18] Transfermarkt LIGA_PORTUGAL FC Alverca: 누적 200명
+[2026-12-26 23:39:20] DEBUG   | 랜덤 딜레이 대기: 1.52초
+[2026-12-26 23:39:21] INFO    | [GET] https://www.transfermarkt.com/cf-estrela-amadora-sad/kader/verein/2431/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:22] INFO    | [8/18] Transfermarkt LIGA_PORTUGAL CF Estrela Amadora: 누적 229명
+[2026-12-26 23:39:22] DEBUG   | 랜덤 딜레이 대기: 3.48초
+[2026-12-26 23:39:25] INFO    | [GET] https://www.transfermarkt.com/rio-ave-fc/kader/verein/2425/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:26] INFO    | [9/18] Transfermarkt LIGA_PORTUGAL Rio Ave FC: 누적 263명
+[2026-12-26 23:39:26] DEBUG   | 랜덤 딜레이 대기: 1.54초
+[2026-12-26 23:39:28] INFO    | [GET] https://www.transfermarkt.com/gd-estoril-praia/kader/verein/1465/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:28] INFO    | [10/18] Transfermarkt LIGA_PORTUGAL GD Estoril Praia: 누적 292명
+[2026-12-26 23:39:28] DEBUG   | 랜덤 딜레이 대기: 1.79초
+[2026-12-26 23:39:30] INFO    | [GET] https://www.transfermarkt.com/fc-arouca/kader/verein/8024/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:30] INFO    | [11/18] Transfermarkt LIGA_PORTUGAL FC Arouca: 누적 319명
+[2026-12-26 23:39:30] DEBUG   | 랜덤 딜레이 대기: 1.93초
+[2026-12-26 23:39:32] INFO    | [GET] https://www.transfermarkt.com/gil-vicente-fc/kader/verein/2424/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:33] INFO    | [12/18] Transfermarkt LIGA_PORTUGAL Gil Vicente FC: 누적 347명
+[2026-12-26 23:39:33] DEBUG   | 랜덤 딜레이 대기: 3.14초
+[2026-12-26 23:39:36] INFO    | [GET] https://www.transfermarkt.com/moreirense-fc/kader/verein/979/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:36] INFO    | [13/18] Transfermarkt LIGA_PORTUGAL Moreirense FC: 누적 374명
+[2026-12-26 23:39:36] DEBUG   | 랜덤 딜레이 대기: 2.28초
+[2026-12-26 23:39:39] INFO    | [GET] https://www.transfermarkt.com/casa-pia-ac/kader/verein/3268/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:40] INFO    | [14/18] Transfermarkt LIGA_PORTUGAL Casa Pia AC: 누적 403명
+[2026-12-26 23:39:40] DEBUG   | 랜덤 딜레이 대기: 2.06초
+[2026-12-26 23:39:42] INFO    | [GET] https://www.transfermarkt.com/cd-santa-clara/kader/verein/2423/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:42] INFO    | [15/18] Transfermarkt LIGA_PORTUGAL CD Santa Clara: 누적 429명
+[2026-12-26 23:39:42] DEBUG   | 랜덤 딜레이 대기: 1.63초
+[2026-12-26 23:39:44] INFO    | [GET] https://www.transfermarkt.com/academico-viseu-fc/kader/verein/7788/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:45] INFO    | [16/18] Transfermarkt LIGA_PORTUGAL Académico Viseu FC: 누적 458명
+[2026-12-26 23:39:45] DEBUG   | 랜덤 딜레이 대기: 2.58초
+[2026-12-26 23:39:47] INFO    | [GET] https://www.transfermarkt.com/cd-nacional/kader/verein/982/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:48] INFO    | [17/18] Transfermarkt LIGA_PORTUGAL CD Nacional: 누적 490명
+[2026-12-26 23:39:48] DEBUG   | 랜덤 딜레이 대기: 1.87초
+[2026-12-26 23:39:50] INFO    | [GET] https://www.transfermarkt.com/cs-maritimo/kader/verein/1301/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:50] INFO    | [18/18] Transfermarkt LIGA_PORTUGAL CS Marítimo: 누적 520명
+[2026-12-26 23:39:50] DEBUG   | 랜덤 딜레이 대기: 2.08초
+[2026-12-26 23:39:52] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:39:53] DEBUG   | 랜덤 딜레이 대기: 1.65초
+[2026-12-26 23:39:54] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:39:55] DEBUG   | 랜덤 딜레이 대기: 3.22초
+[2026-12-26 23:39:58] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:39:58] DEBUG   | 랜덤 딜레이 대기: 2.67초
+[2026-12-26 23:40:01] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:40:01] DEBUG   | 랜덤 딜레이 대기: 2.62초
+[2026-12-26 23:40:04] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:40:04] DEBUG   | 랜덤 딜레이 대기: 2.85초
+[2026-12-26 23:40:07] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:40:08] DEBUG   | 랜덤 딜레이 대기: 2.71초
+[2026-12-26 23:40:10] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/torschuetzenliste/wettbewerb/PO1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:40:11] INFO    | Transfermarkt LIGA_PORTUGAL [stats_scorers]: 164건 파싱 -> 164명 결합
+[2026-12-26 23:40:11] DEBUG   | 랜덤 딜레이 대기: 1.75초
+[2026-12-26 23:40:13] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:40:13] DEBUG   | 랜덤 딜레이 대기: 3.32초
+[2026-12-26 23:40:16] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:40:17] DEBUG   | 랜덤 딜레이 대기: 2.57초
+[2026-12-26 23:40:20] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:40:20] DEBUG   | 랜덤 딜레이 대기: 3.45초
+[2026-12-26 23:40:24] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:40:24] DEBUG   | 랜덤 딜레이 대기: 2.63초
+[2026-12-26 23:40:27] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:40:27] DEBUG   | 랜덤 딜레이 대기: 2.49초
+[2026-12-26 23:40:29] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:40:30] DEBUG   | 랜덤 딜레이 대기: 3.20초
+[2026-12-26 23:40:33] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:40:34] DEBUG   | 랜덤 딜레이 대기: 2.99초
+[2026-12-26 23:40:37] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:40:37] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:40:40] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:40:40] DEBUG   | 랜덤 딜레이 대기: 3.30초
+[2026-12-26 23:40:43] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/scorerliste/wettbewerb/PO1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:40:44] INFO    | Transfermarkt LIGA_PORTUGAL [stats_ga]: 234건 파싱 -> 232명 결합
+[2026-12-26 23:40:44] DEBUG   | 랜덤 딜레이 대기: 3.10초
+[2026-12-26 23:40:47] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:40:48] DEBUG   | 랜덤 딜레이 대기: 2.99초
+[2026-12-26 23:40:51] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:40:51] DEBUG   | 랜덤 딜레이 대기: 1.75초
+[2026-12-26 23:40:53] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:40:54] DEBUG   | 랜덤 딜레이 대기: 2.36초
+[2026-12-26 23:40:56] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:40:56] DEBUG   | 랜덤 딜레이 대기: 1.64초
+[2026-12-26 23:40:58] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:40:58] DEBUG   | 랜덤 딜레이 대기: 1.99초
+[2026-12-26 23:41:00] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:41:01] DEBUG   | 랜덤 딜레이 대기: 2.28초
+[2026-12-26 23:41:03] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:41:03] DEBUG   | 랜덤 딜레이 대기: 3.44초
+[2026-12-26 23:41:07] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:41:07] DEBUG   | 랜덤 딜레이 대기: 1.75초
+[2026-12-26 23:41:09] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:41:09] DEBUG   | 랜덤 딜레이 대기: 1.74초
+[2026-12-26 23:41:11] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/suenderkartei/wettbewerb/PO1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:41:12] INFO    | Transfermarkt LIGA_PORTUGAL [stats_cards]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:41:12] DEBUG   | 랜덤 딜레이 대기: 2.06초
+[2026-12-26 23:41:14] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/weisseweste/wettbewerb/PO1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:14] DEBUG   | 랜덤 딜레이 대기: 3.17초
+[2026-12-26 23:41:17] INFO    | [GET] https://www.transfermarkt.com/liga-portugal/weisseweste/wettbewerb/PO1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:41:18] INFO    | Transfermarkt LIGA_PORTUGAL [stats_gk]: 28건 파싱 -> 28명 결합
+[2026-12-26 23:41:18] INFO    | Understat 미지원 리그 건너뜀: JUPILER_PRO (5대 리그만 지원)
+[2026-12-26 23:41:18] DEBUG   | 랜덤 딜레이 대기: 3.43초
+[2026-12-26 23:41:21] INFO    | [GET] https://api.sofascore.com/api/v1/unique-tournament/38/seasons (시도 1/4)
+[2026-12-26 23:41:21] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://api.sofascore.com/api/v1/unique-tournament/38/seasons)
+[2026-12-26 23:41:21] ERROR   | Sofascore 시즌 목록 조회 실패
+[2026-12-26 23:41:21] DEBUG   | 랜덤 딜레이 대기: 2.49초
+[2026-12-26 23:41:24] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/startseite/wettbewerb/BE1/plus/?saison_id=2026 (시도 1/4)
+[2026-12-26 23:41:25] DEBUG   | 랜덤 딜레이 대기: 1.86초
+[2026-12-26 23:41:27] INFO    | [GET] https://www.transfermarkt.com/fc-brugge/kader/verein/2282/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:27] INFO    | [1/18] Transfermarkt JUPILER_PRO Club Brugge KV: 누적 28명
+[2026-12-26 23:41:27] DEBUG   | 랜덤 딜레이 대기: 2.38초
+[2026-12-26 23:41:29] INFO    | [GET] https://www.transfermarkt.com/royale-union-saint-gilloise/kader/verein/3948/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:30] INFO    | [2/18] Transfermarkt JUPILER_PRO Union Saint-Gilloise: 누적 54명
+[2026-12-26 23:41:30] DEBUG   | 랜덤 딜레이 대기: 2.71초
+[2026-12-26 23:41:33] INFO    | [GET] https://www.transfermarkt.com/krc-genk/kader/verein/1184/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:33] INFO    | [3/18] Transfermarkt JUPILER_PRO KRC Genk: 누적 85명
+[2026-12-26 23:41:33] DEBUG   | 랜덤 딜레이 대기: 2.01초
+[2026-12-26 23:41:35] INFO    | [GET] https://www.transfermarkt.com/rsc-anderlecht/kader/verein/58/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:36] INFO    | [4/18] Transfermarkt JUPILER_PRO RSC Anderlecht: 누적 118명
+[2026-12-26 23:41:36] DEBUG   | 랜덤 딜레이 대기: 3.45초
+[2026-12-26 23:41:40] INFO    | [GET] https://www.transfermarkt.com/kaa-gent/kader/verein/157/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:41] INFO    | [5/18] Transfermarkt JUPILER_PRO KAA Gent: 누적 152명
+[2026-12-26 23:41:41] DEBUG   | 랜덤 딜레이 대기: 3.02초
+[2026-12-26 23:41:44] INFO    | [GET] https://www.transfermarkt.com/standard-luttich/kader/verein/3057/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:45] INFO    | [6/18] Transfermarkt JUPILER_PRO Standard Liège: 누적 178명
+[2026-12-26 23:41:45] DEBUG   | 랜덤 딜레이 대기: 3.34초
+[2026-12-26 23:41:48] INFO    | [GET] https://www.transfermarkt.com/royal-antwerpen-fc/kader/verein/1096/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:49] INFO    | [7/18] Transfermarkt JUPILER_PRO Royal Antwerp FC: 누적 210명
+[2026-12-26 23:41:49] DEBUG   | 랜덤 딜레이 대기: 2.37초
+[2026-12-26 23:41:51] INFO    | [GET] https://www.transfermarkt.com/kvc-westerlo/kader/verein/968/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:52] INFO    | [8/18] Transfermarkt JUPILER_PRO KVC Westerlo: 누적 241명
+[2026-12-26 23:41:52] DEBUG   | 랜덤 딜레이 대기: 2.91초
+[2026-12-26 23:41:55] INFO    | [GET] https://www.transfermarkt.com/vv-st-truiden/kader/verein/475/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:55] INFO    | [9/18] Transfermarkt JUPILER_PRO Sint-Truidense VV: 누적 268명
+[2026-12-26 23:41:55] DEBUG   | 랜덤 딜레이 대기: 2.84초
+[2026-12-26 23:41:58] INFO    | [GET] https://www.transfermarkt.com/rsc-charleroi/kader/verein/172/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:41:59] INFO    | [10/18] Transfermarkt JUPILER_PRO Royal Charleroi SC: 누적 294명
+[2026-12-26 23:41:59] DEBUG   | 랜덤 딜레이 대기: 1.97초
+[2026-12-26 23:42:01] INFO    | [GET] https://www.transfermarkt.com/cercle-brugge/kader/verein/520/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:01] INFO    | [11/18] Transfermarkt JUPILER_PRO Cercle Brugge: 누적 322명
+[2026-12-26 23:42:01] DEBUG   | 랜덤 딜레이 대기: 2.55초
+[2026-12-26 23:42:04] INFO    | [GET] https://www.transfermarkt.com/oud-heverlee-leuven/kader/verein/2727/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:04] INFO    | [12/18] Transfermarkt JUPILER_PRO Oud-Heverlee Leuven: 누적 356명
+[2026-12-26 23:42:04] DEBUG   | 랜덤 딜레이 대기: 3.43초
+[2026-12-26 23:42:08] INFO    | [GET] https://www.transfermarkt.com/kv-mechelen/kader/verein/354/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:09] INFO    | [13/18] Transfermarkt JUPILER_PRO KV Mechelen: 누적 389명
+[2026-12-26 23:42:09] DEBUG   | 랜덤 딜레이 대기: 3.13초
+[2026-12-26 23:42:12] INFO    | [GET] https://www.transfermarkt.com/sv-zulte-waregem/kader/verein/3508/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:12] INFO    | [14/18] Transfermarkt JUPILER_PRO Zulte Waregem: 누적 415명
+[2026-12-26 23:42:12] DEBUG   | 랜덤 딜레이 대기: 1.68초
+[2026-12-26 23:42:14] INFO    | [GET] https://www.transfermarkt.com/lommel-sk/kader/verein/5026/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:15] INFO    | [15/18] Transfermarkt JUPILER_PRO Lommel SK: 누적 444명
+[2026-12-26 23:42:15] DEBUG   | 랜덤 딜레이 대기: 2.17초
+[2026-12-26 23:42:17] INFO    | [GET] https://www.transfermarkt.com/raal-la-louviere/kader/verein/3901/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:18] INFO    | [16/18] Transfermarkt JUPILER_PRO RAAL La Louvière: 누적 473명
+[2026-12-26 23:42:18] DEBUG   | 랜덤 딜레이 대기: 1.85초
+[2026-12-26 23:42:20] INFO    | [GET] https://www.transfermarkt.com/kv-kortrijk/kader/verein/601/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:20] INFO    | [17/18] Transfermarkt JUPILER_PRO KV Kortrijk: 누적 504명
+[2026-12-26 23:42:20] DEBUG   | 랜덤 딜레이 대기: 2.35초
+[2026-12-26 23:42:23] INFO    | [GET] https://www.transfermarkt.com/waasland-beveren/kader/verein/28643/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:23] INFO    | [18/18] Transfermarkt JUPILER_PRO SK Beveren: 누적 533명
+[2026-12-26 23:42:23] DEBUG   | 랜덤 딜레이 대기: 2.52초
+[2026-12-26 23:42:26] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:27] DEBUG   | 랜덤 딜레이 대기: 2.44초
+[2026-12-26 23:42:29] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:42:29] DEBUG   | 랜덤 딜레이 대기: 1.80초
+[2026-12-26 23:42:31] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:42:32] DEBUG   | 랜덤 딜레이 대기: 1.76초
+[2026-12-26 23:42:34] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:42:34] DEBUG   | 랜덤 딜레이 대기: 2.99초
+[2026-12-26 23:42:37] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:42:37] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:42:40] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:42:41] DEBUG   | 랜덤 딜레이 대기: 3.40초
+[2026-12-26 23:42:44] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:42:44] DEBUG   | 랜덤 딜레이 대기: 2.71초
+[2026-12-26 23:42:47] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/torschuetzenliste/wettbewerb/BE1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:42:48] INFO    | Transfermarkt JUPILER_PRO [stats_scorers]: 176건 파싱 -> 172명 결합
+[2026-12-26 23:42:48] DEBUG   | 랜덤 딜레이 대기: 3.43초
+[2026-12-26 23:42:51] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:42:52] DEBUG   | 랜덤 딜레이 대기: 3.20초
+[2026-12-26 23:42:55] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:42:55] DEBUG   | 랜덤 딜레이 대기: 1.90초
+[2026-12-26 23:42:57] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:42:57] DEBUG   | 랜덤 딜레이 대기: 3.25초
+[2026-12-26 23:43:01] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:43:01] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:43:04] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:43:04] DEBUG   | 랜덤 딜레이 대기: 2.88초
+[2026-12-26 23:43:07] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:43:07] DEBUG   | 랜덤 딜레이 대기: 1.84초
+[2026-12-26 23:43:09] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:43:10] DEBUG   | 랜덤 딜레이 대기: 2.76초
+[2026-12-26 23:43:12] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:43:13] DEBUG   | 랜덤 딜레이 대기: 2.60초
+[2026-12-26 23:43:15] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:43:16] DEBUG   | 랜덤 딜레이 대기: 2.04초
+[2026-12-26 23:43:18] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/scorerliste/wettbewerb/BE1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:43:18] INFO    | Transfermarkt JUPILER_PRO [stats_ga]: 249건 파싱 -> 242명 결합
+[2026-12-26 23:43:18] DEBUG   | 랜덤 딜레이 대기: 3.03초
+[2026-12-26 23:43:21] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:43:22] DEBUG   | 랜덤 딜레이 대기: 3.07초
+[2026-12-26 23:43:25] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:43:26] DEBUG   | 랜덤 딜레이 대기: 2.65초
+[2026-12-26 23:43:29] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/3 (시도 1/4)
+[2026-12-26 23:43:29] DEBUG   | 랜덤 딜레이 대기: 3.00초
+[2026-12-26 23:43:32] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/4 (시도 1/4)
+[2026-12-26 23:43:32] DEBUG   | 랜덤 딜레이 대기: 1.93초
+[2026-12-26 23:43:34] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/5 (시도 1/4)
+[2026-12-26 23:43:34] DEBUG   | 랜덤 딜레이 대기: 2.05초
+[2026-12-26 23:43:37] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/6 (시도 1/4)
+[2026-12-26 23:43:37] DEBUG   | 랜덤 딜레이 대기: 2.80초
+[2026-12-26 23:43:40] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/7 (시도 1/4)
+[2026-12-26 23:43:40] DEBUG   | 랜덤 딜레이 대기: 3.38초
+[2026-12-26 23:43:43] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/8 (시도 1/4)
+[2026-12-26 23:43:44] DEBUG   | 랜덤 딜레이 대기: 2.15초
+[2026-12-26 23:43:46] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/9 (시도 1/4)
+[2026-12-26 23:43:46] DEBUG   | 랜덤 딜레이 대기: 2.35초
+[2026-12-26 23:43:49] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/suenderkartei/wettbewerb/BE1/saison_id/2026/plus/1/page/10 (시도 1/4)
+[2026-12-26 23:43:49] INFO    | Transfermarkt JUPILER_PRO [stats_cards]: 250건 파싱 -> 246명 결합
+[2026-12-26 23:43:49] DEBUG   | 랜덤 딜레이 대기: 1.65초
+[2026-12-26 23:43:51] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/weisseweste/wettbewerb/BE1/saison_id/2026/plus/1 (시도 1/4)
+[2026-12-26 23:43:51] DEBUG   | 랜덤 딜레이 대기: 3.14초
+[2026-12-26 23:43:54] INFO    | [GET] https://www.transfermarkt.com/jupiler-pro-league/weisseweste/wettbewerb/BE1/saison_id/2026/plus/1/page/2 (시도 1/4)
+[2026-12-26 23:43:55] INFO    | Transfermarkt JUPILER_PRO [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:43:55] INFO    | 다중 리그 합본 저장: data\raw_transfermarkt.json (2113명)
+[2026-12-26 23:43:55] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 23:44:43] INFO    | 수집 시작 | 리그=EPL,EREDIVISIE,LIGA_PORTUGAL,JUPILER_PRO | 시즌=2026/27 (경로:2026-27) | 출처=fotmob | refresh=False
+[2026-12-26 23:44:43] INFO    | [GET] https://www.fotmob.com/api/data/leagues (시도 1/4)
+[2026-12-26 23:44:43] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.fotmob.com/api/data/leagues)
+[2026-12-26 23:44:43] ERROR   | FotMob 리그 정보 조회 실패
+[2026-12-26 23:44:43] DEBUG   | 랜덤 딜레이 대기: 3.25초
+[2026-12-26 23:44:47] INFO    | [GET] https://www.fotmob.com/api/data/leagues (시도 1/4)
+[2026-12-26 23:44:47] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.fotmob.com/api/data/leagues)
+[2026-12-26 23:44:47] ERROR   | FotMob 리그 정보 조회 실패
+[2026-12-26 23:44:47] DEBUG   | 랜덤 딜레이 대기: 1.51초
+[2026-12-26 23:44:48] INFO    | [GET] https://www.fotmob.com/api/data/leagues (시도 1/4)
+[2026-12-26 23:44:48] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.fotmob.com/api/data/leagues)
+[2026-12-26 23:44:48] ERROR   | FotMob 리그 정보 조회 실패
+[2026-12-26 23:44:48] DEBUG   | 랜덤 딜레이 대기: 2.77초
+[2026-12-26 23:44:51] INFO    | [GET] https://www.fotmob.com/api/data/leagues (시도 1/4)
+[2026-12-26 23:44:51] WARNING | 요청 중단 HTTP 403 (재시도 제외) (https://www.fotmob.com/api/data/leagues)
+[2026-12-26 23:44:51] ERROR   | FotMob 리그 정보 조회 실패
+[2026-12-26 23:44:51] INFO    | 로그 파일: logs\collect.log
+[2026-12-26 23:48:14] INFO    | 수집 시작 | 리그=EPL,LA_LIGA,BUNDESLIGA,SERIE_A,LIGUE_1,EREDIVISIE,LIGA_PORTUGAL,JUPILER_PRO | 시즌=2026/27 (경로:2026-27) | 출처=transfermarkt | refresh=False
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\league_overview.json
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_281.json
+[2026-12-26 23:48:14] INFO    | [1/20] Transfermarkt EPL Manchester City: 누적 26명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_11.json
+[2026-12-26 23:48:14] INFO    | [2/20] Transfermarkt EPL Arsenal FC: 누적 50명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_31.json
+[2026-12-26 23:48:14] INFO    | [3/20] Transfermarkt EPL Liverpool FC: 누적 81명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_631.json
+[2026-12-26 23:48:14] INFO    | [4/20] Transfermarkt EPL Chelsea FC: 누적 109명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_148.json
+[2026-12-26 23:48:14] INFO    | [5/20] Transfermarkt EPL Tottenham Hotspur: 누적 138명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_985.json
+[2026-12-26 23:48:14] INFO    | [6/20] Transfermarkt EPL Manchester United: 누적 167명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1237.json
+[2026-12-26 23:48:14] INFO    | [7/20] Transfermarkt EPL Brighton & Hove Albion: 누적 197명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_989.json
+[2026-12-26 23:48:14] INFO    | [8/20] Transfermarkt EPL AFC Bournemouth: 누적 225명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_762.json
+[2026-12-26 23:48:14] INFO    | [9/20] Transfermarkt EPL Newcastle United: 누적 250명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_405.json
+[2026-12-26 23:48:14] INFO    | [10/20] Transfermarkt EPL Aston Villa: 누적 278명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_1148.json
+[2026-12-26 23:48:14] INFO    | [11/20] Transfermarkt EPL Brentford FC: 누적 307명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_703.json
+[2026-12-26 23:48:14] INFO    | [12/20] Transfermarkt EPL Nottingham Forest: 누적 331명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_873.json
+[2026-12-26 23:48:14] INFO    | [13/20] Transfermarkt EPL Crystal Palace: 누적 359명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_399.json
+[2026-12-26 23:48:14] INFO    | [14/20] Transfermarkt EPL Leeds United: 누적 383명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_289.json
+[2026-12-26 23:48:14] INFO    | [15/20] Transfermarkt EPL Sunderland AFC: 누적 412명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_29.json
+[2026-12-26 23:48:14] INFO    | [16/20] Transfermarkt EPL Everton FC: 누적 434명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_931.json
+[2026-12-26 23:48:14] INFO    | [17/20] Transfermarkt EPL Fulham FC: 누적 460명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_677.json
+[2026-12-26 23:48:14] INFO    | [18/20] Transfermarkt EPL Ipswich Town: 누적 488명
+[2026-12-26 23:48:14] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_990.json
+[2026-12-26 23:48:15] INFO    | [19/20] Transfermarkt EPL Coventry City: 누적 517명
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\club_3008.json
+[2026-12-26 23:48:15] INFO    | [20/20] Transfermarkt EPL Hull City: 누적 550명
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:15] INFO    | Transfermarkt EPL [stats_scorers]: 194건 파싱 -> 193명 결합
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:15] INFO    | Transfermarkt EPL [stats_ga]: 250건 파싱 -> 248명 결합
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:15] INFO    | Transfermarkt EPL [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\EPL\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:15] INFO    | Transfermarkt EPL [stats_gk]: 27건 파싱 -> 26명 결합
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\league_overview.json
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_418.json
+[2026-12-26 23:48:15] INFO    | [1/20] Transfermarkt LA_LIGA Real Madrid: 누적 26명
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_131.json
+[2026-12-26 23:48:15] INFO    | [2/20] Transfermarkt LA_LIGA FC Barcelona: 누적 53명
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_13.json
+[2026-12-26 23:48:15] INFO    | [3/20] Transfermarkt LA_LIGA Atlético de Madrid: 누적 78명
+[2026-12-26 23:48:15] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_1050.json
+[2026-12-26 23:48:16] INFO    | [4/20] Transfermarkt LA_LIGA Villarreal CF: 누적 103명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_681.json
+[2026-12-26 23:48:16] INFO    | [5/20] Transfermarkt LA_LIGA Real Sociedad: 누적 129명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_150.json
+[2026-12-26 23:48:16] INFO    | [6/20] Transfermarkt LA_LIGA Real Betis Balompié: 누적 155명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_621.json
+[2026-12-26 23:48:16] INFO    | [7/20] Transfermarkt LA_LIGA Athletic Bilbao: 누적 182명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_940.json
+[2026-12-26 23:48:16] INFO    | [8/20] Transfermarkt LA_LIGA Celta de Vigo: 누적 208명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_368.json
+[2026-12-26 23:48:16] INFO    | [9/20] Transfermarkt LA_LIGA Sevilla FC: 누적 234명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_714.json
+[2026-12-26 23:48:16] INFO    | [10/20] Transfermarkt LA_LIGA RCD Espanyol Barcelona: 누적 260명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_1049.json
+[2026-12-26 23:48:16] INFO    | [11/20] Transfermarkt LA_LIGA Valencia CF: 누적 290명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_897.json
+[2026-12-26 23:48:16] INFO    | [12/20] Transfermarkt LA_LIGA Deportivo A Coruña: 누적 317명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_630.json
+[2026-12-26 23:48:16] INFO    | [13/20] Transfermarkt LA_LIGA Racing Santander: 누적 341명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_3368.json
+[2026-12-26 23:48:16] INFO    | [14/20] Transfermarkt LA_LIGA Levante UD: 누적 365명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_367.json
+[2026-12-26 23:48:16] INFO    | [15/20] Transfermarkt LA_LIGA Rayo Vallecano: 누적 392명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_3709.json
+[2026-12-26 23:48:16] INFO    | [16/20] Transfermarkt LA_LIGA Getafe CF: 누적 417명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_1531.json
+[2026-12-26 23:48:16] INFO    | [17/20] Transfermarkt LA_LIGA Elche CF: 누적 445명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_1108.json
+[2026-12-26 23:48:16] INFO    | [18/20] Transfermarkt LA_LIGA Deportivo Alavés: 누적 470명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_331.json
+[2026-12-26 23:48:16] INFO    | [19/20] Transfermarkt LA_LIGA CA Osasuna: 누적 495명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\club_1084.json
+[2026-12-26 23:48:16] INFO    | [20/20] Transfermarkt LA_LIGA Málaga CF: 누적 523명
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_scorers_p09.json
+[2026-12-26 23:48:16] INFO    | Transfermarkt LA_LIGA [stats_scorers]: 202건 파싱 -> 198명 결합
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:16] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:17] INFO    | Transfermarkt LA_LIGA [stats_ga]: 250건 파싱 -> 246명 결합
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:17] INFO    | Transfermarkt LA_LIGA [stats_cards]: 250건 파싱 -> 250명 결합
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\LA_LIGA\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:17] INFO    | Transfermarkt LA_LIGA [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\league_overview.json
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_27.json
+[2026-12-26 23:48:17] INFO    | [1/18] Transfermarkt BUNDESLIGA FC Bayern Munich: 누적 26명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_16.json
+[2026-12-26 23:48:17] INFO    | [2/18] Transfermarkt BUNDESLIGA Borussia Dortmund: 누적 56명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_23826.json
+[2026-12-26 23:48:17] INFO    | [3/18] Transfermarkt BUNDESLIGA RB Leipzig: 누적 85명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_15.json
+[2026-12-26 23:48:17] INFO    | [4/18] Transfermarkt BUNDESLIGA Bayer 04 Leverkusen: 누적 113명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_79.json
+[2026-12-26 23:48:17] INFO    | [5/18] Transfermarkt BUNDESLIGA VfB Stuttgart: 누적 143명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_24.json
+[2026-12-26 23:48:17] INFO    | [6/18] Transfermarkt BUNDESLIGA Eintracht Frankfurt: 누적 170명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_533.json
+[2026-12-26 23:48:17] INFO    | [7/18] Transfermarkt BUNDESLIGA TSG 1899 Hoffenheim: 누적 197명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_60.json
+[2026-12-26 23:48:17] INFO    | [8/18] Transfermarkt BUNDESLIGA SC Freiburg: 누적 224명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_167.json
+[2026-12-26 23:48:17] INFO    | [9/18] Transfermarkt BUNDESLIGA FC Augsburg: 누적 252명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_3.json
+[2026-12-26 23:48:17] INFO    | [10/18] Transfermarkt BUNDESLIGA 1.FC Köln: 누적 281명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_41.json
+[2026-12-26 23:48:17] INFO    | [11/18] Transfermarkt BUNDESLIGA Hamburger SV: 누적 310명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_39.json
+[2026-12-26 23:48:17] INFO    | [12/18] Transfermarkt BUNDESLIGA 1.FSV Mainz 05: 누적 337명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_86.json
+[2026-12-26 23:48:17] INFO    | [13/18] Transfermarkt BUNDESLIGA SV Werder Bremen: 누적 368명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_18.json
+[2026-12-26 23:48:17] INFO    | [14/18] Transfermarkt BUNDESLIGA Borussia Mönchengladbach: 누적 398명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_89.json
+[2026-12-26 23:48:17] INFO    | [15/18] Transfermarkt BUNDESLIGA 1.FC Union Berlin: 누적 428명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_64.json
+[2026-12-26 23:48:17] INFO    | [16/18] Transfermarkt BUNDESLIGA SV 07 Elversberg: 누적 455명
+[2026-12-26 23:48:17] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_33.json
+[2026-12-26 23:48:18] INFO    | [17/18] Transfermarkt BUNDESLIGA FC Schalke 04: 누적 482명
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\club_127.json
+[2026-12-26 23:48:18] INFO    | [18/18] Transfermarkt BUNDESLIGA SC Paderborn 07: 누적 514명
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:18] INFO    | Transfermarkt BUNDESLIGA [stats_scorers]: 180건 파싱 -> 179명 결합
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:18] INFO    | Transfermarkt BUNDESLIGA [stats_ga]: 245건 파싱 -> 244명 결합
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:18] INFO    | Transfermarkt BUNDESLIGA [stats_cards]: 245건 파싱 -> 245명 결합
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\BUNDESLIGA\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:18] INFO    | Transfermarkt BUNDESLIGA [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\league_overview.json
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_46.json
+[2026-12-26 23:48:18] INFO    | [1/20] Transfermarkt SERIE_A Inter Milan: 누적 24명
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_1047.json
+[2026-12-26 23:48:18] INFO    | [2/20] Transfermarkt SERIE_A Como 1907: 누적 51명
+[2026-12-26 23:48:18] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_506.json
+[2026-12-26 23:48:19] INFO    | [3/20] Transfermarkt SERIE_A Juventus FC: 누적 80명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_12.json
+[2026-12-26 23:48:19] INFO    | [4/20] Transfermarkt SERIE_A AS Roma: 누적 105명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_5.json
+[2026-12-26 23:48:19] INFO    | [5/20] Transfermarkt SERIE_A AC Milan: 누적 133명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_800.json
+[2026-12-26 23:48:19] INFO    | [6/20] Transfermarkt SERIE_A Atalanta BC: 누적 158명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_6195.json
+[2026-12-26 23:48:19] INFO    | [7/20] Transfermarkt SERIE_A SSC Napoli: 누적 185명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_398.json
+[2026-12-26 23:48:19] INFO    | [8/20] Transfermarkt SERIE_A SS Lazio: 누적 218명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_430.json
+[2026-12-26 23:48:19] INFO    | [9/20] Transfermarkt SERIE_A ACF Fiorentina: 누적 243명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_1025.json
+[2026-12-26 23:48:19] INFO    | [10/20] Transfermarkt SERIE_A Bologna FC 1909: 누적 271명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_6574.json
+[2026-12-26 23:48:19] INFO    | [11/20] Transfermarkt SERIE_A US Sassuolo: 누적 303명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_252.json
+[2026-12-26 23:48:19] INFO    | [12/20] Transfermarkt SERIE_A Genoa CFC: 누적 336명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_130.json
+[2026-12-26 23:48:19] INFO    | [13/20] Transfermarkt SERIE_A Parma Calcio 1913: 누적 364명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_8970.json
+[2026-12-26 23:48:19] INFO    | [14/20] Transfermarkt SERIE_A Frosinone Calcio: 누적 393명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_416.json
+[2026-12-26 23:48:19] INFO    | [15/20] Transfermarkt SERIE_A Torino FC: 누적 422명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_1390.json
+[2026-12-26 23:48:19] INFO    | [16/20] Transfermarkt SERIE_A Cagliari Calcio: 누적 452명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_410.json
+[2026-12-26 23:48:19] INFO    | [17/20] Transfermarkt SERIE_A Udinese Calcio: 누적 480명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_2919.json
+[2026-12-26 23:48:19] INFO    | [18/20] Transfermarkt SERIE_A AC Monza: 누적 511명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_607.json
+[2026-12-26 23:48:19] INFO    | [19/20] Transfermarkt SERIE_A Venezia FC: 누적 546명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\club_1005.json
+[2026-12-26 23:48:19] INFO    | [20/20] Transfermarkt SERIE_A US Lecce: 누적 578명
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:19] INFO    | Transfermarkt SERIE_A [stats_scorers]: 199건 파싱 -> 199명 결합
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:19] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:20] INFO    | Transfermarkt SERIE_A [stats_ga]: 250건 파싱 -> 250명 결합
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:20] INFO    | Transfermarkt SERIE_A [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\SERIE_A\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:20] INFO    | Transfermarkt SERIE_A [stats_gk]: 34건 파싱 -> 32명 결합
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\league_overview.json
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_583.json
+[2026-12-26 23:48:20] INFO    | [1/18] Transfermarkt LIGUE_1 Paris Saint-Germain: 누적 25명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_162.json
+[2026-12-26 23:48:20] INFO    | [2/18] Transfermarkt LIGUE_1 AS Monaco: 누적 51명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_667.json
+[2026-12-26 23:48:20] INFO    | [3/18] Transfermarkt LIGUE_1 RC Strasbourg Alsace: 누적 81명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1041.json
+[2026-12-26 23:48:20] INFO    | [4/18] Transfermarkt LIGUE_1 Olympique Lyon: 누적 110명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1082.json
+[2026-12-26 23:48:20] INFO    | [5/18] Transfermarkt LIGUE_1 LOSC Lille: 누적 136명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_273.json
+[2026-12-26 23:48:20] INFO    | [6/18] Transfermarkt LIGUE_1 Stade Rennais FC: 누적 162명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_826.json
+[2026-12-26 23:48:20] INFO    | [7/18] Transfermarkt LIGUE_1 RC Lens: 누적 191명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_10004.json
+[2026-12-26 23:48:20] INFO    | [8/18] Transfermarkt LIGUE_1 Paris FC: 누적 216명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_244.json
+[2026-12-26 23:48:20] INFO    | [9/18] Transfermarkt LIGUE_1 Olympique Marseille: 누적 242명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_417.json
+[2026-12-26 23:48:20] INFO    | [10/18] Transfermarkt LIGUE_1 OGC Nice: 누적 271명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_415.json
+[2026-12-26 23:48:20] INFO    | [11/18] Transfermarkt LIGUE_1 FC Toulouse: 누적 295명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1158.json
+[2026-12-26 23:48:20] INFO    | [12/18] Transfermarkt LIGUE_1 FC Lorient: 누적 321명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_290.json
+[2026-12-26 23:48:20] INFO    | [13/18] Transfermarkt LIGUE_1 AJ Auxerre: 누적 354명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_3911.json
+[2026-12-26 23:48:20] INFO    | [14/18] Transfermarkt LIGUE_1 Stade Brestois 29: 누적 378명
+[2026-12-26 23:48:20] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_738.json
+[2026-12-26 23:48:21] INFO    | [15/18] Transfermarkt LIGUE_1 Le Havre AC: 누적 407명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1420.json
+[2026-12-26 23:48:21] INFO    | [16/18] Transfermarkt LIGUE_1 Angers SCO: 누적 430명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1095.json
+[2026-12-26 23:48:21] INFO    | [17/18] Transfermarkt LIGUE_1 ESTAC Troyes: 누적 458명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\club_1164.json
+[2026-12-26 23:48:21] INFO    | [18/18] Transfermarkt LIGUE_1 Le Mans FC: 누적 486명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:21] INFO    | Transfermarkt LIGUE_1 [stats_scorers]: 164건 파싱 -> 162명 결합
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:21] INFO    | Transfermarkt LIGUE_1 [stats_ga]: 219건 파싱 -> 215명 결합
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:21] INFO    | Transfermarkt LIGUE_1 [stats_cards]: 250건 파싱 -> 249명 결합
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\LIGUE_1\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:21] INFO    | Transfermarkt LIGUE_1 [stats_gk]: 29건 파싱 -> 29명 결합
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\league_overview.json
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_383.json
+[2026-12-26 23:48:21] INFO    | [1/18] Transfermarkt EREDIVISIE PSV Eindhoven: 누적 31명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_234.json
+[2026-12-26 23:48:21] INFO    | [2/18] Transfermarkt EREDIVISIE Feyenoord Rotterdam: 누적 62명
+[2026-12-26 23:48:21] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_610.json
+[2026-12-26 23:48:22] INFO    | [3/18] Transfermarkt EREDIVISIE Ajax Amsterdam: 누적 91명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_1090.json
+[2026-12-26 23:48:22] INFO    | [4/18] Transfermarkt EREDIVISIE AZ Alkmaar: 누적 121명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_317.json
+[2026-12-26 23:48:22] INFO    | [5/18] Transfermarkt EREDIVISIE FC Twente Enschede: 누적 149명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_306.json
+[2026-12-26 23:48:22] INFO    | [6/18] Transfermarkt EREDIVISIE SC Heerenveen: 누적 174명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_467.json
+[2026-12-26 23:48:22] INFO    | [7/18] Transfermarkt EREDIVISIE NEC Nijmegen: 누적 204명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_200.json
+[2026-12-26 23:48:22] INFO    | [8/18] Transfermarkt EREDIVISIE FC Utrecht: 누적 234명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_202.json
+[2026-12-26 23:48:22] INFO    | [9/18] Transfermarkt EREDIVISIE FC Groningen: 누적 263명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_468.json
+[2026-12-26 23:48:22] INFO    | [10/18] Transfermarkt EREDIVISIE Sparta Rotterdam: 누적 288명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_1435.json
+[2026-12-26 23:48:22] INFO    | [11/18] Transfermarkt EREDIVISIE Go Ahead Eagles: 누적 318명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_133.json
+[2026-12-26 23:48:22] INFO    | [12/18] Transfermarkt EREDIVISIE SC Cambuur Leeuwarden: 누적 347명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_385.json
+[2026-12-26 23:48:22] INFO    | [13/18] Transfermarkt EREDIVISIE Fortuna Sittard: 누적 372명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_1269.json
+[2026-12-26 23:48:22] INFO    | [14/18] Transfermarkt EREDIVISIE PEC Zwolle: 누적 399명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_403.json
+[2026-12-26 23:48:22] INFO    | [15/18] Transfermarkt EREDIVISIE Willem II Tilburg: 누적 428명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_1268.json
+[2026-12-26 23:48:22] INFO    | [16/18] Transfermarkt EREDIVISIE ADO Den Haag: 누적 457명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_798.json
+[2026-12-26 23:48:22] INFO    | [17/18] Transfermarkt EREDIVISIE Excelsior Rotterdam: 누적 483명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\club_1434.json
+[2026-12-26 23:48:22] INFO    | [18/18] Transfermarkt EREDIVISIE SC Telstar: 누적 510명
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:22] INFO    | Transfermarkt EREDIVISIE [stats_scorers]: 199건 파싱 -> 198명 결합
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:22] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:23] INFO    | Transfermarkt EREDIVISIE [stats_ga]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:23] INFO    | Transfermarkt EREDIVISIE [stats_cards]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\EREDIVISIE\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:23] INFO    | Transfermarkt EREDIVISIE [stats_gk]: 31건 파싱 -> 31명 결합
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\league_overview.json
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_720.json
+[2026-12-26 23:48:23] INFO    | [1/18] Transfermarkt LIGA_PORTUGAL FC Porto: 누적 29명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_294.json
+[2026-12-26 23:48:23] INFO    | [2/18] Transfermarkt LIGA_PORTUGAL SL Benfica: 누적 55명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_336.json
+[2026-12-26 23:48:23] INFO    | [3/18] Transfermarkt LIGA_PORTUGAL Sporting CP: 누적 84명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_1075.json
+[2026-12-26 23:48:23] INFO    | [4/18] Transfermarkt LIGA_PORTUGAL SC Braga: 누적 111명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_3329.json
+[2026-12-26 23:48:23] INFO    | [5/18] Transfermarkt LIGA_PORTUGAL FC Famalicão: 누적 137명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2420.json
+[2026-12-26 23:48:23] INFO    | [6/18] Transfermarkt LIGA_PORTUGAL Vitória Guimarães SC: 누적 167명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2521.json
+[2026-12-26 23:48:23] INFO    | [7/18] Transfermarkt LIGA_PORTUGAL FC Alverca: 누적 200명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2431.json
+[2026-12-26 23:48:23] INFO    | [8/18] Transfermarkt LIGA_PORTUGAL CF Estrela Amadora: 누적 229명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2425.json
+[2026-12-26 23:48:23] INFO    | [9/18] Transfermarkt LIGA_PORTUGAL Rio Ave FC: 누적 263명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_1465.json
+[2026-12-26 23:48:23] INFO    | [10/18] Transfermarkt LIGA_PORTUGAL GD Estoril Praia: 누적 292명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_8024.json
+[2026-12-26 23:48:23] INFO    | [11/18] Transfermarkt LIGA_PORTUGAL FC Arouca: 누적 319명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2424.json
+[2026-12-26 23:48:23] INFO    | [12/18] Transfermarkt LIGA_PORTUGAL Gil Vicente FC: 누적 347명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_979.json
+[2026-12-26 23:48:23] INFO    | [13/18] Transfermarkt LIGA_PORTUGAL Moreirense FC: 누적 374명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_3268.json
+[2026-12-26 23:48:23] INFO    | [14/18] Transfermarkt LIGA_PORTUGAL Casa Pia AC: 누적 403명
+[2026-12-26 23:48:23] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_2423.json
+[2026-12-26 23:48:24] INFO    | [15/18] Transfermarkt LIGA_PORTUGAL CD Santa Clara: 누적 429명
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_7788.json
+[2026-12-26 23:48:24] INFO    | [16/18] Transfermarkt LIGA_PORTUGAL Académico Viseu FC: 누적 458명
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_982.json
+[2026-12-26 23:48:24] INFO    | [17/18] Transfermarkt LIGA_PORTUGAL CD Nacional: 누적 490명
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\club_1301.json
+[2026-12-26 23:48:24] INFO    | [18/18] Transfermarkt LIGA_PORTUGAL CS Marítimo: 누적 520명
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:24] INFO    | Transfermarkt LIGA_PORTUGAL [stats_scorers]: 164건 파싱 -> 164명 결합
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:24] INFO    | Transfermarkt LIGA_PORTUGAL [stats_ga]: 234건 파싱 -> 232명 결합
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:24] INFO    | Transfermarkt LIGA_PORTUGAL [stats_cards]: 250건 파싱 -> 247명 결합
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\LIGA_PORTUGAL\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:24] INFO    | Transfermarkt LIGA_PORTUGAL [stats_gk]: 28건 파싱 -> 28명 결합
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\league_overview.json
+[2026-12-26 23:48:24] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_2282.json
+[2026-12-26 23:48:25] INFO    | [1/18] Transfermarkt JUPILER_PRO Club Brugge KV: 누적 28명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_3948.json
+[2026-12-26 23:48:25] INFO    | [2/18] Transfermarkt JUPILER_PRO Union Saint-Gilloise: 누적 54명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_1184.json
+[2026-12-26 23:48:25] INFO    | [3/18] Transfermarkt JUPILER_PRO KRC Genk: 누적 85명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_58.json
+[2026-12-26 23:48:25] INFO    | [4/18] Transfermarkt JUPILER_PRO RSC Anderlecht: 누적 118명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_157.json
+[2026-12-26 23:48:25] INFO    | [5/18] Transfermarkt JUPILER_PRO KAA Gent: 누적 152명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_3057.json
+[2026-12-26 23:48:25] INFO    | [6/18] Transfermarkt JUPILER_PRO Standard Liège: 누적 178명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_1096.json
+[2026-12-26 23:48:25] INFO    | [7/18] Transfermarkt JUPILER_PRO Royal Antwerp FC: 누적 210명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_968.json
+[2026-12-26 23:48:25] INFO    | [8/18] Transfermarkt JUPILER_PRO KVC Westerlo: 누적 241명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_475.json
+[2026-12-26 23:48:25] INFO    | [9/18] Transfermarkt JUPILER_PRO Sint-Truidense VV: 누적 268명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_172.json
+[2026-12-26 23:48:25] INFO    | [10/18] Transfermarkt JUPILER_PRO Royal Charleroi SC: 누적 294명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_520.json
+[2026-12-26 23:48:25] INFO    | [11/18] Transfermarkt JUPILER_PRO Cercle Brugge: 누적 322명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_2727.json
+[2026-12-26 23:48:25] INFO    | [12/18] Transfermarkt JUPILER_PRO Oud-Heverlee Leuven: 누적 356명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_354.json
+[2026-12-26 23:48:25] INFO    | [13/18] Transfermarkt JUPILER_PRO KV Mechelen: 누적 389명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_3508.json
+[2026-12-26 23:48:25] INFO    | [14/18] Transfermarkt JUPILER_PRO Zulte Waregem: 누적 415명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_5026.json
+[2026-12-26 23:48:25] INFO    | [15/18] Transfermarkt JUPILER_PRO Lommel SK: 누적 444명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_3901.json
+[2026-12-26 23:48:25] INFO    | [16/18] Transfermarkt JUPILER_PRO RAAL La Louvière: 누적 473명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_601.json
+[2026-12-26 23:48:25] INFO    | [17/18] Transfermarkt JUPILER_PRO KV Kortrijk: 누적 504명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\club_28643.json
+[2026-12-26 23:48:25] INFO    | [18/18] Transfermarkt JUPILER_PRO SK Beveren: 누적 533명
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p01.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p02.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p03.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p04.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p05.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p06.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p07.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_scorers_p08.json
+[2026-12-26 23:48:25] INFO    | Transfermarkt JUPILER_PRO [stats_scorers]: 176건 파싱 -> 172명 결합
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p01.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p02.json
+[2026-12-26 23:48:25] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p03.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p04.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p05.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p06.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p07.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p08.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p09.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_ga_p10.json
+[2026-12-26 23:48:26] INFO    | Transfermarkt JUPILER_PRO [stats_ga]: 249건 파싱 -> 242명 결합
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p01.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p02.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p03.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p04.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p05.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p06.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p07.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p08.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p09.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_cards_p10.json
+[2026-12-26 23:48:26] INFO    | Transfermarkt JUPILER_PRO [stats_cards]: 250건 파싱 -> 246명 결합
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_gk_p01.json
+[2026-12-26 23:48:26] INFO    | [SKIP/CACHE] raw\2026-27\JUPILER_PRO\transfermarkt\stats_gk_p02.json
+[2026-12-26 23:48:26] INFO    | Transfermarkt JUPILER_PRO [stats_gk]: 30건 파싱 -> 30명 결합
+[2026-12-26 23:48:26] INFO    | 다중 리그 합본 저장: data\raw_transfermarkt.json (4214명)
+[2026-12-26 23:48:26] INFO    | 로그 파일: logs\collect.log
