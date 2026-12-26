@@ -1,0 +1,639 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_0gZON3/shots",
+  "fetched_at": "2026-12-26T15:36:15.943111+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_0gZON3",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_2PRCBV",
+              "player": {
+                "id": "p_20V4U8",
+                "name": "Shion Shinkawa",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e7b655156ec4043c47cd0511ff957d58abeb54a9e7edce29e75dc8680de0d0ed.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 91.6,
+              "y": 40.97,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 52.2,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 5,
+              "event_type": "Miss",
+              "blocked_x": 103.1,
+              "blocked_y": 46.45
+            },
+            {
+              "id": "s_3FRMXe",
+              "player": {
+                "id": "p_0a4fh8",
+                "name": "Goduine Koyalipou",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/348a69fa20fc6b036c05023591ccffb6a8f592a38d5b2e28d6e9cfc03cafeaa3.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 101.11,
+              "y": 29.46,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 33.77,
+              "goal_crossed_z": 2.11,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 11,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 32.63,
+              "keeper": {
+                "id": "p_1WdLYp",
+                "name": "Leo Kokubo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98229908b902f9b62097cbe63b150adcf8e0f28323629c4454a2616de15ab544.webp"
+              }
+            },
+            {
+              "id": "s_1brt1Y",
+              "player": {
+                "id": "p_2fk1cf",
+                "name": "Samed Baždar",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/197748ba834e98740392bdef538a3dc6bd7909cb7d93f5e00a529e8bea10988b.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 100.64,
+              "y": 38.03,
+              "expected_goals": 0.33,
+              "expected_goals_on_target": 0.83,
+              "is_on_target": true,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 21,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_25sa1d",
+              "player": {
+                "id": "p_01XUuf",
+                "name": "Nelson Ishiwatari",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/82ff6dc9ad98cec68ad9697ce43c50a40ca54a69238e80e6cf48338f26e51e42.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 77.42,
+              "y": 34.31,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 23,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.2,
+              "blocked_y": 34
+            },
+            {
+              "id": "s_0sNDoO",
+              "player": {
+                "id": "p_4eh6nl",
+                "name": "Ilias Sebaoui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e42cc3b49c63bbfe2225bef41628c77c906f242528ff8367627b9b7ad65443a.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 94,
+              "y": 34,
+              "expected_goals": 0.79,
+              "expected_goals_on_target": 0.6,
+              "is_on_target": true,
+              "goal_crossed_y": 32.09,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "Penalty",
+              "minute": 25,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_2HaFFQ",
+              "player": {
+                "id": "p_29BeMc",
+                "name": "Ken Masui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9f856663bff4cba87ade92122c383d8871b086a2445c0bb15bf3f23eed22c674.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 85.39,
+              "y": 42.41,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.22,
+              "is_on_target": true,
+              "goal_crossed_y": 36.59,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 30,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.2,
+              "blocked_y": 34,
+              "keeper": {
+                "id": "p_1WdLYp",
+                "name": "Leo Kokubo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98229908b902f9b62097cbe63b150adcf8e0f28323629c4454a2616de15ab544.webp"
+              }
+            },
+            {
+              "id": "s_4GeJcL",
+              "player": {
+                "id": "p_3NN2i9",
+                "name": "Shandre Campbell",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7b9dce576562a25c9a45048ca33f12b2f754de1ae25070ca65428ea4db45dfdb.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 85.6,
+              "y": 24.28,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.37,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 33,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_14qKlN",
+              "player": {
+                "id": "p_4dpPVf",
+                "name": "Rudy Kohon",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e76873527f1289366ae289b61b90f51436d1ed4e6cf62c75de4399055c072cca.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 81.13,
+              "y": 28.96,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.3,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 33.62,
+              "keeper": {
+                "id": "p_1WdLYp",
+                "name": "Leo Kokubo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98229908b902f9b62097cbe63b150adcf8e0f28323629c4454a2616de15ab544.webp"
+              }
+            },
+            {
+              "id": "s_4FqStf",
+              "player": {
+                "id": "p_2wZpTB",
+                "name": "Joedrick Pupe",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ebfa08861f65e514b8e4fe19f9f06202ecc832a8a4549e143d02f78dd8739983.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 85.92,
+              "y": 48.98,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.54,
+              "goal_crossed_z": 6.27,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "Miss"
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_4ImkYb",
+              "player": {
+                "id": "p_3Yvjot",
+                "name": "Nathanaël Mbuku",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8094655f4f2dbba35af9b294fcb3160ce85da07337daa24e8af15067aec0dd2c.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 84.06,
+              "y": 23.65,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.18,
+              "goal_crossed_z": 2.53,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 47,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_1LCwPg",
+              "player": {
+                "id": "p_01XUuf",
+                "name": "Nelson Ishiwatari",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/82ff6dc9ad98cec68ad9697ce43c50a40ca54a69238e80e6cf48338f26e51e42.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 85.71,
+              "y": 42.29,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.86,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 51,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.76,
+              "blocked_y": 36.75
+            },
+            {
+              "id": "s_2iHToa",
+              "player": {
+                "id": "p_0IipWa",
+                "name": "Axel Drouhin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d561c8e681d147a25d4cd6958b41d72b3da07fea39a37bd0358eebb041a960f8.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 6.08,
+              "y": 31.1,
+              "expected_goals": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 37.43,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 52,
+              "event_type": "Goal",
+              "is_own_goal": true,
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_3EceyE",
+              "player": {
+                "id": "p_20V4U8",
+                "name": "Shion Shinkawa",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e7b655156ec4043c47cd0511ff957d58abeb54a9e7edce29e75dc8680de0d0ed.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 103.2,
+              "y": 30.3,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.12,
+              "goal_crossed_z": 1.61,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 55,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2A0y4O",
+              "player": {
+                "id": "p_3Yvjot",
+                "name": "Nathanaël Mbuku",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8094655f4f2dbba35af9b294fcb3160ce85da07337daa24e8af15067aec0dd2c.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 84.29,
+              "y": 30.26,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.67,
+              "is_on_target": true,
+              "goal_crossed_y": 37.28,
+              "goal_crossed_z": 0.89,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 58,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_4PBYSU",
+              "player": {
+                "id": "p_2fk1cf",
+                "name": "Samed Baždar",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/197748ba834e98740392bdef538a3dc6bd7909cb7d93f5e00a529e8bea10988b.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 94.39,
+              "y": 56.46,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 1.62,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 35.53,
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_0wRw7W",
+              "player": {
+                "id": "p_3FVC58",
+                "name": "Suf Podgoreanu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a77adb373f977e835deed7fc516e63b58f76dbff20e9ccada94325d219861ae8.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 84.85,
+              "y": 37.86,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 4.1,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 66,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4bCSgU",
+              "player": {
+                "id": "p_0kF0yb",
+                "name": "Lenn De Smet",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c8d37f7aa95fb9cbd9e7ae40d88e35433ae136778740f3caef9b1f673b528e86.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 103.39,
+              "y": 40.39,
+              "expected_goals": 0.6,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 37.28,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 70,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1WdLYp",
+                "name": "Leo Kokubo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98229908b902f9b62097cbe63b150adcf8e0f28323629c4454a2616de15ab544.webp"
+              }
+            },
+            {
+              "id": "s_1aMjuh",
+              "player": {
+                "id": "p_1Ci29z",
+                "name": "Brecht Dejaeghere",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8874ae57ce6582506380f36500de0fab33371b5d999843a94c8f68f50ae87a72.webp"
+              },
+              "team_id": "t_3F5Qx8",
+              "x": 81.81,
+              "y": 37.36,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 6.03,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 72,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4dW7re",
+              "player": {
+                "id": "p_3EA1YY",
+                "name": "Kaito Matsuzawa",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa74bd5294fd474a4d9aa5b45386a33cc325c2471e3aa0c3d949ff343a544b53.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 90.6,
+              "y": 51.01,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 33.24,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 35.68,
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_0Dq3ZY",
+              "player": {
+                "id": "p_3foDML",
+                "name": "Arbnor Muja",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5e106831b1741adf03dc50d963ddc312088c7203663bdb0c47e2af429b79ed2b.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 99.78,
+              "y": 28.62,
+              "expected_goals": 0.31,
+              "expected_goals_on_target": 0.63,
+              "is_on_target": true,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 1.67,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4S9uUw",
+                "name": "Marko Ilić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c2e7befb8825c5ccfbb0ccc682ddf1a593ca372bca9ccc88b875eb73618d9e16.webp"
+              }
+            },
+            {
+              "id": "s_4bmd73",
+              "player": {
+                "id": "p_4eh6nl",
+                "name": "Ilias Sebaoui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e42cc3b49c63bbfe2225bef41628c77c906f242528ff8367627b9b7ad65443a.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 98.15,
+              "y": 47.22,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.13,
+              "goal_crossed_z": 5.55,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 79,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3HlNfx",
+              "player": {
+                "id": "p_3EA1YY",
+                "name": "Kaito Matsuzawa",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa74bd5294fd474a4d9aa5b45386a33cc325c2471e3aa0c3d949ff343a544b53.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 100.45,
+              "y": 36.29,
+              "expected_goals": 0.61,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.74,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 84,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_3WiXSs",
+              "player": {
+                "id": "p_2fk1cf",
+                "name": "Samed Baždar",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/197748ba834e98740392bdef538a3dc6bd7909cb7d93f5e00a529e8bea10988b.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 91.3,
+              "y": 49.96,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 25.65,
+              "goal_crossed_z": 0.71,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2tYbBv",
+              "player": {
+                "id": "p_3EA1YY",
+                "name": "Kaito Matsuzawa",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa74bd5294fd474a4d9aa5b45386a33cc325c2471e3aa0c3d949ff343a544b53.webp"
+              },
+              "team_id": "t_11R95l",
+              "x": 92,
+              "y": 42.35,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.86,
+              "blocked_y": 37.71,
+              "minute_added": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

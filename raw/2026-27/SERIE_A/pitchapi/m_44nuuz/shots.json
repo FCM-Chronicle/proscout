@@ -1,0 +1,467 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_44nuuz/shots",
+  "fetched_at": "2026-12-26T17:11:06.794031+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_44nuuz",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0Giz5p",
+              "player": {
+                "id": "p_4QJ6Am",
+                "name": "Junior Messias",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f538819e892ee868f2a8967e7508acadc876b8bb575ef8cd94de22e62cf6cd90.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 81.25,
+              "y": 28.2,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "IndividualPlay",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.6,
+              "blocked_y": 29.63
+            },
+            {
+              "id": "s_0lK8BI",
+              "player": {
+                "id": "p_4QJ6Am",
+                "name": "Junior Messias",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f538819e892ee868f2a8967e7508acadc876b8bb575ef8cd94de22e62cf6cd90.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 90.2,
+              "y": 44.42,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.31,
+              "goal_crossed_z": 0.49,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 3,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 36.36,
+              "keeper": {
+                "id": "p_3dimQT",
+                "name": "Edoardo Corvi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/36a8d153efdd5375bb223d1aa009e5b38aaa0537d50c0f96b9b8d26ea594af01.webp"
+              }
+            },
+            {
+              "id": "s_0oJYD3",
+              "player": {
+                "id": "p_2ZtH20",
+                "name": "Milutin Osmajić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6bcc95f6647a61ef9ea8dbe65d22cb8da4f989af7937cf1266a6773b3b11ff8e.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 98.63,
+              "y": 47.57,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 18,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.59,
+              "blocked_y": 45.54
+            },
+            {
+              "id": "s_3lfSGy",
+              "player": {
+                "id": "p_21VJXk",
+                "name": "Leo Østigård",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a9d5b6fbf52642dc58839f26f8dc22e9e24110049137cb26819dc2a923ec86d4.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 95.06,
+              "y": 29.55,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 30,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 32.47,
+              "keeper": {
+                "id": "p_3dimQT",
+                "name": "Edoardo Corvi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/36a8d153efdd5375bb223d1aa009e5b38aaa0537d50c0f96b9b8d26ea594af01.webp"
+              }
+            },
+            {
+              "id": "s_49EJd3",
+              "player": {
+                "id": "p_21VJXk",
+                "name": "Leo Østigård",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a9d5b6fbf52642dc58839f26f8dc22e9e24110049137cb26819dc2a923ec86d4.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 92.5,
+              "y": 35.45,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 22.74,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 32,
+              "event_type": "Miss",
+              "blocked_x": 97.86,
+              "blocked_y": 24.96
+            },
+            {
+              "id": "s_32Nqz9",
+              "player": {
+                "id": "p_4INIHb",
+                "name": "David Romero",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/193ad43625ba945689bb1c80a2ac0c56487dea5a9e87602ed4c93fee5d71c423.webp"
+              },
+              "team_id": "t_2QjZae",
+              "x": 87.32,
+              "y": 29.3,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.33,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 38,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_17aXXz",
+                "name": "Justin Bijlow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dee4eb777ec365937052457293f875d9e7394fb1718505b45e106dc99a865a99.webp"
+              }
+            },
+            {
+              "id": "s_24jwYK",
+              "player": {
+                "id": "p_4Tkrox",
+                "name": "El Bilal Touré",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d78ec337df3a9f493c63fed26055f27c96b89a5ded5f9c0b7ede92e53e3f64d.webp"
+              },
+              "team_id": "t_2QjZae",
+              "x": 101.3,
+              "y": 26.94,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 5.18,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 43,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2REUJb",
+              "player": {
+                "id": "p_3b9Zl8",
+                "name": "Tommaso Baldanzi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/86edc1208626fd186411d0e8de8b7c3d7cfd08c8a982acbcd284214dc281e514.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 81.25,
+              "y": 32.86,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.14,
+              "goal_crossed_z": 6.27,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "Miss",
+              "minute_added": 1
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_3ZdRoR",
+              "player": {
+                "id": "p_4QJ6Am",
+                "name": "Junior Messias",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f538819e892ee868f2a8967e7508acadc876b8bb575ef8cd94de22e62cf6cd90.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 93.8,
+              "y": 26.4,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.12,
+              "is_on_target": true,
+              "goal_crossed_y": 35.83,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 53,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 31.64,
+              "keeper": {
+                "id": "p_3dimQT",
+                "name": "Edoardo Corvi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/36a8d153efdd5375bb223d1aa009e5b38aaa0537d50c0f96b9b8d26ea594af01.webp"
+              }
+            },
+            {
+              "id": "s_1ZBTKX",
+              "player": {
+                "id": "p_4QJ6Am",
+                "name": "Junior Messias",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f538819e892ee868f2a8967e7508acadc876b8bb575ef8cd94de22e62cf6cd90.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 83.61,
+              "y": 26.29,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.83,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 66,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.53,
+              "blocked_y": 27.95
+            },
+            {
+              "id": "s_3y7x9R",
+              "player": {
+                "id": "p_4QJ6Am",
+                "name": "Junior Messias",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f538819e892ee868f2a8967e7508acadc876b8bb575ef8cd94de22e62cf6cd90.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 83.61,
+              "y": 28.79,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.05,
+              "is_on_target": true,
+              "goal_crossed_y": 35.3,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 68,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 34.38,
+              "keeper": {
+                "id": "p_3dimQT",
+                "name": "Edoardo Corvi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/36a8d153efdd5375bb223d1aa009e5b38aaa0537d50c0f96b9b8d26ea594af01.webp"
+              }
+            },
+            {
+              "id": "s_3yrUhY",
+              "player": {
+                "id": "p_2ZtH20",
+                "name": "Milutin Osmajić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6bcc95f6647a61ef9ea8dbe65d22cb8da4f989af7937cf1266a6773b3b11ff8e.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 86.57,
+              "y": 47.57,
+              "expected_goals": 0.37,
+              "expected_goals_on_target": 0.64,
+              "is_on_target": true,
+              "goal_crossed_y": 31.41,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 70,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3dimQT",
+                "name": "Edoardo Corvi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/36a8d153efdd5375bb223d1aa009e5b38aaa0537d50c0f96b9b8d26ea594af01.webp"
+              }
+            },
+            {
+              "id": "s_1rZSDb",
+              "player": {
+                "id": "p_4Qzxly",
+                "name": "Pontus Almqvist",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5e7adcda1f473d0ba4e35fc5e00b9c52bc669f4176939eb7a0c5ea505b7c07c9.webp"
+              },
+              "team_id": "t_2QjZae",
+              "x": 93.6,
+              "y": 42.06,
+              "expected_goals": 0.25,
+              "expected_goals_on_target": 0.39,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 80,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_17aXXz",
+                "name": "Justin Bijlow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dee4eb777ec365937052457293f875d9e7394fb1718505b45e106dc99a865a99.webp"
+              }
+            },
+            {
+              "id": "s_3McGsL",
+              "player": {
+                "id": "p_1Z0vqr",
+                "name": "Christian Ordóñez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b5dcd4ad943762205d59e85c5e448e78087421f3cec7a6cf10a78f0c3e2b3906.webp"
+              },
+              "team_id": "t_2QjZae",
+              "x": 78.32,
+              "y": 37.43,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.11,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 84,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3k1wmo",
+              "player": {
+                "id": "p_2aXR2P",
+                "name": "Vítinha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ab3355134a3da6f224ffc0ca9db885c13204527df4073f21fff99c0997b18cf0.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 97.47,
+              "y": 47.99,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.75,
+              "goal_crossed_z": 3.98,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 89,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_01XoVd",
+              "player": {
+                "id": "p_2aXR2P",
+                "name": "Vítinha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ab3355134a3da6f224ffc0ca9db885c13204527df4073f21fff99c0997b18cf0.webp"
+              },
+              "team_id": "t_24sV8w",
+              "x": 100.16,
+              "y": 47.29,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 100.73,
+              "blocked_y": 45.54,
+              "minute_added": 4
+            },
+            {
+              "id": "s_0X4NbH",
+              "player": {
+                "id": "p_2hIlsS",
+                "name": "Nesta Elphege",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8583b6c39edee6da05ba6e00814de6c6ebb75445df216a327a1c5ccb71a41310.webp"
+              },
+              "team_id": "t_2QjZae",
+              "x": 96.03,
+              "y": 21.97,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 37.58,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.8,
+              "blocked_y": 23.23,
+              "minute_added": 6
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

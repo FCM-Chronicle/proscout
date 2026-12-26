@@ -1,0 +1,712 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_16Pqtw/shots",
+  "fetched_at": "2026-12-26T17:12:49.795049+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_16Pqtw",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0gDhUn",
+              "player": {
+                "id": "p_44VTDO",
+                "name": "Federico Dimarco",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f88d4ce1d38c913742ba47eab913488411d93c253a3fb8f215453e37620e702e.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 80.12,
+              "y": 16.78,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 33.39,
+              "goal_crossed_z": 5.43,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 3,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1GhGsE",
+              "player": {
+                "id": "p_1SrTJ3",
+                "name": "Oumar Ngom",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e151873efcacc22e10da3eee39942f3383473876a492cfcedae87e49dbc592fe.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 85.49,
+              "y": 23.58,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 2.48,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 5,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_0dSPdy",
+              "player": {
+                "id": "p_322ENY",
+                "name": "Amar Fatah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/42665ddd59707eb4b030952089286e8bc64c37081684339104b0936acd247b61.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 102.16,
+              "y": 32.7,
+              "expected_goals": 0.38,
+              "expected_goals_on_target": 0.3,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 10,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 32.93,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_1uqpVP",
+              "player": {
+                "id": "p_2biLpd",
+                "name": "Willem Geubbels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/265d838f317aa06aa90aaedbf1ca7387527d39870c7070d3e3db18dd8a5ed713.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 89.8,
+              "y": 25.88,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 10,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.2,
+              "blocked_y": 27.19
+            },
+            {
+              "id": "s_2BArH4",
+              "player": {
+                "id": "p_0xy1CQ",
+                "name": "Lautaro Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b235b41e8c8f7b21d5d4688716545e85287af2c77b5ec61bb0aa73c4ee86ff62.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 85.39,
+              "y": 33.77,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 2.07,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "AttemptSaved",
+              "blocked_x": 98.92,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_4CPbxt",
+              "player": {
+                "id": "p_1byU8g",
+                "name": "Francesco Pio Esposito",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/361ccc535738457a0243002f6424689fc122b0a9d05b4cc7ea7d0fd677add9a1.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 101.97,
+              "y": 37.86,
+              "expected_goals": 0.26,
+              "expected_goals_on_target": 0.37,
+              "is_on_target": true,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 1.62,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 15,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_4OPPKa",
+              "player": {
+                "id": "p_1wC8F4",
+                "name": "Nicolò Barella",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f3f573d2705b6a4571b4d7287d4bfa17826a939d7438a6e2ec89298e0081c317.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 86.67,
+              "y": 31.25,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0.8,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 17,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_4ZD2cU",
+              "player": {
+                "id": "p_2biLpd",
+                "name": "Willem Geubbels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/265d838f317aa06aa90aaedbf1ca7387527d39870c7070d3e3db18dd8a5ed713.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 96.32,
+              "y": 25.71,
+              "expected_goals": 0.26,
+              "expected_goals_on_target": 0.24,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 26,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.35,
+              "blocked_y": 29.3,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_1j18RW",
+              "player": {
+                "id": "p_0xy1CQ",
+                "name": "Lautaro Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b235b41e8c8f7b21d5d4688716545e85287af2c77b5ec61bb0aa73c4ee86ff62.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 93.1,
+              "y": 34.92,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 28,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 34.53,
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_2Vsbp2",
+              "player": {
+                "id": "p_1SrTJ3",
+                "name": "Oumar Ngom",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e151873efcacc22e10da3eee39942f3383473876a492cfcedae87e49dbc592fe.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 78.77,
+              "y": 39.04,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.93,
+              "goal_crossed_z": 6.39,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 38,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3mpcMk",
+              "player": {
+                "id": "p_322ENY",
+                "name": "Amar Fatah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/42665ddd59707eb4b030952089286e8bc64c37081684339104b0936acd247b61.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 88.29,
+              "y": 40.89,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.79,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3zOhof",
+              "player": {
+                "id": "p_1wC8F4",
+                "name": "Nicolò Barella",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f3f573d2705b6a4571b4d7287d4bfa17826a939d7438a6e2ec89298e0081c317.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 97.28,
+              "y": 35.68,
+              "expected_goals": 0.73,
+              "expected_goals_on_target": 0.78,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.59,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 43,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_0oJnkt",
+              "player": {
+                "id": "p_1SrTJ3",
+                "name": "Oumar Ngom",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e151873efcacc22e10da3eee39942f3383473876a492cfcedae87e49dbc592fe.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 79.67,
+              "y": 24.21,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.02,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 48,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_39dmGq",
+              "player": {
+                "id": "p_2biLpd",
+                "name": "Willem Geubbels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/265d838f317aa06aa90aaedbf1ca7387527d39870c7070d3e3db18dd8a5ed713.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 95.93,
+              "y": 28.12,
+              "expected_goals": 0.5,
+              "expected_goals_on_target": 0.39,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 55,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_1xKxAA",
+              "player": {
+                "id": "p_1SrTJ3",
+                "name": "Oumar Ngom",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e151873efcacc22e10da3eee39942f3383473876a492cfcedae87e49dbc592fe.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 81.92,
+              "y": 26,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.17,
+              "blocked_y": 26.94
+            },
+            {
+              "id": "s_2jY5YU",
+              "player": {
+                "id": "p_13ky84",
+                "name": "Konan N’Dri",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fb1475cab01952d087e87629a4b676364a4856f1e8208d4a26b033f6499d638f.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 79.11,
+              "y": 19.23,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 32.86,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 31.1,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_16owZq",
+              "player": {
+                "id": "p_40MD9D",
+                "name": "Antonino Gallo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fb024de0fd26db55b45d3228c37cacb155de88b6f143196d994310d71d229875.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 74.83,
+              "y": 23.79,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.46,
+              "goal_crossed_z": 5.91,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2iwepL",
+              "player": {
+                "id": "p_0KvUBa",
+                "name": "Marcus Thuram",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b4f754e26ef53824a4833942fcbccb993dc0d3867f989be7768e65d6b3472d99.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 93.8,
+              "y": 25.3,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0.88,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_2XrD2F",
+              "player": {
+                "id": "p_07ji7G",
+                "name": "Olaf Gorter",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7bfa376251aff32881f0b7d95165cbecc1410f9cf970ebcf89d0dd878b831f37.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 97.96,
+              "y": 30.24,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 67.8,
+              "goal_crossed_z": 0.09,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "Miss",
+              "blocked_x": 99.02,
+              "blocked_y": 53.67
+            },
+            {
+              "id": "s_3FS8Bt",
+              "player": {
+                "id": "p_1SrTJ3",
+                "name": "Oumar Ngom",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e151873efcacc22e10da3eee39942f3383473876a492cfcedae87e49dbc592fe.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 85.6,
+              "y": 51.15,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 34.84,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_0u1iXM",
+              "player": {
+                "id": "p_13ky84",
+                "name": "Konan N’Dri",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fb1475cab01952d087e87629a4b676364a4856f1e8208d4a26b033f6499d638f.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 86.67,
+              "y": 19.45,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.21,
+              "goal_crossed_z": 3.98,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 77,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1IsoZv",
+              "player": {
+                "id": "p_1x2LvW",
+                "name": "Danilo Veiga",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6d6b9f1b108bfb4a20036aa0ffde6a43698305ee35663c916692cb23280b5865.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 89.7,
+              "y": 19.3,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 35.3,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 82,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 30.95,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_1tcrPx",
+              "player": {
+                "id": "p_0CgEhq",
+                "name": "Ange-Yoan Bonny",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9198dadd232eca79736cce7fc17566efee72ed7444c287f5f7bb9579feb06de6.webp"
+              },
+              "team_id": "t_3CPHHF",
+              "x": 95.16,
+              "y": 42.29,
+              "expected_goals": 0.32,
+              "expected_goals_on_target": 0.28,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 83,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4MJ3IM",
+                "name": "Wladimiro Falcone",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/137e7e116e159c82a064048ff05466e1fa4681ddc825053f1f532528270034ad.webp"
+              }
+            },
+            {
+              "id": "s_34BIR7",
+              "player": {
+                "id": "p_2biLpd",
+                "name": "Willem Geubbels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/265d838f317aa06aa90aaedbf1ca7387527d39870c7070d3e3db18dd8a5ed713.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 100.26,
+              "y": 19.87,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.06,
+              "is_on_target": true,
+              "goal_crossed_y": 32.25,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 86,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 30.57,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            },
+            {
+              "id": "s_2DJ5e6",
+              "player": {
+                "id": "p_2biLpd",
+                "name": "Willem Geubbels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/265d838f317aa06aa90aaedbf1ca7387527d39870c7070d3e3db18dd8a5ed713.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 90.2,
+              "y": 36.75,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.55,
+              "goal_crossed_z": 0.09,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 89,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4OfvU5",
+              "player": {
+                "id": "p_07ji7G",
+                "name": "Olaf Gorter",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7bfa376251aff32881f0b7d95165cbecc1410f9cf970ebcf89d0dd878b831f37.webp"
+              },
+              "team_id": "t_35suku",
+              "x": 78.09,
+              "y": 33.31,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.12,
+              "is_on_target": true,
+              "goal_crossed_y": 34.76,
+              "goal_crossed_z": 1.5,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 33.7,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_3JQFv2",
+                "name": "Ivan Provedel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7c3939dbc508fa82ad9c77b85f165054fad4aacbe6a1d3bc24120e5abaef1b01.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

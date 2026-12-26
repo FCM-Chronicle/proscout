@@ -1,0 +1,2033 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1pNRoG/advanced/players",
+  "fetched_at": "2026-12-26T15:26:57.915729+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1pNRoG",
+      "sorted_by": "possession_value.vaep_total",
+      "players": [
+        {
+          "player": {
+            "id": "p_1ZJwcE",
+            "name": "Vincent Marchetti",
+            "shirt_number": 4
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 13,
+          "actions": 12,
+          "possession_value": {
+            "xt_total": -0.0047,
+            "vaep_total": 0.8224,
+            "vaep_offensive": 0.8288,
+            "vaep_defensive": -0.0064,
+            "pv_total": 0.838,
+            "pv_offensive": 0.8402,
+            "pv_defensive": -0.0023
+          },
+          "passing": {
+            "passes": 6,
+            "pass_accuracy": 100,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 2,
+            "carry_distance": 15.5,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 9.1,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 1
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.4344,
+            "xg_buildup": 0.0242
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_35pSxu",
+            "name": "Samir Chergui",
+            "shirt_number": 31
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 72,
+          "possession_value": {
+            "xt_total": 0.0403,
+            "vaep_total": 0.7494,
+            "vaep_offensive": 0.7808,
+            "vaep_defensive": -0.0314,
+            "pv_total": 0.8005,
+            "pv_offensive": 0.7801,
+            "pv_defensive": 0.0204
+          },
+          "passing": {
+            "passes": 52,
+            "pass_accuracy": 90.4,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 7,
+            "carry_distance": 64.7,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 24.5,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 1,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "defensive": 1
+            },
+            "xag": 0,
+            "xg_chain": 0.3585,
+            "xg_buildup": 0.3585
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 3,
+            "blocks": 1,
+            "clearances": 4,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_3XciD6",
+            "name": "Maxime Lopez",
+            "shirt_number": 20
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 129,
+          "possession_value": {
+            "xt_total": 0.0289,
+            "vaep_total": 0.3254,
+            "vaep_offensive": 0.29,
+            "vaep_defensive": 0.0354,
+            "pv_total": 0.2544,
+            "pv_offensive": 0.2153,
+            "pv_defensive": 0.0391
+          },
+          "passing": {
+            "passes": 102,
+            "pass_accuracy": 96.1,
+            "progressive_passes": 2,
+            "progressive_pass_distance": 77.8,
+            "passes_into_box": 1,
+            "key_passes": 2,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 18,
+            "carry_distance": 204.5,
+            "progressive_carries": 2,
+            "progressive_carry_distance": 112.5,
+            "carries_into_final_third": 2,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 1,
+            "miscontrols": 0,
+            "dispossessed": 2
+          },
+          "creation": {
+            "sca": 4,
+            "gca": 0,
+            "chances_created": 2,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3,
+              "pass_dead": 1
+            },
+            "xag": 0.1494,
+            "xg_chain": 0.8238,
+            "xg_buildup": 0.8238
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 3,
+            "duels_won": 1,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_1zilbf",
+            "name": "Pierre Lees-Melou",
+            "shirt_number": 33
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 117,
+          "possession_value": {
+            "xt_total": 0.1255,
+            "vaep_total": 0.2262,
+            "vaep_offensive": 0.1388,
+            "vaep_defensive": 0.0873,
+            "pv_total": 0.0764,
+            "pv_offensive": 0.0362,
+            "pv_defensive": 0.0403
+          },
+          "passing": {
+            "passes": 81,
+            "pass_accuracy": 95.1,
+            "progressive_passes": 4,
+            "progressive_pass_distance": 66.2,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 15,
+            "carry_distance": 120.1,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 35.8,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 1,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 4,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3,
+              "defensive": 1
+            },
+            "xag": 0.0296,
+            "xg_chain": 0.8437,
+            "xg_buildup": 0.8437
+          },
+          "defending": {
+            "tackles": 8,
+            "interceptions": 5,
+            "blocks": 1,
+            "clearances": 3,
+            "duels_won": 5,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_1jpVA4",
+            "name": "Diego Coppola",
+            "shirt_number": 42
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 96,
+          "possession_value": {
+            "xt_total": 0.0679,
+            "vaep_total": 0.209,
+            "vaep_offensive": 0.1865,
+            "vaep_defensive": 0.0225,
+            "pv_total": 0.1531,
+            "pv_offensive": 0.1474,
+            "pv_defensive": 0.0057
+          },
+          "passing": {
+            "passes": 73,
+            "pass_accuracy": 89,
+            "progressive_passes": 3,
+            "progressive_pass_distance": 66.2,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 8,
+            "carry_distance": 63.2,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 36.7,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 1.0601,
+            "xg_buildup": 1.0601
+          },
+          "defending": {
+            "tackles": 2,
+            "interceptions": 1,
+            "blocks": 1,
+            "clearances": 5,
+            "duels_won": 2,
+            "aerials": 3,
+            "aerials_won": 2
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_08HTej",
+            "name": "Mohamed Abdelmonem",
+            "shirt_number": 5
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 72,
+          "actions": 102,
+          "possession_value": {
+            "xt_total": 0.1855,
+            "vaep_total": 0.1978,
+            "vaep_offensive": 0.225,
+            "vaep_defensive": -0.0271,
+            "pv_total": 0.1414,
+            "pv_offensive": 0.1668,
+            "pv_defensive": -0.0254
+          },
+          "passing": {
+            "passes": 80,
+            "pass_accuracy": 93.8,
+            "progressive_passes": 11,
+            "progressive_pass_distance": 196.9,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 2
+          },
+          "carrying": {
+            "carries": 11,
+            "carry_distance": 106.3,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 71.1,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 3,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3
+            },
+            "xag": 0,
+            "xg_chain": 0.5567,
+            "xg_buildup": 0.5567
+          },
+          "defending": {
+            "tackles": 4,
+            "interceptions": 3,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 3,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_0FHJT7",
+            "name": "Kevin Trapp",
+            "shirt_number": 1
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 66,
+          "possession_value": {
+            "xt_total": 0.0321,
+            "vaep_total": 0.1651,
+            "vaep_offensive": 0.0964,
+            "vaep_defensive": 0.0687,
+            "pv_total": 0.0513,
+            "pv_offensive": 0.0159,
+            "pv_defensive": 0.0354
+          },
+          "passing": {
+            "passes": 43,
+            "pass_accuracy": 86,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 10,
+            "carry_distance": 85.4,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 55,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.9917,
+            "xg_buildup": 0.9917
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": {
+            "claims": 0,
+            "claims_won": 0,
+            "claim_rate": null,
+            "sweeper_actions": 10,
+            "distributions": 46,
+            "launches": 11,
+            "launch_pct": 23.9,
+            "avg_pass_length": 27.1,
+            "distribution_accuracy": 80.4
+          }
+        },
+        {
+          "player": {
+            "id": "p_1hpZyB",
+            "name": "Xavier Mandza",
+            "shirt_number": 35
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 126,
+          "possession_value": {
+            "xt_total": 0.0843,
+            "vaep_total": 0.1465,
+            "vaep_offensive": 0.1426,
+            "vaep_defensive": 0.0039,
+            "pv_total": 0.0959,
+            "pv_offensive": 0.07,
+            "pv_defensive": 0.0259
+          },
+          "passing": {
+            "passes": 89,
+            "pass_accuracy": 93.3,
+            "progressive_passes": 9,
+            "progressive_pass_distance": 175.2,
+            "passes_into_box": 1,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 15,
+            "carry_distance": 249.4,
+            "progressive_carries": 2,
+            "progressive_carry_distance": 138,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 2,
+            "take_ons_won": 1,
+            "miscontrols": 1,
+            "dispossessed": 1
+          },
+          "creation": {
+            "sca": 3,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3
+            },
+            "xag": 0.0174,
+            "xg_chain": 0.6104,
+            "xg_buildup": 0.5054
+          },
+          "defending": {
+            "tackles": 3,
+            "interceptions": 3,
+            "blocks": 0,
+            "clearances": 3,
+            "duels_won": 2,
+            "aerials": 1,
+            "aerials_won": 1
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_2DnhwS",
+            "name": "Gauthier Hein",
+            "shirt_number": 7
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 90,
+          "possession_value": {
+            "xt_total": 0.114,
+            "vaep_total": 0.1352,
+            "vaep_offensive": 0.1649,
+            "vaep_defensive": -0.0297,
+            "pv_total": 0.1187,
+            "pv_offensive": 0.1198,
+            "pv_defensive": -0.0011
+          },
+          "passing": {
+            "passes": 67,
+            "pass_accuracy": 91,
+            "progressive_passes": 9,
+            "progressive_pass_distance": 145.6,
+            "passes_into_box": 6,
+            "key_passes": 3,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 2,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 9,
+            "carry_distance": 128.6,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 52.1,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 4,
+            "take_ons_won": 0,
+            "miscontrols": 4,
+            "dispossessed": 2
+          },
+          "creation": {
+            "sca": 5,
+            "gca": 0,
+            "chances_created": 3,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 4,
+              "pass_dead": 1
+            },
+            "xag": 0.0579,
+            "xg_chain": 0.6199,
+            "xg_buildup": 0.5472
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_39IatT",
+            "name": "Patrick Zabi",
+            "shirt_number": 8
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 24,
+          "actions": 20,
+          "possession_value": {
+            "xt_total": 0.1495,
+            "vaep_total": 0.114,
+            "vaep_offensive": 0.1316,
+            "vaep_defensive": -0.0176,
+            "pv_total": 0.1306,
+            "pv_offensive": 0.1303,
+            "pv_defensive": 0.0004
+          },
+          "passing": {
+            "passes": 11,
+            "pass_accuracy": 72.7,
+            "progressive_passes": 2,
+            "progressive_pass_distance": 17.1,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 1,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 5,
+            "carry_distance": 139.9,
+            "progressive_carries": 3,
+            "progressive_carry_distance": 123.9,
+            "carries_into_final_third": 4,
+            "carries_into_box": 1,
+            "take_ons": 1,
+            "take_ons_won": 1,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 2,
+            "gca": 1,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 2
+            },
+            "xag": 0.2608,
+            "xg_chain": 0.9471,
+            "xg_buildup": 0.6863
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 1,
+            "aerials": 1,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_3ngpOg",
+            "name": "Yéhvann Diouf",
+            "shirt_number": 23
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 78,
+          "possession_value": {
+            "xt_total": 0.0405,
+            "vaep_total": 0.0709,
+            "vaep_offensive": 0.0733,
+            "vaep_defensive": -0.0023,
+            "pv_total": 0.0256,
+            "pv_offensive": 0.0117,
+            "pv_defensive": 0.0139
+          },
+          "passing": {
+            "passes": 62,
+            "pass_accuracy": 93.5,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 8,
+            "carry_distance": 57.4,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 48.9,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.1912,
+            "xg_buildup": 0.1912
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": {
+            "claims": 0,
+            "claims_won": 0,
+            "claim_rate": null,
+            "sweeper_actions": 37,
+            "distributions": 66,
+            "launches": 6,
+            "launch_pct": 9.1,
+            "avg_pass_length": 21.4,
+            "distribution_accuracy": 93.9
+          }
+        },
+        {
+          "player": {
+            "id": "p_3fj7Mu",
+            "name": "Rudy Matondo",
+            "shirt_number": 23
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 33,
+          "actions": 21,
+          "possession_value": {
+            "xt_total": 0.052,
+            "vaep_total": 0.0602,
+            "vaep_offensive": 0.0431,
+            "vaep_defensive": 0.0171,
+            "pv_total": 0.0403,
+            "pv_offensive": 0.0411,
+            "pv_defensive": -0.0008
+          },
+          "passing": {
+            "passes": 10,
+            "pass_accuracy": 100,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 4,
+            "carry_distance": 27.2,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 8.5,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 3,
+            "take_ons_won": 1,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 3,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 2,
+              "shot": 1
+            },
+            "xag": 0.0465,
+            "xg_chain": 0.7722,
+            "xg_buildup": 0.1736
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 2,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_47SzIF",
+            "name": "Hamari Traoré",
+            "shirt_number": 14
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 13,
+          "actions": 10,
+          "possession_value": {
+            "xt_total": 0.0286,
+            "vaep_total": 0.0353,
+            "vaep_offensive": 0.0444,
+            "vaep_defensive": -0.0091,
+            "pv_total": 0.0263,
+            "pv_offensive": 0.0221,
+            "pv_defensive": 0.0042
+          },
+          "passing": {
+            "passes": 6,
+            "pass_accuracy": 100,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 1,
+            "carry_distance": 108.3,
+            "progressive_carries": 1,
+            "progressive_carry_distance": 73.3,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.0242,
+            "xg_buildup": 0.0242
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_34dAUG",
+            "name": "Sofiane Diop",
+            "shirt_number": 10
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 78,
+          "possession_value": {
+            "xt_total": 0.0769,
+            "vaep_total": 0.0329,
+            "vaep_offensive": 0.0541,
+            "vaep_defensive": -0.0212,
+            "pv_total": 0.0188,
+            "pv_offensive": 0.028,
+            "pv_defensive": -0.0092
+          },
+          "passing": {
+            "passes": 53,
+            "pass_accuracy": 84.9,
+            "progressive_passes": 8,
+            "progressive_pass_distance": 119.3,
+            "passes_into_box": 3,
+            "key_passes": 2,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 11,
+            "carry_distance": 132.2,
+            "progressive_carries": 3,
+            "progressive_carry_distance": 76.8,
+            "carries_into_final_third": 0,
+            "carries_into_box": 1,
+            "take_ons": 3,
+            "take_ons_won": 2,
+            "miscontrols": 2,
+            "dispossessed": 2
+          },
+          "creation": {
+            "sca": 3,
+            "gca": 0,
+            "chances_created": 2,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3
+            },
+            "xag": 0.0678,
+            "xg_chain": 0.4969,
+            "xg_buildup": 0.3731
+          },
+          "defending": {
+            "tackles": 3,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 5,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_148x6Q",
+            "name": "Melvin Bard",
+            "shirt_number": 26
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 81,
+          "actions": 61,
+          "possession_value": {
+            "xt_total": 0.081,
+            "vaep_total": 0.0321,
+            "vaep_offensive": 0.0691,
+            "vaep_defensive": -0.037,
+            "pv_total": 0.0578,
+            "pv_offensive": 0.1077,
+            "pv_defensive": -0.0499
+          },
+          "passing": {
+            "passes": 41,
+            "pass_accuracy": 82.9,
+            "progressive_passes": 3,
+            "progressive_pass_distance": 41.6,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 1,
+            "crosses": 2,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 13,
+            "carry_distance": 173,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 78.5,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 3,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3
+            },
+            "xag": 0.0973,
+            "xg_chain": 0.5166,
+            "xg_buildup": 0.5166
+          },
+          "defending": {
+            "tackles": 3,
+            "interceptions": 0,
+            "blocks": 1,
+            "clearances": 2,
+            "duels_won": 1,
+            "aerials": 2,
+            "aerials_won": 2
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_2pxOCC",
+            "name": "Ilan Kebbal",
+            "shirt_number": 10
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 82,
+          "actions": 61,
+          "possession_value": {
+            "xt_total": 0.0976,
+            "vaep_total": 0.0084,
+            "vaep_offensive": 0.04,
+            "vaep_defensive": -0.0316,
+            "pv_total": -0.0002,
+            "pv_offensive": 0.027,
+            "pv_defensive": -0.0272
+          },
+          "passing": {
+            "passes": 33,
+            "pass_accuracy": 75.8,
+            "progressive_passes": 2,
+            "progressive_pass_distance": 33.2,
+            "passes_into_box": 2,
+            "key_passes": 3,
+            "assists": 1,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 13,
+            "carry_distance": 136.5,
+            "progressive_carries": 2,
+            "progressive_carry_distance": 90.6,
+            "carries_into_final_third": 3,
+            "carries_into_box": 1,
+            "take_ons": 7,
+            "take_ons_won": 3,
+            "miscontrols": 2,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 6,
+            "gca": 2,
+            "chances_created": 3,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 3,
+              "pass_dead": 1,
+              "take_on": 2
+            },
+            "xag": 0.6854,
+            "xg_chain": 1.6563,
+            "xg_buildup": 1.1042
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 3,
+            "aerials": 1,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_4RnR02",
+            "name": "Hamza Koutoune",
+            "shirt_number": 84
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 14,
+          "actions": 5,
+          "possession_value": {
+            "xt_total": -0.0006,
+            "vaep_total": -0.0022,
+            "vaep_offensive": -0.0046,
+            "vaep_defensive": 0.0024,
+            "pv_total": -0.0079,
+            "pv_offensive": -0.0098,
+            "pv_defensive": 0.0019
+          },
+          "passing": {
+            "passes": 2,
+            "pass_accuracy": 50,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 0,
+            "carry_distance": 0,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 0,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1
+            },
+            "xag": 0,
+            "xg_chain": 0.0212,
+            "xg_buildup": 0.0212
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_2zJQ4F",
+            "name": "Djelan Morana",
+            "shirt_number": 41
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 14,
+          "actions": 3,
+          "possession_value": {
+            "xt_total": -0.01,
+            "vaep_total": -0.0135,
+            "vaep_offensive": -0.0134,
+            "vaep_defensive": 0,
+            "pv_total": -0.0106,
+            "pv_offensive": -0.0104,
+            "pv_defensive": -0.0002
+          },
+          "passing": {
+            "passes": 3,
+            "pass_accuracy": 100,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 0,
+            "carry_distance": 0,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 0,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.0336,
+            "xg_buildup": 0.0336
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_3chd12",
+            "name": "Lassine Sinayoko",
+            "shirt_number": 9
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 39,
+          "possession_value": {
+            "xt_total": 0.0514,
+            "vaep_total": -0.0141,
+            "vaep_offensive": -0.0082,
+            "vaep_defensive": -0.0058,
+            "pv_total": 0.0341,
+            "pv_offensive": 0.0274,
+            "pv_defensive": 0.0066
+          },
+          "passing": {
+            "passes": 22,
+            "pass_accuracy": 86.4,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 2,
+            "carry_distance": 26.1,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 3,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 5,
+            "dispossessed": 1
+          },
+          "creation": {
+            "sca": 4,
+            "gca": 1,
+            "chances_created": 1,
+            "second_assists": 1,
+            "sca_breakdown": {
+              "pass_live": 3,
+              "defensive": 1
+            },
+            "xag": 0.0219,
+            "xg_chain": 1.5643,
+            "xg_buildup": 0.6265
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 3,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 5,
+            "aerials_won": 1
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_47VICK",
+            "name": "Isak Jansson",
+            "shirt_number": 21
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 23,
+          "actions": 9,
+          "possession_value": {
+            "xt_total": 0.0052,
+            "vaep_total": -0.0243,
+            "vaep_offensive": -0.0136,
+            "vaep_defensive": -0.0107,
+            "pv_total": -0.0093,
+            "pv_offensive": -0.0072,
+            "pv_defensive": -0.0021
+          },
+          "passing": {
+            "passes": 6,
+            "pass_accuracy": 83.3,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 0,
+            "carry_distance": 0,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 0,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.0545,
+            "xg_buildup": 0.0545
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 1,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_0hs8Mu",
+            "name": "Axel Witsel",
+            "shirt_number": 28
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 72,
+          "actions": 57,
+          "possession_value": {
+            "xt_total": -0.0951,
+            "vaep_total": -0.0341,
+            "vaep_offensive": -0.0313,
+            "vaep_defensive": -0.0028,
+            "pv_total": -0.038,
+            "pv_offensive": -0.039,
+            "pv_defensive": 0.001
+          },
+          "passing": {
+            "passes": 42,
+            "pass_accuracy": 92.9,
+            "progressive_passes": 5,
+            "progressive_pass_distance": 79.9,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 7,
+            "carry_distance": 136.3,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 11.9,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 1,
+            "miscontrols": 1,
+            "dispossessed": 1
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.3246,
+            "xg_buildup": 0.3246
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 5,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 1,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_46rLKJ",
+            "name": "Djibril Coulibaly",
+            "shirt_number": 39
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 51,
+          "possession_value": {
+            "xt_total": 0.0006,
+            "vaep_total": -0.0422,
+            "vaep_offensive": -0.024,
+            "vaep_defensive": -0.0182,
+            "pv_total": -0.0667,
+            "pv_offensive": 0.0036,
+            "pv_defensive": -0.0704
+          },
+          "passing": {
+            "passes": 37,
+            "pass_accuracy": 83.8,
+            "progressive_passes": 2,
+            "progressive_pass_distance": 29.7,
+            "passes_into_box": 1,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 5,
+            "carry_distance": 79.8,
+            "progressive_carries": 2,
+            "progressive_carry_distance": 47.6,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 2,
+            "take_ons_won": 1,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 2,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1,
+              "shot": 1
+            },
+            "xag": 0.0124,
+            "xg_chain": 0.3576,
+            "xg_buildup": 0.2175
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 1,
+            "aerials": 2,
+            "aerials_won": 2
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_1RXtsa",
+            "name": "Otávio",
+            "shirt_number": 6
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 82,
+          "actions": 82,
+          "possession_value": {
+            "xt_total": 0.056,
+            "vaep_total": -0.0667,
+            "vaep_offensive": -0.0301,
+            "vaep_defensive": -0.0365,
+            "pv_total": -0.0667,
+            "pv_offensive": -0.0633,
+            "pv_defensive": -0.0034
+          },
+          "passing": {
+            "passes": 50,
+            "pass_accuracy": 86,
+            "progressive_passes": 1,
+            "progressive_pass_distance": 14.2,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 11,
+            "carry_distance": 212.1,
+            "progressive_carries": 4,
+            "progressive_carry_distance": 132.3,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.7626,
+            "xg_buildup": 0.7626
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 6,
+            "blocks": 3,
+            "clearances": 4,
+            "duels_won": 0,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_1seCM3",
+            "name": "Antoine Mendy",
+            "shirt_number": 33
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 23,
+          "actions": 29,
+          "possession_value": {
+            "xt_total": 0.0215,
+            "vaep_total": -0.0718,
+            "vaep_offensive": 0.0008,
+            "vaep_defensive": -0.0726,
+            "pv_total": -0.0757,
+            "pv_offensive": 0.0104,
+            "pv_defensive": -0.0861
+          },
+          "passing": {
+            "passes": 18,
+            "pass_accuracy": 77.8,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 5,
+            "carry_distance": 54.5,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 26.1,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1
+            },
+            "xag": 0.0201,
+            "xg_chain": 0.0957,
+            "xg_buildup": 0.0756
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 2,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 1,
+            "aerials": 1,
+            "aerials_won": 1
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_42vpkw",
+            "name": "Moses Simon",
+            "shirt_number": 27
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 62,
+          "actions": 42,
+          "possession_value": {
+            "xt_total": 0.0917,
+            "vaep_total": -0.0843,
+            "vaep_offensive": -0.0532,
+            "vaep_defensive": -0.0311,
+            "pv_total": 0.0089,
+            "pv_offensive": 0.0135,
+            "pv_defensive": -0.0046
+          },
+          "passing": {
+            "passes": 24,
+            "pass_accuracy": 66.7,
+            "progressive_passes": 1,
+            "progressive_pass_distance": 8.1,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 5,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 10,
+            "carry_distance": 127.1,
+            "progressive_carries": 4,
+            "progressive_carry_distance": 97.7,
+            "carries_into_final_third": 1,
+            "carries_into_box": 3,
+            "take_ons": 3,
+            "take_ons_won": 0,
+            "miscontrols": 1,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1
+            },
+            "xag": 0,
+            "xg_chain": 0.1344,
+            "xg_buildup": 0.1344
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 3,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 2,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_0NrdOU",
+            "name": "Elye Wahi",
+            "shirt_number": 11
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 33,
+          "actions": 12,
+          "possession_value": {
+            "xt_total": -0.0093,
+            "vaep_total": -0.091,
+            "vaep_offensive": -0.076,
+            "vaep_defensive": -0.015,
+            "pv_total": -0.0822,
+            "pv_offensive": -0.0769,
+            "pv_defensive": -0.0053
+          },
+          "passing": {
+            "passes": 7,
+            "pass_accuracy": 85.7,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 1,
+            "key_passes": 1,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 3,
+            "carry_distance": 47.3,
+            "progressive_carries": 1,
+            "progressive_carry_distance": 22,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 0,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 0,
+            "chances_created": 1,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1
+            },
+            "xag": 0.1065,
+            "xg_chain": 0.1486,
+            "xg_buildup": 0.1065
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 2,
+            "aerials_won": 1
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_2TnqGk",
+            "name": "Pablo Pagis",
+            "shirt_number": 7
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 71,
+          "actions": 52,
+          "possession_value": {
+            "xt_total": 0.033,
+            "vaep_total": -0.0949,
+            "vaep_offensive": -0.1445,
+            "vaep_defensive": 0.0496,
+            "pv_total": -0.1085,
+            "pv_offensive": -0.1454,
+            "pv_defensive": 0.0369
+          },
+          "passing": {
+            "passes": 34,
+            "pass_accuracy": 76.5,
+            "progressive_passes": 2,
+            "progressive_pass_distance": 49.8,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 10,
+            "carry_distance": 141.4,
+            "progressive_carries": 1,
+            "progressive_carry_distance": 80.9,
+            "carries_into_final_third": 2,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 2,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.164,
+            "xg_buildup": 0.164
+          },
+          "defending": {
+            "tackles": 2,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 1,
+            "duels_won": 2,
+            "aerials": 0,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_0iikMO",
+            "name": "Jonathan Clauss",
+            "shirt_number": 92
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 81,
+          "actions": 92,
+          "possession_value": {
+            "xt_total": 0.3408,
+            "vaep_total": -0.1212,
+            "vaep_offensive": -0.074,
+            "vaep_defensive": -0.0471,
+            "pv_total": -0.1464,
+            "pv_offensive": -0.1123,
+            "pv_defensive": -0.0341
+          },
+          "passing": {
+            "passes": 61,
+            "pass_accuracy": 65.6,
+            "progressive_passes": 6,
+            "progressive_pass_distance": 83.8,
+            "passes_into_box": 2,
+            "key_passes": 2,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 9,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 11,
+            "carry_distance": 138.4,
+            "progressive_carries": 3,
+            "progressive_carry_distance": 81.3,
+            "carries_into_final_third": 2,
+            "carries_into_box": 1,
+            "take_ons": 4,
+            "take_ons_won": 2,
+            "miscontrols": 2,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 6,
+            "gca": 0,
+            "chances_created": 2,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 6
+            },
+            "xag": 0.1267,
+            "xg_chain": 0.5215,
+            "xg_buildup": 0.4632
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 0,
+            "blocks": 0,
+            "clearances": 2,
+            "duels_won": 2,
+            "aerials": 2,
+            "aerials_won": 2
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_419SXh",
+            "name": "Adama Camara",
+            "shirt_number": 17
+          },
+          "team_id": "t_0LMnwp",
+          "minutes_played": 95,
+          "actions": 48,
+          "possession_value": {
+            "xt_total": -0.0374,
+            "vaep_total": -0.1268,
+            "vaep_offensive": -0.1352,
+            "vaep_defensive": 0.0084,
+            "pv_total": -0.0937,
+            "pv_offensive": -0.107,
+            "pv_defensive": 0.0133
+          },
+          "passing": {
+            "passes": 35,
+            "pass_accuracy": 88.6,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 5,
+            "carry_distance": 46.1,
+            "progressive_carries": 0,
+            "progressive_carry_distance": 0.5,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 2,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 1,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 1
+            },
+            "xag": 0,
+            "xg_chain": 0.1736,
+            "xg_buildup": 0.1736
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 1,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_2H3iLr",
+            "name": "Nathan N'Goumou",
+            "shirt_number": 29
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 62,
+          "actions": 17,
+          "possession_value": {
+            "xt_total": -0.0071,
+            "vaep_total": -0.3987,
+            "vaep_offensive": -0.348,
+            "vaep_defensive": -0.0508,
+            "pv_total": -0.3471,
+            "pv_offensive": -0.29,
+            "pv_defensive": -0.0572
+          },
+          "passing": {
+            "passes": 9,
+            "pass_accuracy": 44.4,
+            "progressive_passes": 0,
+            "progressive_pass_distance": 0,
+            "passes_into_box": 1,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 0,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 4,
+            "carry_distance": 53.6,
+            "progressive_carries": 1,
+            "progressive_carry_distance": 11,
+            "carries_into_final_third": 0,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 0,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.1403,
+            "xg_buildup": 0.0143
+          },
+          "defending": {
+            "tackles": 0,
+            "interceptions": 1,
+            "blocks": 0,
+            "clearances": 0,
+            "duels_won": 0,
+            "aerials": 1,
+            "aerials_won": 0
+          },
+          "goalkeeping": null
+        },
+        {
+          "player": {
+            "id": "p_3MGNUx",
+            "name": "Youssouf Ndayishimiye",
+            "shirt_number": 55
+          },
+          "team_id": "t_0QUJ2Y",
+          "minutes_played": 95,
+          "actions": 148,
+          "possession_value": {
+            "xt_total": 0.0846,
+            "vaep_total": -0.7951,
+            "vaep_offensive": 0.1224,
+            "vaep_defensive": -0.9175,
+            "pv_total": 0.1271,
+            "pv_offensive": 0.0648,
+            "pv_defensive": 0.0623
+          },
+          "passing": {
+            "passes": 118,
+            "pass_accuracy": 90.7,
+            "progressive_passes": 6,
+            "progressive_pass_distance": 165.4,
+            "passes_into_box": 0,
+            "key_passes": 0,
+            "assists": 0,
+            "through_balls": 0,
+            "crosses": 1,
+            "switches": 0
+          },
+          "carrying": {
+            "carries": 15,
+            "carry_distance": 179.1,
+            "progressive_carries": 2,
+            "progressive_carry_distance": 116.6,
+            "carries_into_final_third": 1,
+            "carries_into_box": 0,
+            "take_ons": 1,
+            "take_ons_won": 1,
+            "miscontrols": 0,
+            "dispossessed": 0
+          },
+          "creation": {
+            "sca": 0,
+            "gca": 0,
+            "chances_created": 0,
+            "second_assists": 0,
+            "sca_breakdown": {},
+            "xag": 0,
+            "xg_chain": 0.4907,
+            "xg_buildup": 0.4907
+          },
+          "defending": {
+            "tackles": 1,
+            "interceptions": 5,
+            "blocks": 3,
+            "clearances": 2,
+            "duels_won": 2,
+            "aerials": 2,
+            "aerials_won": 1
+          },
+          "goalkeeping": null
+        }
+      ]
+    }
+  }
+}

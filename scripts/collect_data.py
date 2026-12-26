@@ -2,7 +2,7 @@
 
 특징:
   - 상단 CONFIG 영역에서 대상 리그·시즌·출처·딜레이·경로 분리 관리
-  - Understat / Sofascore(또는 FotMob) / Transfermarkt를 독립 함수로 분리해
+  - Understat / Sofascore(또는 FotMob) / Transfermarkt / PitchAPI를 독립 함수로 분리해
     특정 사이트 구조 변경이나 장애가 다른 출처 수집에 영향을 주지 않음
   - 요청 간 랜덤 딜레이(1.5~3.5초) + 지수 백오프 재시도
     (Timeout, HTTP 429/5xx, JSON 파싱 실패)
@@ -16,6 +16,7 @@ CLI 예시:
   python scripts/collect_data.py --action-source fotmob --sources understat,fotmob
   python scripts/collect_data.py --league EPL --season 2026/27 --refresh
   python scripts/collect_data.py --sources transfermarkt --tm-profiles
+  python scripts/collect_data.py --leagues LA_LIGA,BUNDESLIGA --sources pitchapi
 """
 
 from __future__ import annotations
@@ -24,6 +25,7 @@ import argparse
 import codecs
 import json
 import logging
+import os
 import random
 import re
 import sys
@@ -485,17 +487,59 @@ def save_cleaned_source(
     season_display: str,
     players: list[dict[str, Any]],
 ) -> Path:
-    """1차 정제 결과를 data/raw_{source}.json으로 개별 저장."""
+    """1차 정제 결과를 같은 시즌의 기존 리그 데이터와 합쳐 저장한다."""
     out_path = Path(CONFIG["DATA_DIR"]) / f"raw_{source}.json"
+    combined_players = list(players)
+    if out_path.exists():
+        try:
+            existing = json.loads(out_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            LOGGER.error("기존 출처 파일을 읽을 수 없어 덮어쓰기를 중단합니다 (%s): %s", out_path, exc)
+            raise
+        if not isinstance(existing, dict) or not isinstance(existing.get("meta"), dict):
+            raise ValueError(f"기존 출처 파일 형식이 올바르지 않습니다: {out_path}")
+        if existing["meta"].get("season") == season_display:
+            existing_players = existing.get("players")
+            if not isinstance(existing_players, list) or not all(
+                isinstance(record, dict) for record in existing_players
+            ):
+                raise ValueError(f"기존 선수 데이터 형식이 올바르지 않습니다: {out_path}")
+
+            combined_by_key: dict[str, dict[str, Any]] = {}
+
+            def record_key(record: dict[str, Any], fallback_index: int) -> str:
+                league = str(record.get("league") or league_key).upper()
+                source_id = record.get("source_id")
+                if source_id:
+                    return f"{league}|{source_id}"
+                name = str(record.get("name") or "").strip().casefold()
+                team = str(record.get("team") or "").strip().casefold()
+                return f"{league}|{name}|{team}|{fallback_index}"
+
+            for index, record in enumerate(existing_players):
+                combined_by_key[record_key(record, index)] = record
+            for index, record in enumerate(combined_players):
+                record.setdefault("league", league_key)
+                combined_by_key[record_key(record, index)] = record
+            combined_players = list(combined_by_key.values())
+            LOGGER.info(
+                "같은 시즌 기존 리그 데이터를 유지해 병합: %s (%d명)",
+                _display_path(out_path),
+                len(combined_players),
+            )
+
+    all_leagues = sorted(
+        {str(record.get("league") or league_key) for record in combined_players}
+    )
     envelope = {
         "meta": {
             "source": source,
-            "league": league_key,
+            "league": ",".join(all_leagues),
             "season": season_display,
             "fetched_at": datetime.now(timezone.utc).isoformat(),
-            "count": len(players),
+            "count": len(combined_players),
         },
-        "players": players,
+        "players": combined_players,
     }
     write_json(out_path, envelope)
     return out_path
@@ -642,6 +686,359 @@ class CachedHttpClient:
         LOGGER.error("최종 요청 실패 (%s) | 원인: %s", url, last_error)
         counters.failed += 1
         return None
+
+
+# ===========================================================================
+# PitchAPI advanced player analytics
+# ===========================================================================
+PITCHAPI_BASE_URL = "https://api.pitchapi.dev/v1"
+PITCHAPI_LEAGUE_ALIASES: dict[str, set[str]] = {
+    "EPL": {"premierleague"},
+    "LA_LIGA": {"laliga", "spanishlaliga"},
+    "BUNDESLIGA": {"bundesliga"},
+    "SERIE_A": {"seriea", "italianseriea"},
+    "LIGUE_1": {"ligue1", "frenchligue1"},
+    "EREDIVISIE": {"eredivisie"},
+    "JUPILER_PRO": {"firstdivisiona", "belgianfirstdivisiona", "jupilerproleague"},
+    "LIGA_PORTUGAL": {"ligaportugal", "ligaportugalbetclic", "primeiraliga"},
+}
+PITCHAPI_COUNTRY_ALIASES: dict[str, set[str]] = {
+    "EPL": {"england", "eng"},
+    "LA_LIGA": {"spain", "es", "esp"},
+    "BUNDESLIGA": {"germany", "de", "deu", "ger"},
+    "SERIE_A": {"italy", "it", "ita"},
+    "LIGUE_1": {"france", "fr", "fra"},
+    "EREDIVISIE": {"netherlands", "nl", "nld", "ned"},
+    "JUPILER_PRO": {"belgium", "be", "bel"},
+    "LIGA_PORTUGAL": {"portugal", "pt", "prt", "por"},
+}
+PITCHAPI_STAT_GROUPS = (
+    "carrying",
+    "creation",
+    "defending",
+    "goalkeeping",
+    "passing",
+    "possession_value",
+)
+PITCHAPI_AVERAGE_DENOMINATORS = {
+    "goalkeeping_avg_pass_length": "goalkeeping_distributions",
+    "goalkeeping_claim_rate": "goalkeeping_claims",
+    "goalkeeping_distribution_accuracy": "goalkeeping_distributions",
+    "goalkeeping_launch_pct": "goalkeeping_distributions",
+    "passing_pass_accuracy": "passing_passes",
+}
+
+
+def _pitchapi_name_key(value: Any) -> str:
+    return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
+
+
+def _pitchapi_country_keys(value: Any) -> set[str]:
+    if isinstance(value, dict):
+        return {
+            _pitchapi_name_key(value.get(key))
+            for key in ("name", "code", "alpha2", "alpha3")
+            if value.get(key)
+        }
+    key = _pitchapi_name_key(value)
+    return {key} if key else set()
+
+
+def _flatten_pitchapi_metrics(
+    value: dict[str, Any],
+    prefix: str = "",
+) -> dict[str, int | float]:
+    flattened: dict[str, int | float] = {}
+    for key, item in value.items():
+        field_name = f"{prefix}_{camel_to_snake(str(key))}" if prefix else camel_to_snake(str(key))
+        if isinstance(item, dict):
+            flattened.update(_flatten_pitchapi_metrics(item, field_name))
+        elif isinstance(item, (int, float)) and not isinstance(item, bool):
+            flattened[field_name] = item
+    return flattened
+
+
+def _is_pitchapi_average_metric(metric: str) -> bool:
+    return (
+        "_avg_" in f"_{metric}_"
+        or metric.endswith(("_accuracy", "_percentage", "_percent", "_pct", "_rate"))
+    )
+
+
+def collect_pitchapi(
+    client: CachedHttpClient,
+    league_key: str,
+    season_path: str,
+    season_display: str,
+    start_year: str,
+    api_key: str,
+    *,
+    save_output: bool = True,
+    probe_only: bool = False,
+) -> SourceResult:
+    """PitchAPI: 경기별 advanced player 수치와 슈팅 xG/xGOT를 시즌 합산한다."""
+    result = SourceResult(source="pitchapi")
+    aliases = PITCHAPI_LEAGUE_ALIASES.get(league_key)
+    if not aliases:
+        result.error = f"PitchAPI 리그 매핑이 없습니다: {league_key}"
+        LOGGER.error(result.error)
+        return result
+
+    headers = {"X-API-KEY": api_key, "Accept": "application/json"}
+    cache_root = Path(CONFIG["RAW_DIR"]) / season_path
+    catalog = client.fetch(
+        f"{PITCHAPI_BASE_URL}/leagues",
+        cache_root / "_pitchapi" / "leagues.json",
+        result.counters,
+        expect_json=True,
+        headers=headers,
+    )
+    catalog_data = catalog.get("data") if isinstance(catalog, dict) else None
+    catalog_leagues = catalog_data.get("leagues") if isinstance(catalog_data, dict) else None
+    if not isinstance(catalog_leagues, list):
+        result.error = "PitchAPI 리그 목록 응답에 data.leagues가 없습니다."
+        LOGGER.error(result.error)
+        return result
+
+    name_matches = [
+        item
+        for item in catalog_leagues
+        if isinstance(item, dict) and _pitchapi_name_key(item.get("name")) in aliases
+    ]
+    country_aliases = PITCHAPI_COUNTRY_ALIASES.get(league_key, set())
+    country_matches = [
+        item
+        for item in name_matches
+        if (
+            _pitchapi_country_keys(item.get("country"))
+            | _pitchapi_country_keys(item.get("country_code"))
+        )
+        & country_aliases
+    ]
+    league_matches = country_matches or (
+        name_matches
+        if len(name_matches) == 1
+        and not any(item.get("country") for item in name_matches)
+        else []
+    )
+    if len(league_matches) != 1:
+        names = [str(item.get("name", "")) for item in league_matches]
+        result.error = f"PitchAPI 리그를 하나로 식별할 수 없습니다: {league_key} ({names})"
+        LOGGER.error(result.error)
+        return result
+
+    api_league = league_matches[0]
+    api_league_id = api_league.get("id")
+    if not isinstance(api_league_id, str) or not api_league_id:
+        result.error = f"PitchAPI 리그 ID가 올바르지 않습니다: {league_key}"
+        LOGGER.error(result.error)
+        return result
+
+    api_season = (
+        f"{start_year}/{int(start_year) + 1}"
+        if start_year.isdigit()
+        else season_display
+    )
+    available_seasons = api_league.get("seasons")
+    if (
+        isinstance(available_seasons, list)
+        and available_seasons
+        and all(isinstance(season, str) for season in available_seasons)
+    ):
+        season_keys = {_pitchapi_name_key(season) for season in available_seasons}
+        if _pitchapi_name_key(api_season) not in season_keys:
+            result.error = (
+                f"PitchAPI에서 {league_key} 시즌 {api_season}을 찾을 수 없습니다 "
+                f"(사용 가능: {available_seasons})"
+            )
+            LOGGER.error(result.error)
+            return result
+
+    matches = client.fetch(
+        f"{PITCHAPI_BASE_URL}/leagues/{api_league_id}/matches",
+        cache_root / league_key / "pitchapi" / "matches.json",
+        result.counters,
+        expect_json=True,
+        headers=headers,
+        params={"season": api_season, "status": "played"},
+    )
+    match_data = matches.get("data") if isinstance(matches, dict) else None
+    match_rows = match_data.get("matches") if isinstance(match_data, dict) else None
+    if not isinstance(match_rows, list):
+        result.error = f"PitchAPI 경기 목록 응답에 data.matches가 없습니다: {league_key}"
+        LOGGER.error(result.error)
+        return result
+
+    players_by_id: dict[str, dict[str, Any]] = {}
+    averages_by_id: dict[str, dict[str, list[float]]] = {}
+
+    def get_player_record(
+        player_ref: Any,
+        team_id: Any,
+        team_names: dict[str, str],
+    ) -> tuple[str, dict[str, Any]] | None:
+        if not isinstance(player_ref, dict):
+            return None
+        player_id = player_ref.get("id")
+        name = player_ref.get("name")
+        if not player_id or not isinstance(name, str) or not name.strip():
+            return None
+        player_key = str(player_id)
+        record = players_by_id.get(player_key)
+        if record is None:
+            record = {
+                "source": "pitchapi",
+                "source_id": f"{league_key}:{player_key}",
+                "name": name.strip(),
+                "team": "",
+                "league": league_key,
+                "minutes": 0,
+                "appearances": 0,
+                "shots": 0,
+                "shots_on_target": 0,
+                "xg": 0.0,
+                "xgot": 0.0,
+            }
+            players_by_id[player_key] = record
+        if team_id is not None:
+            record["team"] = team_names.get(str(team_id), record["team"])
+        return player_key, record
+
+    ordered_matches = sorted(
+        (match for match in match_rows if isinstance(match, dict)),
+        key=lambda match: str(
+            match.get("time_utc")
+            or match.get("kickoff_time")
+            or match.get("date")
+            or ""
+        ),
+    )
+    probed_match = False
+    for match in ordered_matches:
+        match_id = match.get("id")
+        if not isinstance(match_id, str) or not match_id:
+            LOGGER.warning("PitchAPI 경기 ID가 없어 건너뜀: %s", league_key)
+            continue
+
+        team_names: dict[str, str] = {}
+        for side in ("home_team", "away_team"):
+            team = match.get(side)
+            if isinstance(team, dict) and team.get("id") is not None and team.get("name"):
+                team_names[str(team["id"])] = str(team["name"])
+
+        match_cache = cache_root / league_key / "pitchapi" / match_id
+        advanced = client.fetch(
+            f"{PITCHAPI_BASE_URL}/matches/{match_id}/advanced/players",
+            match_cache / "advanced_players.json",
+            result.counters,
+            expect_json=True,
+            headers=headers,
+        )
+        advanced_data = advanced.get("data") if isinstance(advanced, dict) else None
+        advanced_players = advanced_data.get("players") if isinstance(advanced_data, dict) else None
+        if not isinstance(advanced_players, list):
+            LOGGER.debug("PitchAPI advanced player 데이터 없음: %s", match_id)
+            continue
+
+        for row in advanced_players:
+            if not isinstance(row, dict):
+                continue
+            player = get_player_record(row.get("player"), row.get("team_id"), team_names)
+            if player is None:
+                continue
+            player_key, record = player
+            minutes = row.get("minutes_played")
+            minutes = (
+                float(minutes)
+                if isinstance(minutes, (int, float)) and not isinstance(minutes, bool)
+                else 0.0
+            )
+            record["minutes"] += minutes
+            if minutes > 0:
+                record["appearances"] += 1
+
+            row_metrics: dict[str, int | float] = {}
+            for group in PITCHAPI_STAT_GROUPS:
+                group_data = row.get(group)
+                if not isinstance(group_data, dict):
+                    continue
+                row_metrics.update(_flatten_pitchapi_metrics(group_data, group))
+
+            for metric, value in row_metrics.items():
+                if not _is_pitchapi_average_metric(metric):
+                    record[metric] = record.get(metric, 0) + value
+            for metric, value in row_metrics.items():
+                denominator_name = PITCHAPI_AVERAGE_DENOMINATORS.get(metric)
+                denominator = row_metrics.get(denominator_name) if denominator_name else None
+                if isinstance(denominator, (int, float)) and denominator > 0:
+                    accumulator = averages_by_id.setdefault(player_key, {}).setdefault(metric, [0.0, 0.0])
+                    accumulator[0] += float(value) * denominator
+                    accumulator[1] += denominator
+
+        if probe_only:
+            probed_match = True
+            break
+
+        shots = client.fetch(
+            f"{PITCHAPI_BASE_URL}/matches/{match_id}/shots",
+            match_cache / "shots.json",
+            result.counters,
+            expect_json=True,
+            headers=headers,
+        )
+        shots_data = shots.get("data") if isinstance(shots, dict) else None
+        periods = shots_data.get("periods") if isinstance(shots_data, dict) else None
+        if not isinstance(periods, list):
+            continue
+        for period in periods:
+            if not isinstance(period, dict) or not isinstance(period.get("shots"), list):
+                continue
+            for shot in period["shots"]:
+                if not isinstance(shot, dict):
+                    continue
+                player = get_player_record(shot.get("player"), shot.get("team_id"), team_names)
+                if player is None:
+                    continue
+                _, record = player
+                record["shots"] += 1
+                if shot.get("is_on_target") is True:
+                    record["shots_on_target"] += 1
+                xg = shot.get("expected_goals")
+                if isinstance(xg, (int, float)) and not isinstance(xg, bool):
+                    record["xg"] += xg
+                xgot = shot.get("expected_goals_on_target")
+                if isinstance(xgot, (int, float)) and not isinstance(xgot, bool):
+                    record["xgot"] += xgot
+
+    for player_key, record in players_by_id.items():
+        for metric, (weighted_total, minutes_total) in averages_by_id.get(player_key, {}).items():
+            if minutes_total > 0:
+                record[metric] = weighted_total / minutes_total
+        record["minutes"] = round(record["minutes"], 1)
+        record["xg"] = round(record["xg"], 3)
+        record["xgot"] = round(record["xgot"], 3)
+
+    result.records = list(players_by_id.values())
+    if save_output:
+        result.output_path = save_cleaned_source(
+            "pitchapi",
+            league_key,
+            season_display,
+            result.records,
+        )
+    if probe_only:
+        if not probed_match:
+            result.error = f"PitchAPI에 확인할 완료 경기가 없습니다: {league_key}"
+            LOGGER.warning(result.error)
+        else:
+            LOGGER.info(
+                "PitchAPI 데이터 확인 [%s]: 첫 경기 선수 %d명",
+                league_key,
+                len(result.records),
+            )
+    else:
+        LOGGER.info("PitchAPI 수집 완료 [%s]: %d명", league_key, len(result.records))
+    return result
 
 
 # ===========================================================================
@@ -1452,7 +1849,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--sources",
         default="",
-        help="실행할 출처 쉼표 구분 (예: understat,sofascore,transfermarkt)",
+        help="실행할 출처 쉼표 구분 (예: understat,sofascore,transfermarkt,pitchapi)",
     )
     parser.add_argument(
         "--refresh",
@@ -1463,6 +1860,11 @@ def parse_args() -> argparse.Namespace:
         "--leagues",
         default="",
         help="여러 리그를 한 번에 수집 (쉼표 구분, 예: EPL,EREDIVISIE,LIGA_PORTUGAL,JUPILER_PRO)",
+    )
+    parser.add_argument(
+        "--probe-pitchapi",
+        action="store_true",
+        help="PitchAPI의 첫 완료 경기만 조회해 고급 선수 데이터 유무 확인 (저장하지 않음)",
     )
     parser.add_argument(
         "--no-tm-stats",
@@ -1537,6 +1939,15 @@ def main() -> int:
     else:
         sources = ["understat", args.action_source, "transfermarkt"]
 
+    if args.probe_pitchapi and sources != ["pitchapi"]:
+        LOGGER.error("--probe-pitchapi는 --sources pitchapi와 함께만 사용할 수 있습니다.")
+        return 1
+
+    pitchapi_api_key = os.environ.get("PITCHAPI_API_KEY", "").strip()
+    if "pitchapi" in sources and not pitchapi_api_key:
+        LOGGER.error("PitchAPI 수집에는 PITCHAPI_API_KEY 환경 변수가 필요합니다.")
+        return 1
+
     LOGGER.info(
         "수집 시작 | 리그=%s | 시즌=%s (경로:%s) | 출처=%s | refresh=%s",
         ",".join(league_keys),
@@ -1547,6 +1958,12 @@ def main() -> int:
     )
 
     client = CachedHttpClient(refresh=args.refresh)
+    pitchapi_client: CachedHttpClient | None = None
+    if "pitchapi" in sources:
+        pitchapi_client = CachedHttpClient(refresh=args.refresh)
+        pitchapi_client.delay_min = 0.15
+        pitchapi_client.delay_max = 0.15
+
     results: list[SourceResult] = []
     combined_by_source: dict[str, list[dict[str, Any]]] = {}
     multi_mode = len(league_keys) > 1
@@ -1569,6 +1986,25 @@ def main() -> int:
                 save_output=not multi_mode,
             ),
         }
+        if pitchapi_api_key:
+            def run_pitchapi(
+                lk: str = league_key,
+                key: str = pitchapi_api_key,
+                pc: CachedHttpClient | None = pitchapi_client,
+            ) -> SourceResult:
+                assert pc is not None
+                return collect_pitchapi(
+                    pc,
+                    lk,
+                    season_path,
+                    season_display,
+                    start_year,
+                    key,
+                    save_output=not multi_mode and not args.probe_pitchapi,
+                    probe_only=args.probe_pitchapi,
+                )
+
+            dispatch["pitchapi"] = run_pitchapi
 
         for src in sources:
             if src not in dispatch:

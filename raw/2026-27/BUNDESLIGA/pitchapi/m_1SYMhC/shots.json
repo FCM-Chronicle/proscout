@@ -1,0 +1,645 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1SYMhC/shots",
+  "fetched_at": "2026-12-26T17:08:37.603279+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1SYMhC",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1AMQwW",
+              "player": {
+                "id": "p_11CQM3",
+                "name": "Ko Itakura",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/795d28d2432d47ccaf815a688328e948627489e9b1e4ca4bacba1dbcb7b2b8ec.webp"
+              },
+              "team_id": "t_2g37DO",
+              "x": 96.89,
+              "y": 30.49,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.63,
+              "blocked_y": 31.25
+            },
+            {
+              "id": "s_4bLz2V",
+              "player": {
+                "id": "p_04BrJG",
+                "name": "Robin Hack",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/13436b79e47b6c7da25e27fffdb5381e6953c421f29c6246a7433dcd90a45bc9.webp"
+              },
+              "team_id": "t_2g37DO",
+              "x": 96.03,
+              "y": 49.61,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 8,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.34,
+              "blocked_y": 45.33
+            },
+            {
+              "id": "s_2naOWJ",
+              "player": {
+                "id": "p_0UjCdw",
+                "name": "Philipp Treu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0bf0c2e1244dc96dbe69647b09e0aceeeb40513831527562fc8d5e689605102.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 92,
+              "y": 19.87,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.12,
+              "is_on_target": true,
+              "goal_crossed_y": 31.56,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 10,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 32.47,
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_0F3St8",
+              "player": {
+                "id": "p_4fTYls",
+                "name": "Yannik Engelhardt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce70f06ca9995af9619500d36abaadd244e81d718265cc244d38ab09a64826c5.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 87.21,
+              "y": 31.94,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 31.1,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 12,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 33.47,
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_1OkehV",
+              "player": {
+                "id": "p_1UYJfA",
+                "name": "Derry Scherhant",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/adccee708e23ddf1d4bff6e1cc3f86a3b4e743105a28ea7021669fc0331fa7d7.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 86.57,
+              "y": 47.43,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.37,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 16,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.9,
+              "blocked_y": 42.81
+            },
+            {
+              "id": "s_3Lcird",
+              "player": {
+                "id": "p_2VYn5C",
+                "name": "Matthias Ginter",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5b65708a3b1dd6342959b5ff8565c381d43c219577758fdb5fe7675c359cac21.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 96.61,
+              "y": 36.14,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.83,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 16,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.92,
+              "blocked_y": 36.52
+            },
+            {
+              "id": "s_1KuWwD",
+              "player": {
+                "id": "p_2VYn5C",
+                "name": "Matthias Ginter",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5b65708a3b1dd6342959b5ff8565c381d43c219577758fdb5fe7675c359cac21.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 97.76,
+              "y": 30.14,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 13.98,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 19,
+              "event_type": "Miss",
+              "blocked_x": 103.1,
+              "blocked_y": 19.66
+            },
+            {
+              "id": "s_1OUDpC",
+              "player": {
+                "id": "p_4fTYls",
+                "name": "Yannik Engelhardt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce70f06ca9995af9619500d36abaadd244e81d718265cc244d38ab09a64826c5.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 101.59,
+              "y": 27.78,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.89,
+              "is_on_target": true,
+              "goal_crossed_y": 32.02,
+              "goal_crossed_z": 1.46,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 23,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_3zKDrm",
+              "player": {
+                "id": "p_1O0dMP",
+                "name": "Igor Matanović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4b26e61c15d6b3ba9e6219139db6325368db0be477cdf1627736c1e752f48d86.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 87.1,
+              "y": 34.92,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.13,
+              "is_on_target": true,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 29,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_267wM2",
+              "player": {
+                "id": "p_0xLJJb",
+                "name": "Yuito Suzuki",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/24116ea93b6eb56bf040302ee3d73ef1eb07beb45a7109eecb8a7f36edd8be47.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 97.18,
+              "y": 42.06,
+              "expected_goals": 0.3,
+              "expected_goals_on_target": 0.32,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.82,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 38,
+              "event_type": "AttemptSaved",
+              "blocked_x": 98.73,
+              "blocked_y": 41.14,
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_40Zl5p",
+              "player": {
+                "id": "p_1OZygd",
+                "name": "Franck Honorat",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f8accd6595ee9dd4f84f59f003799dcadad672bc75779a99b8aa5c0995b2ac99.webp"
+              },
+              "team_id": "t_2g37DO",
+              "x": 87.32,
+              "y": 34.23,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.29,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "Miss",
+              "minute_added": 1
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2Lsl6N",
+              "player": {
+                "id": "p_1HxIQX",
+                "name": "Jordy Makengo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/57b780c58d51602e0b08d5a2f52a976dfa73d261aa395261745eaea78110d1f5.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 87.96,
+              "y": 50.66,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.06,
+              "is_on_target": true,
+              "goal_crossed_y": 35.22,
+              "goal_crossed_z": 1.83,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 47,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 35.91,
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_2UC13N",
+              "player": {
+                "id": "p_4fTYls",
+                "name": "Yannik Engelhardt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce70f06ca9995af9619500d36abaadd244e81d718265cc244d38ab09a64826c5.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 98.54,
+              "y": 36.06,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.76,
+              "goal_crossed_z": 4.58,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 48,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2ufuKF",
+              "player": {
+                "id": "p_1UYJfA",
+                "name": "Derry Scherhant",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/adccee708e23ddf1d4bff6e1cc3f86a3b4e743105a28ea7021669fc0331fa7d7.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 96.61,
+              "y": 18.18,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 23.58,
+              "goal_crossed_z": 2.51,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 61,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_41LfMl",
+              "player": {
+                "id": "p_457GpL",
+                "name": "Shuto Machino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/89705259200c43c16823867ff37fcaa9a6a7ffe704e589f38fac77afd59a4710.webp"
+              },
+              "team_id": "t_2g37DO",
+              "x": 89.5,
+              "y": 35.14,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 70,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.3,
+              "blocked_y": 34.99
+            },
+            {
+              "id": "s_3uSM4t",
+              "player": {
+                "id": "p_1O0dMP",
+                "name": "Igor Matanović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4b26e61c15d6b3ba9e6219139db6325368db0be477cdf1627736c1e752f48d86.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 98.63,
+              "y": 26.69,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.05,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 72,
+              "event_type": "Miss",
+              "blocked_x": 104.53,
+              "blocked_y": 29.8
+            },
+            {
+              "id": "s_3NFH2W",
+              "player": {
+                "id": "p_2VYn5C",
+                "name": "Matthias Ginter",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5b65708a3b1dd6342959b5ff8565c381d43c219577758fdb5fe7675c359cac21.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 97.86,
+              "y": 32.09,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.93,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 73,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.92,
+              "blocked_y": 32.25
+            },
+            {
+              "id": "s_0xRkA9",
+              "player": {
+                "id": "p_1O0dMP",
+                "name": "Igor Matanović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4b26e61c15d6b3ba9e6219139db6325368db0be477cdf1627736c1e752f48d86.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 103.39,
+              "y": 36.59,
+              "expected_goals": 0.88,
+              "expected_goals_on_target": 1,
+              "is_on_target": true,
+              "goal_crossed_y": 34.76,
+              "goal_crossed_z": 2.07,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 77,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_1TcG0j",
+              "player": {
+                "id": "p_4fTYls",
+                "name": "Yannik Engelhardt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce70f06ca9995af9619500d36abaadd244e81d718265cc244d38ab09a64826c5.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 87.21,
+              "y": 34.31,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.54,
+              "is_on_target": true,
+              "goal_crossed_y": 31.71,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 79,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_3hjre5",
+              "player": {
+                "id": "p_2nCTjI",
+                "name": "Cyriaque Irié",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8a170fa28177d59af39a9375ac5c9ebbd9c8198b5f5ace38363639548d1a3259.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 94.29,
+              "y": 20.01,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.52,
+              "goal_crossed_z": 3.98,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 84,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1EIc7O",
+              "player": {
+                "id": "p_0l3pTm",
+                "name": "Maximilian Eggestein",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4deae9dffe3b02956ec3373e80fc2a3fdc589867949ba4945d79931ff8ed42e8.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 100.35,
+              "y": 33.39,
+              "expected_goals": 0.31,
+              "expected_goals_on_target": 0.79,
+              "is_on_target": true,
+              "goal_crossed_y": 33.85,
+              "goal_crossed_z": 0.77,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 86,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0xaArS",
+                "name": "Moritz Nicolas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b0d3092f060a99f2f84c071562163e2433eab8d680f07db5611814c16453fc5.webp"
+              }
+            },
+            {
+              "id": "s_3d7jl1",
+              "player": {
+                "id": "p_0l3pTm",
+                "name": "Maximilian Eggestein",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4deae9dffe3b02956ec3373e80fc2a3fdc589867949ba4945d79931ff8ed42e8.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 86.78,
+              "y": 29.97,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.22,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.6,
+              "blocked_y": 30.27,
+              "minute_added": 0
+            },
+            {
+              "id": "s_3Vhsrw",
+              "player": {
+                "id": "p_1CRz7O",
+                "name": "Vincenzo Grifo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e24dbb5f13c5b0c426f6f0d907cc33bfa477c5dbc7339cc1b4455da97be9d507.webp"
+              },
+              "team_id": "t_40kQKX",
+              "x": 81.13,
+              "y": 51.99,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.56,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.5,
+              "blocked_y": 44.56,
+              "minute_added": 1
+            },
+            {
+              "id": "s_3aOlTS",
+              "player": {
+                "id": "p_11CQM3",
+                "name": "Ko Itakura",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/795d28d2432d47ccaf815a688328e948627489e9b1e4ca4bacba1dbcb7b2b8ec.webp"
+              },
+              "team_id": "t_2g37DO",
+              "x": 92.3,
+              "y": 33.08,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 43.04,
+              "goal_crossed_z": 1.07,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -176,6 +176,89 @@ PER90_METRICS: dict[str, tuple[str, list[str]]] = {
             "tm_goals_conceded",
         ],
     ),
+    "pitchapi": (
+        "pa_minutes",
+        [
+            "pa_actions",
+            "pa_shots",
+            "pa_shots_on_target",
+            "pa_xg",
+            "pa_xgot",
+            "pa_carrying_carries",
+            "pa_carrying_carry_distance",
+            "pa_carrying_progressive_carries",
+            "pa_carrying_progressive_carry_distance",
+            "pa_carrying_carries_into_final_third",
+            "pa_carrying_carries_into_box",
+            "pa_carrying_take_ons",
+            "pa_carrying_take_ons_won",
+            "pa_carrying_miscontrols",
+            "pa_carrying_dispossessed",
+            "pa_creation_sca",
+            "pa_creation_gca",
+            "pa_creation_second_assists",
+            "pa_creation_chances_created",
+            "pa_creation_xag",
+            "pa_creation_xg_chain",
+            "pa_creation_xg_buildup",
+            "pa_defending_tackles",
+            "pa_defending_interceptions",
+            "pa_defending_blocks",
+            "pa_defending_clearances",
+            "pa_defending_aerials",
+            "pa_defending_aerials_won",
+            "pa_defending_recoveries",
+            "pa_defending_dribbled_past",
+            "pa_goalkeeping_saves",
+            "pa_goalkeeping_goals_conceded",
+            "pa_passing_key_passes",
+            "pa_passing_assists",
+            "pa_passing_through_balls",
+            "pa_passing_crosses",
+            "pa_passing_switches",
+            "pa_passing_passes",
+            "pa_passing_progressive_passes",
+            "pa_passing_passes_into_box",
+            "pa_possession_value_xt_total",
+            "pa_possession_value_vaep_total",
+            "pa_possession_value_vaep_offensive",
+            "pa_possession_value_vaep_defensive",
+        ],
+    ),
+}
+
+CANONICAL_METRICS: dict[str, tuple[str, ...]] = {
+    "xg": ("pa_xg", "fi_xg", "us_xG", "ss_expected_goals", "fm_expected_goals"),
+    "xa": ("fi_xa", "us_xA", "ss_expected_assists", "fm_expected_assists"),
+    "goals": ("fi_goals", "tm_goals", "us_goals", "ss_goals", "fm_goals"),
+    "assists": ("pa_passing_assists", "fi_assists", "tm_assists", "us_assists", "ss_assists", "fm_goal_assist"),
+    "shots": ("pa_shots", "fi_total_shots", "us_shots", "ss_total_shots", "fm_total_scoring_att"),
+    "key_passes": ("pa_passing_key_passes", "fi_chances_created", "us_key_passes", "ss_key_passes", "fm_total_att_assist"),
+    "tackles": ("pa_defending_tackles", "fi_tackles", "ss_tackles", "fm_won_tackle"),
+    "interceptions": ("pa_defending_interceptions", "fi_interceptions", "ss_interceptions", "fm_interception"),
+    "clearances": ("pa_defending_clearances", "fi_clearances", "ss_clearances", "fm_effective_clearance"),
+    "successful_dribbles": ("pa_carrying_take_ons_won", "fi_successful_dribbles", "ss_successful_dribbles", "fm_won_contest"),
+    "pass_accuracy": ("pa_passing_pass_accuracy", "fi_accurate_passes_percent", "ss_accurate_passes_percentage", "fm_accurate_pass_percent"),
+    "final_third_passes": ("fi_final_third_passes", "ss_accurate_final_third_passes", "fm_passes_into_final_third"),
+    "duels_won": ("pa_defending_duels_won", "fi_duels_won", "ss_total_duels_won", "fm_duel_won"),
+    "aerial_duels_won": ("pa_defending_aerials_won", "fi_aerial_duels_won", "ss_aerial_duels_won", "fm_aerial_won"),
+    "xg_chain": ("pa_creation_xg_chain", "us_xGChain"),
+}
+SOURCE_LABELS = {
+    "pa": "PitchAPI",
+    "fi": "FPL Insights",
+    "tm": "Transfermarkt",
+    "us": "Understat",
+    "ss": "Sofascore",
+    "fm": "FotMob",
+}
+SOURCE_MINUTES = {
+    "pa": "pa_minutes",
+    "fi": "fi_minutes",
+    "tm": "tm_minutes",
+    "us": "us_minutes",
+    "ss": "ss_minutes",
+    "fm": "fm_minutes",
 }
 
 
@@ -268,8 +351,65 @@ def _source_prefix(source: str) -> str:
         "sofascore": "ss",
         "fotmob": "fm",
         "fpl_insights": "fi",
+        "pitchapi": "pa",
         "transfermarkt": "tm",
     }.get(source, source[:2])
+
+
+def _collapse_pitchapi_duplicates(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """같은 리그·정규화 이름·팀으로 중복된 PitchAPI ID를 한 선수 레코드로 합친다."""
+    grouped: dict[tuple[str, ...], dict[str, Any]] = {}
+    rate_totals: dict[tuple[str, ...], dict[str, list[float]]] = {}
+    result: list[dict[str, Any]] = []
+    rate_denominators = {"passing_pass_accuracy": "passing_passes"}
+
+    for index, raw in enumerate(records):
+        league = str(raw.get("league") or "").upper()
+        name = normalize_text(raw.get("name"))
+        team = normalize_team(raw.get("team"))
+        key = (league, name, team) if league and name and team else (league, name, team, str(index))
+        current = grouped.get(key)
+        if current is None:
+            current = dict(raw)
+            grouped[key] = current
+            result.append(current)
+            for field_name, denominator_name in rate_denominators.items():
+                value = raw.get(field_name)
+                denominator = raw.get(denominator_name)
+                if (
+                    isinstance(value, (int, float))
+                    and isinstance(denominator, (int, float))
+                    and denominator > 0
+                ):
+                    totals = rate_totals.setdefault(key, {}).setdefault(field_name, [0.0, 0.0])
+                    totals[0] += float(value) * float(denominator)
+                    totals[1] += float(denominator)
+            continue
+
+        for field_name, value in raw.items():
+            if field_name in {"source", "source_id", "name", "team", "league"} or value is None:
+                continue
+            if field_name in rate_denominators:
+                denominator_name = rate_denominators[field_name]
+                denominator = raw.get(denominator_name)
+                if isinstance(value, (int, float)) and isinstance(denominator, (int, float)) and denominator > 0:
+                    totals = rate_totals.setdefault(key, {}).setdefault(field_name, [0.0, 0.0])
+                    totals[0] += float(value) * float(denominator)
+                    totals[1] += float(denominator)
+                continue
+            if isinstance(value, (int, float)) and not isinstance(value, bool):
+                previous = current.get(field_name)
+                current[field_name] = (previous if isinstance(previous, (int, float)) else 0) + value
+            elif current.get(field_name) in (None, ""):
+                current[field_name] = value
+
+    for key, totals_by_field in rate_totals.items():
+        current = grouped[key]
+        for field_name, (weighted_total, denominator_total) in totals_by_field.items():
+            if denominator_total > 0:
+                current[field_name] = weighted_total / denominator_total
+
+    return result
 
 
 def load_json_safe(path: Path) -> Any:
@@ -515,8 +655,10 @@ def _create_base_player(rec: dict[str, Any], source: str) -> dict[str, Any]:
 def compute_derived_metrics(players: list[dict[str, Any]]) -> None:
     """통합 출전시간(minutes), 포지션 그룹, 시장가치(백만 EUR), Per 90 지표 계산."""
     for p in players:
-        # 출전 시간 우선순위: fi_minutes > ss_minutes > fm_minutes > us_minutes/us_time > tm_minutes
+        # 출전 시간 우선순위: FI > PitchAPI > SS > FM > US > TM
         minutes = p.get("fi_minutes")
+        if minutes is None or minutes <= 0:
+            minutes = p.get("pa_minutes")
         if minutes is None or minutes <= 0:
             minutes = p.get("ss_minutes")
         if minutes is None or minutes <= 0:
@@ -560,6 +702,21 @@ def compute_derived_metrics(players: list[dict[str, Any]]) -> None:
                 if isinstance(val, (int, float)):
                     p[f"{m}_p90"] = round(float(val) * factor, 3)
 
+        for canonical, source_columns in CANONICAL_METRICS.items():
+            for source_column in source_columns:
+                value = p.get(source_column)
+                if not isinstance(value, (int, float)) or isinstance(value, bool):
+                    continue
+                source_prefix = source_column.split("_", 1)[0]
+                source_minutes = p.get(SOURCE_MINUTES.get(source_prefix, ""))
+                if not isinstance(source_minutes, (int, float)) or source_minutes <= 0:
+                    source_minutes = p["minutes"]
+                p[canonical] = value
+                p[f"{canonical}_source"] = SOURCE_LABELS.get(source_prefix, source_prefix)
+                if source_minutes > 0 and canonical != "pass_accuracy":
+                    p[f"{canonical}_p90"] = round(float(value) * 90.0 / float(source_minutes), 3)
+                break
+
         # 소수점 깔끔하게 정리
         for k, v in list(p.items()):
             if isinstance(v, float) and not k.endswith("_p90") and k != "tm_value_m_eur":
@@ -572,9 +729,19 @@ def merge_datasets(
     manual_map_path: Path,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     by_id_map, by_key_map, ignore_set = load_manual_map(manual_map_path)
+    if sources_data.get("pitchapi"):
+        original_count = len(sources_data["pitchapi"])
+        sources_data["pitchapi"] = _collapse_pitchapi_duplicates(sources_data["pitchapi"])
+        collapsed_count = original_count - len(sources_data["pitchapi"])
+        if collapsed_count:
+            LOGGER.info("PitchAPI 중복 선수 통합: %d행 병합", collapsed_count)
 
-    # 사용 가능한 출처 우선순위: Understat > FPL Insights > Sofascore > FotMob > Transfermarkt
-    order = [s for s in ("understat", "fpl_insights", "sofascore", "fotmob", "transfermarkt") if sources_data.get(s)]
+    # 다중 리그 기준 데이터는 전체 리그를 포괄하는 Transfermarkt를 우선 사용한다.
+    order = [
+        s
+        for s in ("transfermarkt", "pitchapi", "understat", "fpl_insights", "sofascore", "fotmob")
+        if sources_data.get(s)
+    ]
     if not order:
         return [], {"summary": {"total_issues": 0}, "unmatched": [], "ambiguous": []}
 
@@ -598,9 +765,25 @@ def merge_datasets(
 
     # 다중 리그 지원: 앵커 출처에 존재하는 리그 집합 (해당 리그 밖 선수는 매칭 없이 단일 출처로 추가)
     anchor_leagues = {str(b.get("league") or "").upper() for b in base_players if b.get("league")}
+    anchor_identity_keys = {
+        (
+            str(base.get("league") or "").upper(),
+            base.get("_norm_name", ""),
+            base.get("_norm_team", ""),
+        )
+        for base in base_players
+    }
 
     for src in order[1:]:
-        records = sources_data[src]
+        records = sorted(
+            sources_data[src],
+            key=lambda raw: (
+                str(raw.get("league") or "").upper(),
+                normalize_text(raw.get("name")),
+                normalize_team(raw.get("team")),
+            )
+            not in anchor_identity_keys,
+        )
         c_manual = c_auto = c_ambig = c_unmatched = 0
         used_base_ids: set[str] = set()
 
@@ -888,7 +1071,7 @@ def main() -> int:
     league_cfg = config.LEAGUES[league_key]
 
     sources_data: dict[str, list[dict[str, Any]]] = {}
-    for src in ("understat", "fpl_insights", "sofascore", "fotmob", "transfermarkt"):
+    for src in ("understat", "fpl_insights", "pitchapi", "sofascore", "fotmob", "transfermarkt"):
         # 1순위: collect_data.py 출력 data/raw_{source}.json
         primary_path = data_dir / f"raw_{src}.json"
         fallback_path = raw_dir / f"{src}_{league_key}_{season}.json"

@@ -1,0 +1,652 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_44JFxH/shots",
+  "fetched_at": "2026-12-26T15:26:06.446891+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_44JFxH",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_2KmZrT",
+              "player": {
+                "id": "p_2p0Tyc",
+                "name": "Beñat Turrientes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1901c39af8e20dbfbfebf0f0c2eae0abba19df6c7381fdc24e926ce6706b59ea.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 83.95,
+              "y": 49.05,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.28,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 7,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0x1ZkB",
+              "player": {
+                "id": "p_2LE0rN",
+                "name": "Vinícius Júnior",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c8c275679dfe9e2b824b9047d66249d8b2e2f4cccb9a9b1b3a1481a0b6e1cff.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 87.32,
+              "y": 45.4,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 2.15,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 17,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 35.83,
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_2RZyrl",
+              "player": {
+                "id": "p_1SIUEE",
+                "name": "Yan Diomande",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ff99daef436113483e820b7ecdca6f7b523693f0f839cf0ee9014059760f145d.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 94.1,
+              "y": 23.16,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 37.13,
+              "goal_crossed_z": 0.27,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.34,
+              "blocked_y": 32.93,
+              "is_saved_off_line": true
+            },
+            {
+              "id": "s_3uYvCG",
+              "player": {
+                "id": "p_1SIUEE",
+                "name": "Yan Diomande",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ff99daef436113483e820b7ecdca6f7b523693f0f839cf0ee9014059760f145d.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 86.14,
+              "y": 26.29,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.65,
+              "goal_crossed_z": 5.91,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 22,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3no8X7",
+              "player": {
+                "id": "p_2LE0rN",
+                "name": "Vinícius Júnior",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c8c275679dfe9e2b824b9047d66249d8b2e2f4cccb9a9b1b3a1481a0b6e1cff.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 94.19,
+              "y": 43.3,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 25,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.25,
+              "blocked_y": 42.41
+            },
+            {
+              "id": "s_1O3Jtn",
+              "player": {
+                "id": "p_217YMB",
+                "name": "Kylian Mbappé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/97c66cc215b44ed1ef61f7cba80e638c3906ee9f4753e46db5faf807ec50be20.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 95.35,
+              "y": 22.6,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 25,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 31.56,
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_0Epfr0",
+              "player": {
+                "id": "p_2JU5Bk",
+                "name": "Héctor Fort",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60cfadf745abc42a5c2c02f82780fec5dc2488719eb20c0e7f78094352d20cfd.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 80.35,
+              "y": 18.81,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 36.52,
+              "goal_crossed_z": 1.38,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 27,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.82,
+              "blocked_y": 32.09,
+              "keeper": {
+                "id": "p_0t8Zy3",
+                "name": "Thibaut Courtois",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3dccc5185f9d03c5cae00650a861d64ca55128aa50eb00c7be3b5ffc869facb2.webp"
+              }
+            },
+            {
+              "id": "s_2Ajjfe",
+              "player": {
+                "id": "p_23eyC2",
+                "name": "Aurélien Tchouaméni",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/88406b7014a6956255d91f576b78635d7ff308fb4d75fedc127d4c4562ff3ba2.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 95.35,
+              "y": 35.75,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.14,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 28,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2X26ol",
+              "player": {
+                "id": "p_217YMB",
+                "name": "Kylian Mbappé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/97c66cc215b44ed1ef61f7cba80e638c3906ee9f4753e46db5faf807ec50be20.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 96.89,
+              "y": 47.85,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 33,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 37.7,
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_40Cf59",
+              "player": {
+                "id": "p_3HNyvL",
+                "name": "Federico Valverde",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/19acb0260a41c9d3e997267d6e5981c1bd8e34dbe06a97df0fcd4a02b0645504.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 83.05,
+              "y": 32.4,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.48,
+              "goal_crossed_z": 6.51,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 40,
+              "event_type": "Miss"
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_1ibJxw",
+              "player": {
+                "id": "p_2LE0rN",
+                "name": "Vinícius Júnior",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c8c275679dfe9e2b824b9047d66249d8b2e2f4cccb9a9b1b3a1481a0b6e1cff.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 93,
+              "y": 46.03,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.05,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 46,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_41XxTf",
+              "player": {
+                "id": "p_1p7zq2",
+                "name": "Pablo Marín",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/05e1399cb075b18a7291e11ab0938e5dda9c91770131a62c3b7ee54ed04b7fab.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 83.84,
+              "y": 37.2,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 49,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.86,
+              "blocked_y": 36.9
+            },
+            {
+              "id": "s_0aysP9",
+              "player": {
+                "id": "p_2q4Vsi",
+                "name": "Mikel Oyarzabal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c43464581580403d5e3651affa6454413732e1e09ddc60f8adfd8d335b48ef98.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 99.21,
+              "y": 24.96,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 37.43,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 49,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.59,
+              "blocked_y": 25.71
+            },
+            {
+              "id": "s_2P6YtS",
+              "player": {
+                "id": "p_0foniR",
+                "name": "Eduardo Camavinga",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6720c9606d0efa0ad339098dc81c5b6f6b748b6f656c33a3bc72e2967d9801a4.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 97.67,
+              "y": 35.98,
+              "expected_goals": 0.66,
+              "expected_goals_on_target": 0.96,
+              "is_on_target": true,
+              "goal_crossed_y": 30.95,
+              "goal_crossed_z": 1.95,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 51,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_22b3Nf",
+              "player": {
+                "id": "p_23eyC2",
+                "name": "Aurélien Tchouaméni",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/88406b7014a6956255d91f576b78635d7ff308fb4d75fedc127d4c4562ff3ba2.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 78.66,
+              "y": 24.21,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91,
+              "blocked_y": 28.45
+            },
+            {
+              "id": "s_1CAklw",
+              "player": {
+                "id": "p_217YMB",
+                "name": "Kylian Mbappé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/97c66cc215b44ed1ef61f7cba80e638c3906ee9f4753e46db5faf807ec50be20.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 94.48,
+              "y": 45.75,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.81,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 35.91,
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_18820P",
+              "player": {
+                "id": "p_08CUph",
+                "name": "Antonio Rüdiger",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e66bd0972f8eee2bbd424206d83d5685c8f2785e3f31cf632eac99abfd901a6.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 101.59,
+              "y": 32.32,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0.38,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_3U1vXx",
+              "player": {
+                "id": "p_217YMB",
+                "name": "Kylian Mbappé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/97c66cc215b44ed1ef61f7cba80e638c3906ee9f4753e46db5faf807ec50be20.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 94.77,
+              "y": 44.98,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 22.88,
+              "goal_crossed_z": 4.1,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 66,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0WjHF7",
+              "player": {
+                "id": "p_2p0Tyc",
+                "name": "Beñat Turrientes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1901c39af8e20dbfbfebf0f0c2eae0abba19df6c7381fdc24e926ce6706b59ea.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 79.56,
+              "y": 32.86,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 67,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.1,
+              "blocked_y": 33.31
+            },
+            {
+              "id": "s_02V1Vr",
+              "player": {
+                "id": "p_3mrDnB",
+                "name": "Arda Güler",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5d3f8493a5361d975119b8d019b0929143a15e1c8b99a665774e62bb8dd0f762.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 83.27,
+              "y": 43.04,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.42,
+              "is_on_target": true,
+              "goal_crossed_y": 37.13,
+              "goal_crossed_z": 0.77,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 71,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_2BQFxB",
+              "player": {
+                "id": "p_2q4Vsi",
+                "name": "Mikel Oyarzabal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c43464581580403d5e3651affa6454413732e1e09ddc60f8adfd8d335b48ef98.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 90.7,
+              "y": 46.87,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 34.23,
+              "goal_crossed_z": 2.11,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 35.22,
+              "keeper": {
+                "id": "p_0t8Zy3",
+                "name": "Thibaut Courtois",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3dccc5185f9d03c5cae00650a861d64ca55128aa50eb00c7be3b5ffc869facb2.webp"
+              }
+            },
+            {
+              "id": "s_0iStCr",
+              "player": {
+                "id": "p_0g6YLw",
+                "name": "Gonçalo Guedes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e55ca868620cd34b4e68dba82575ac7e814a470f4f98f8032df18b5e13394d71.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 81.47,
+              "y": 49.47,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.24,
+              "is_on_target": true,
+              "goal_crossed_y": 31.48,
+              "goal_crossed_z": 1.55,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 36.06,
+              "keeper": {
+                "id": "p_0t8Zy3",
+                "name": "Thibaut Courtois",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3dccc5185f9d03c5cae00650a861d64ca55128aa50eb00c7be3b5ffc869facb2.webp"
+              }
+            },
+            {
+              "id": "s_3RgCX7",
+              "player": {
+                "id": "p_2LE0rN",
+                "name": "Vinícius Júnior",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c8c275679dfe9e2b824b9047d66249d8b2e2f4cccb9a9b1b3a1481a0b6e1cff.webp"
+              },
+              "team_id": "t_4NZcri",
+              "x": 90.9,
+              "y": 37.86,
+              "expected_goals": 0.12,
+              "expected_goals_on_target": 0.41,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 76,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3U0SNv",
+                "name": "Alex Remiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f9c2b0935c24f4f52913dde3852ac2cc9a2d558807fb0a65fc230f89b4edd20d.webp"
+              }
+            },
+            {
+              "id": "s_3Ytv3T",
+              "player": {
+                "id": "p_2p0Tyc",
+                "name": "Beñat Turrientes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1901c39af8e20dbfbfebf0f0c2eae0abba19df6c7381fdc24e926ce6706b59ea.webp"
+              },
+              "team_id": "t_1hKtUw",
+              "x": 90.4,
+              "y": 20.64,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.61,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 79,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.1,
+              "blocked_y": 24.07
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

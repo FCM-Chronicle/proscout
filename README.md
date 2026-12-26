@@ -62,6 +62,33 @@ python scripts/merge_data.py --league EPL --season 2026 --embed-html
 - 에레디비시, 리가 포르투갈, 벨기에 프로리그 데이터도 수집되어 대시보드의 리그 필터에 표시됩니다.
 - 위 세 리그는 Understat을 지원하지 않아 해당 출처 수집은 자동으로 건너뜁니다. Sofascore/FotMob 접근이 차단되면 해당 데이터는 포함되지 않으며, Transfermarkt 등 수집에 성공한 출처만 병합됩니다.
 
+### PitchAPI 고급 경기 지표
+
+PitchAPI는 경기별 선수 고급 지표와 슈팅 xG/xGOT를 제공합니다. 무료 API 키가 필요하며, 키는 소스 코드나 채팅에 넣지 마세요. [PitchAPI에서 키 발급](https://pitchapi.dev/get-api-key) 후 같은 PowerShell 창에서 다음처럼 설정합니다.
+
+```powershell
+$env:PITCHAPI_API_KEY = "발급받은 키"
+```
+
+전체 시즌을 받기 전에 특정 리그의 데이터 제공 여부만 확인하려면 첫 완료 경기만 조회합니다. 원본 데이터 파일은 변경하지 않습니다.
+
+```powershell
+python scripts/collect_data.py --leagues EPL,SERIE_A --season 2026/27 --sources pitchapi --probe-pitchapi
+```
+
+확인 후 시즌 전체를 수집하려면:
+
+```powershell
+$env:PITCHAPI_API_KEY = "발급받은 키"
+python scripts/collect_data.py --leagues EPL,LA_LIGA,BUNDESLIGA,SERIE_A,LIGUE_1,EREDIVISIE,LIGA_PORTUGAL,JUPILER_PRO --season 2026/27 --sources pitchapi
+python scripts/merge_data.py --league EPL --season 2026/27 --embed-html
+```
+
+- EPL도 PitchAPI 고급 지표를 수집해 다른 리그와 같은 지표로 비교할 수 있습니다. 기존 FPL 지표는 별도로 유지됩니다.
+- 무료 플랜은 현재 시즌과 직전 시즌 데이터를 제공하며, 경기별 API 응답은 `raw/`에 캐시됩니다. 수집 성공 후 다시 병합하면 대시보드의 `PitchAPI` 고급 지표 컬럼에 반영됩니다.
+- 이미 받은 리그 데이터가 있으면 같은 시즌의 `raw_pitchapi.json`에 보존되므로, 누락된 리그만 따로 수집해도 기존 리그 원본을 덮어쓰지 않습니다.
+- API 키는 환경 변수에서만 읽으며, 저장된 응답 캐시에 포함되지 않습니다.
+
 ### 2. 데이터 통합 및 정규화 (`data/raw_*.json` → `players_merged`)
 
 ```powershell

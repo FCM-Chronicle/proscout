@@ -1,0 +1,859 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3gFHXh/shots",
+  "fetched_at": "2026-12-26T17:12:38.044669+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3gFHXh",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1fyYR0",
+              "player": {
+                "id": "p_1E1qVa",
+                "name": "Alessandro Deiola",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2d33cab1d74e2c51e17239fb4d04a0f83c3f8bd1be1803dd55aa7fecde694278.webp"
+              },
+              "team_id": "t_3V0mmv",
+              "x": 88.18,
+              "y": 21.27,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 0.27,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 8,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 89.3,
+              "blocked_y": 22.18
+            },
+            {
+              "id": "s_1VwVbI",
+              "player": {
+                "id": "p_2u1lA2",
+                "name": "Alessandro Romano",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/23a7d7408906334b3bfe56047e71c6faae60d18f889178061ee86c6dceac2d15.webp"
+              },
+              "team_id": "t_3V0mmv",
+              "x": 87.96,
+              "y": 46.59,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 10,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 34.69,
+              "keeper": {
+                "id": "p_3l0aKp",
+                "name": "David de Gea",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4d63f11f57d371b5eaa4aa6391d42b87d96b2b34f51240af2db41e777bdd8df.webp"
+              }
+            },
+            {
+              "id": "s_3ioofv",
+              "player": {
+                "id": "p_05oHwK",
+                "name": "Michel Ndary Adopo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7a9268ccd0ea1affdc68879f1d3c3e606881c8351bf51127ecb6045f8c6022e9.webp"
+              },
+              "team_id": "t_3V0mmv",
+              "x": 91.3,
+              "y": 24.56,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0.61,
+              "is_on_target": true,
+              "goal_crossed_y": 37.51,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3l0aKp",
+                "name": "David de Gea",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4d63f11f57d371b5eaa4aa6391d42b87d96b2b34f51240af2db41e777bdd8df.webp"
+              }
+            },
+            {
+              "id": "s_3I5yoa",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 95.35,
+              "y": 47.01,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.6,
+              "goal_crossed_z": 5.91,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 15,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0zI5M2",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 92.4,
+              "y": 47.5,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 16,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.87,
+              "blocked_y": 45.33
+            },
+            {
+              "id": "s_10HZml",
+              "player": {
+                "id": "p_38wz0d",
+                "name": "Christ Inao Oulaï",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f5567fdc139c9323716b6c02c75c00ae73386d8450ac7cbf38cd512ea191c393.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 82.82,
+              "y": 18.25,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.89,
+              "goal_crossed_z": 0.27,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 17,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2nZmdl",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 98.25,
+              "y": 33.47,
+              "expected_goals": 0.25,
+              "expected_goals_on_target": 0.28,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 18,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_4SvFvP",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 88.29,
+              "y": 37.2,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 0.4,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.63,
+              "blocked_y": 35.07,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_3jH5dg",
+              "player": {
+                "id": "p_05oHwK",
+                "name": "Michel Ndary Adopo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7a9268ccd0ea1affdc68879f1d3c3e606881c8351bf51127ecb6045f8c6022e9.webp"
+              },
+              "team_id": "t_3V0mmv",
+              "x": 100.54,
+              "y": 25.36,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.34,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 1.46,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 30.72,
+              "keeper": {
+                "id": "p_3l0aKp",
+                "name": "David de Gea",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4d63f11f57d371b5eaa4aa6391d42b87d96b2b34f51240af2db41e777bdd8df.webp"
+              }
+            },
+            {
+              "id": "s_1UhfyL",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 94.48,
+              "y": 47.99,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.43,
+              "goal_crossed_z": 6.39,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 27,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2VyQQf",
+              "player": {
+                "id": "p_0v51gI",
+                "name": "Cher Ndour",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a80dbd78b93ad8217333ab9e409ee2c0591c7c809e32c2788199af30dafd13c.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 98.05,
+              "y": 32.86,
+              "expected_goals": 0.48,
+              "expected_goals_on_target": 0.6,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 1.26,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 32,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 34.84,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_1IAv7O",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 92.5,
+              "y": 38.62,
+              "expected_goals": 0.25,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.84,
+              "goal_crossed_z": 0.8,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 33,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1glfZA",
+              "player": {
+                "id": "p_2XLD7A",
+                "name": "Franco Mastantuono",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/670b2e29475db3ded7110c4a296678773f4eb8e6528287d0f70cd4583ff9493d.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 80.01,
+              "y": 25.94,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 43.37,
+              "goal_crossed_z": 3.74,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 34,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2WqB0f",
+              "player": {
+                "id": "p_05oHwK",
+                "name": "Michel Ndary Adopo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7a9268ccd0ea1affdc68879f1d3c3e606881c8351bf51127ecb6045f8c6022e9.webp"
+              },
+              "team_id": "t_3V0mmv",
+              "x": 97.76,
+              "y": 36.9,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.04,
+              "goal_crossed_z": 4.1,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "ThrowInSetPiece",
+              "minute": 38,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1TSBtG",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 97.67,
+              "y": 35.37,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0.84,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_3qWkzu",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 82.03,
+              "y": 32.93,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.18,
+              "is_on_target": true,
+              "goal_crossed_y": 31.03,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 44,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2WeB2c",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 92.2,
+              "y": 41.23,
+              "expected_goals": 0.39,
+              "expected_goals_on_target": 0.83,
+              "is_on_target": true,
+              "goal_crossed_y": 36.29,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 50,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.16,
+              "blocked_y": 35.68,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_1R7hVP",
+              "player": {
+                "id": "p_2XLD7A",
+                "name": "Franco Mastantuono",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/670b2e29475db3ded7110c4a296678773f4eb8e6528287d0f70cd4583ff9493d.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 81.7,
+              "y": 20.57,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 42,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1gVPxZ",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 87.1,
+              "y": 45.12,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.74,
+              "is_on_target": true,
+              "goal_crossed_y": 30.72,
+              "goal_crossed_z": 1.38,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 61,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_0E3rLX",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 101.87,
+              "y": 39.71,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.7,
+              "goal_crossed_z": 2.15,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 63,
+              "event_type": "Post",
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_0Qyeq8",
+              "player": {
+                "id": "p_3vsbwl",
+                "name": "Álex Jiménez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/81e64c1450e2e297f88b2410ebded38be007765c121bc96456bce3f17923b689.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 69.87,
+              "y": 30.32,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 46.24,
+              "goal_crossed_z": 0.27,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 63,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2kRlE1",
+              "player": {
+                "id": "p_1ZjO5M",
+                "name": "Pote",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2f07476175d72c4804886a34af979db8b681fe341d0d375b35540ed8e0442707.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 84.96,
+              "y": 36.97,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.97,
+              "goal_crossed_z": 4.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2TFeGj",
+              "player": {
+                "id": "p_2XLD7A",
+                "name": "Franco Mastantuono",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/670b2e29475db3ded7110c4a296678773f4eb8e6528287d0f70cd4583ff9493d.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 85.17,
+              "y": 43.3,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.37,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 66,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.29,
+              "blocked_y": 42.29
+            },
+            {
+              "id": "s_4Lyqnk",
+              "player": {
+                "id": "p_0goiLr",
+                "name": "Marco Brescianini",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/79a1560231067d526d39c9c2b97bb7c331d1715bcb09d739d19252b50ed7d0a8.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 75.73,
+              "y": 37.78,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.13,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 67,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3e1bm9",
+              "player": {
+                "id": "p_0v51gI",
+                "name": "Cher Ndour",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a80dbd78b93ad8217333ab9e409ee2c0591c7c809e32c2788199af30dafd13c.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 87.96,
+              "y": 35.3,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.33,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 0.77,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 70,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 33.16,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_1tG9ON",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 101.68,
+              "y": 24.84,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 71,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.43,
+              "blocked_y": 31.79,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_1sbkqe",
+              "player": {
+                "id": "p_2TwQgz",
+                "name": "Mateo Pellegrino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fdfc81f82048a58473cc756ea0ba69ed30e4449b95674c661464122359146dff.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 101.68,
+              "y": 25.53,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 67.54,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 71,
+              "event_type": "Miss",
+              "blocked_x": 103.01,
+              "blocked_y": 52.13
+            },
+            {
+              "id": "s_1UnvxQ",
+              "player": {
+                "id": "p_3zFNX3",
+                "name": "João Mário",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/47acc35aea1fb75d673e9f44003312b1d95d04bd106bdafd0c450d1d4824bbbc.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 90.5,
+              "y": 47.85,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 71,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.5,
+              "blocked_y": 45.19
+            },
+            {
+              "id": "s_3tXFdL",
+              "player": {
+                "id": "p_3vsbwl",
+                "name": "Álex Jiménez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/81e64c1450e2e297f88b2410ebded38be007765c121bc96456bce3f17923b689.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 90.1,
+              "y": 21.27,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 72,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.9,
+              "blocked_y": 24.07
+            },
+            {
+              "id": "s_1OawZy",
+              "player": {
+                "id": "p_3j5mZp",
+                "name": "Arthur Atta",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/950f828a91db2600bf88a81cfa9a244cfa108c33b17e1ff6cce05e59164a8285.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 77.98,
+              "y": 44.28,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_3dddLH",
+              "player": {
+                "id": "p_38wz0d",
+                "name": "Christ Inao Oulaï",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f5567fdc139c9323716b6c02c75c00ae73386d8450ac7cbf38cd512ea191c393.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 96.51,
+              "y": 35.98,
+              "expected_goals": 0.78,
+              "expected_goals_on_target": 0.79,
+              "is_on_target": true,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_2ud1kC",
+                "name": "Elia Caprile",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2036fe1fb06bd9e27bfef69da4ac82ab4a603232c427b18309cea032544ee046.webp"
+              }
+            },
+            {
+              "id": "s_1R6dct",
+              "player": {
+                "id": "p_0v51gI",
+                "name": "Cher Ndour",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a80dbd78b93ad8217333ab9e409ee2c0591c7c809e32c2788199af30dafd13c.webp"
+              },
+              "team_id": "t_3QzSiW",
+              "x": 85.49,
+              "y": 33.92,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 89.1,
+              "blocked_y": 33.85,
+              "minute_added": 4
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

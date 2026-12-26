@@ -1,0 +1,610 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1Glzgr/shots",
+  "fetched_at": "2026-12-26T15:34:47.514187+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1Glzgr",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1frike",
+              "player": {
+                "id": "p_2g7PIs",
+                "name": "Casper Nielsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f67c9bd971f7c4214012f393f679bb8650139696eacdb76a0139303f8c2b2737.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 75.05,
+              "y": 41.43,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.26,
+              "is_on_target": true,
+              "goal_crossed_y": 31.41,
+              "goal_crossed_z": 1.62,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 34.69,
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_3SnXZK",
+              "player": {
+                "id": "p_2LxvGF",
+                "name": "Norman Bassette",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e769b285c871d8f149dde4b51f5201e6ba5c20aa7bdfef1d612d99a02231a8ce.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 77.53,
+              "y": 39.12,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.26,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 6,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_4f0vsN",
+              "player": {
+                "id": "p_3rVNjO",
+                "name": "Bernard Nguene",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4568468b5e524dc3d2438e22f76e3fb169f83dcc4463c67ce3e538bdda89d87c.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 103.1,
+              "y": 47.64,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.64,
+              "goal_crossed_z": 2.05,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 10,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1TYgTT",
+              "player": {
+                "id": "p_2LxvGF",
+                "name": "Norman Bassette",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e769b285c871d8f149dde4b51f5201e6ba5c20aa7bdfef1d612d99a02231a8ce.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 89.2,
+              "y": 33.08,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.21,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 12,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_43K9t4",
+              "player": {
+                "id": "p_3rVNjO",
+                "name": "Bernard Nguene",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4568468b5e524dc3d2438e22f76e3fb169f83dcc4463c67ce3e538bdda89d87c.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 95.93,
+              "y": 39.29,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.05,
+              "blocked_y": 37.78
+            },
+            {
+              "id": "s_4MiI9H",
+              "player": {
+                "id": "p_19GzQv",
+                "name": "Isa Sakamoto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e76c53a3204c8ea4a01acc88f70a4d0a3debc182beec495fa1c82c9a5c0bac2f.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 92.3,
+              "y": 33.92,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 22.53,
+              "goal_crossed_z": 6.27,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 28,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3oXMgE",
+              "player": {
+                "id": "p_19GzQv",
+                "name": "Isa Sakamoto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e76c53a3204c8ea4a01acc88f70a4d0a3debc182beec495fa1c82c9a5c0bac2f.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 83.61,
+              "y": 30.65,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.95,
+              "goal_crossed_z": 5.91,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 32,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_25Sv8c",
+              "player": {
+                "id": "p_2Gjyqf",
+                "name": "Adnane Abid",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2aca78da924cc1f873f680034cc5535a7674605b2dab9b10a10d8bf5f879214.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 91,
+              "y": 38.79,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.4,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 1.75,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 34,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_1yGZ1w",
+              "player": {
+                "id": "p_2fuADC",
+                "name": "Tobias Mohr",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/66f916b9b4503175343bdc12dbabd73b38020b938dd1f8db5e30854e07adc513.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 81.81,
+              "y": 42.52,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.49,
+              "goal_crossed_z": 0.44,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 36,
+              "event_type": "Miss",
+              "blocked_x": 95.93,
+              "blocked_y": 30.33
+            },
+            {
+              "id": "s_3nWAu0",
+              "player": {
+                "id": "p_062rXB",
+                "name": "Shunsuke Saito",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f8c2ee56ed9de4d995dac54def1a611a67a6c9185df4b77f1436149b3426315.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 76.07,
+              "y": 31.79,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 33.47,
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_4MGdii",
+              "player": {
+                "id": "p_2g7PIs",
+                "name": "Casper Nielsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f67c9bd971f7c4214012f393f679bb8650139696eacdb76a0139303f8c2b2737.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 83.5,
+              "y": 24.35,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.37,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 40,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.5,
+              "blocked_y": 28.71
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_1pQAlM",
+              "player": {
+                "id": "p_2Gjyqf",
+                "name": "Adnane Abid",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2aca78da924cc1f873f680034cc5535a7674605b2dab9b10a10d8bf5f879214.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 98.34,
+              "y": 35.14,
+              "expected_goals": 0.38,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.96,
+              "goal_crossed_z": 1.61,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FastBreak",
+              "minute": 53,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1v0HNa",
+              "player": {
+                "id": "p_062rXB",
+                "name": "Shunsuke Saito",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f8c2ee56ed9de4d995dac54def1a611a67a6c9185df4b77f1436149b3426315.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 92.9,
+              "y": 31.56,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 67.34,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 55,
+              "event_type": "Miss",
+              "blocked_x": 99.78,
+              "blocked_y": 68
+            },
+            {
+              "id": "s_3bmGbs",
+              "player": {
+                "id": "p_1O9WDF",
+                "name": "Amando Lapage",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/13fc54c997340d00453e392a43c2f6ae406b4155d643defbfe6407de2d099038.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 102.44,
+              "y": 38.28,
+              "expected_goals": 0.34,
+              "expected_goals_on_target": 0.95,
+              "is_on_target": true,
+              "goal_crossed_y": 35.22,
+              "goal_crossed_z": 0.4,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 56,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_10zx9H",
+              "player": {
+                "id": "p_2LxvGF",
+                "name": "Norman Bassette",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e769b285c871d8f149dde4b51f5201e6ba5c20aa7bdfef1d612d99a02231a8ce.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 96.51,
+              "y": 49.75,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.19,
+              "is_on_target": true,
+              "goal_crossed_y": 37.05,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 60,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 36.59,
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_40UnT0",
+              "player": {
+                "id": "p_2Gjyqf",
+                "name": "Adnane Abid",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2aca78da924cc1f873f680034cc5535a7674605b2dab9b10a10d8bf5f879214.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 91.7,
+              "y": 20.15,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 33.24,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 31.79,
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_0fbtBS",
+              "player": {
+                "id": "p_405uBx",
+                "name": "Bruny Nsimba",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/67dba37df9bd9de77c06a3a112ed1003f0fb94bf9cfade6385e895b5a9ee27cc.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 97.38,
+              "y": 36.29,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0.38,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 1.59,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 66,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_1PkuxE",
+              "player": {
+                "id": "p_29LTJJ",
+                "name": "Salieu Drammeh",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b6a5298adaef9865a1056d234309d64131f721c37f0c539454f7056b56583b3c.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 100.45,
+              "y": 26.34,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.53,
+              "is_on_target": true,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 68,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_24PUTh",
+              "player": {
+                "id": "p_2g7PIs",
+                "name": "Casper Nielsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f67c9bd971f7c4214012f393f679bb8650139696eacdb76a0139303f8c2b2737.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 77.98,
+              "y": 33.39,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.84,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 70,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2o834B",
+              "player": {
+                "id": "p_2Gjyqf",
+                "name": "Adnane Abid",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2aca78da924cc1f873f680034cc5535a7674605b2dab9b10a10d8bf5f879214.webp"
+              },
+              "team_id": "t_0xsWjs",
+              "x": 90.4,
+              "y": 32.47,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0.77,
+              "is_on_target": true,
+              "goal_crossed_y": 36.52,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 71,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0Z4dfI",
+                "name": "Andreas Jungdal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e6c871e194b36a2b703116485563ec9f4a0f2e8b57bc8342aef64e40cebf049.webp"
+              }
+            },
+            {
+              "id": "s_3KHJip",
+              "player": {
+                "id": "p_3jYPTi",
+                "name": "Pape Diong",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d26804f190cf939821021d6e7e70df9369a6749373e6189d351b032962666cbe.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 101.21,
+              "y": 32.02,
+              "expected_goals": 0.6,
+              "expected_goals_on_target": 0.97,
+              "is_on_target": true,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 1.06,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 77,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            },
+            {
+              "id": "s_29S4er",
+              "player": {
+                "id": "p_4bq30L",
+                "name": "Thomas Van den Keybus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/61f62c644a862d854ef683ece20210fb406bb970cfcd29e49b7a4b0b0bdb4ea8.webp"
+              },
+              "team_id": "t_0wF6Y2",
+              "x": 96.99,
+              "y": 45.54,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0.41,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 0.4,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_1YoU0B",
+                "name": "Matthieu Epolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a090ce96b513fe0b6acfc0ff1332b60994a4056fc230efbe1b277f9687387d.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_00Ws6m/shots",
+  "fetched_at": "2026-12-26T15:26:25.559691+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_00Ws6m",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1I10nE",
+              "player": {
+                "id": "p_3fhVKD",
+                "name": "Kang-In Lee",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73d389aed61e91d0b1cab6bc61e9210f97dbaff01b2d639df736de33297a578e.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 76.52,
+              "y": 23.23,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.71,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 10,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_3RmdnR",
+              "player": {
+                "id": "p_309jzU",
+                "name": "José Copete",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/72c96cd1523d6b3d974988d9edd345e3295723886e7e19a247587a6f44cef865.webp"
+              },
+              "team_id": "t_3TftmE",
+              "x": 7.53,
+              "y": 38.45,
+              "expected_goals": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.59,
+              "goal_crossed_z": 0.49,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 18,
+              "event_type": "Goal",
+              "is_own_goal": true,
+              "keeper": {
+                "id": "p_1mDlqB",
+                "name": "Stole Dimitrievski",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c74a24a8964280cae20fa820fbaa9c0a69bfc548ebf52080a50c4fa49d17d0e2.webp"
+              }
+            },
+            {
+              "id": "s_3JxbhV",
+              "player": {
+                "id": "p_0aRMJc",
+                "name": "Johnny Cardoso",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/be9a76abee3710ff0906f9d73bfa01804dcd63113a8f4506c2c958fc23cd99ee.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 92.2,
+              "y": 33.47,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 18.46,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 18,
+              "event_type": "Miss",
+              "blocked_x": 96.22,
+              "blocked_y": 29.21
+            },
+            {
+              "id": "s_206NR3",
+              "player": {
+                "id": "p_2wB832",
+                "name": "Umar Sadiq",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/900672d61f80a31b9c4dc7100edbcaf1b35d83109d67790c8fb2466b56401d7d.webp"
+              },
+              "team_id": "t_3TftmE",
+              "x": 95.83,
+              "y": 23.3,
+              "expected_goals": 0.39,
+              "expected_goals_on_target": 0.32,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 29,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1Uce97",
+                "name": "Jan Oblak",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c4679f32c6d97f4cd67446b14fe17b4a7e9eb186fb84a4bc78d112acaff8164.webp"
+              }
+            },
+            {
+              "id": "s_4K2VW4",
+              "player": {
+                "id": "p_0wLs3b",
+                "name": "Alejandro Grimaldo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2df1af73452cc4611f4518bc4c9b11731571ac7a44f7ee9d5416042dba7659d3.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 77.53,
+              "y": 45.19,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 1.75,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 34,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1mDlqB",
+                "name": "Stole Dimitrievski",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c74a24a8964280cae20fa820fbaa9c0a69bfc548ebf52080a50c4fa49d17d0e2.webp"
+              }
+            },
+            {
+              "id": "s_2gnLGJ",
+              "player": {
+                "id": "p_1hFcod",
+                "name": "Javier Guerra",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/abc17a5a1b92cdc4806d93ab0be69c90c48dba9282f847eceeaf1a1ae903458e.webp"
+              },
+              "team_id": "t_3TftmE",
+              "x": 83.27,
+              "y": 50.45,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 44,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.5,
+              "blocked_y": 44.77
+            },
+            {
+              "id": "s_41IwF2",
+              "player": {
+                "id": "p_3hxRNA",
+                "name": "Arnaut Danjuma",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8bbbd69e08e457c82216fceaaa20f5548b7fa3b92bc08ed2ff68d597b46b7ff5.webp"
+              },
+              "team_id": "t_3TftmE",
+              "x": 101.02,
+              "y": 36.14,
+              "expected_goals": 0.34,
+              "expected_goals_on_target": 0.59,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 1.46,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 44,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_1Uce97",
+                "name": "Jan Oblak",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c4679f32c6d97f4cd67446b14fe17b4a7e9eb186fb84a4bc78d112acaff8164.webp"
+              }
+            },
+            {
+              "id": "s_0kLQSw",
+              "player": {
+                "id": "p_3hxRNA",
+                "name": "Arnaut Danjuma",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8bbbd69e08e457c82216fceaaa20f5548b7fa3b92bc08ed2ff68d597b46b7ff5.webp"
+              },
+              "team_id": "t_3TftmE",
+              "x": 101.02,
+              "y": 36.14,
+              "expected_goals": 0.45,
+              "expected_goals_on_target": 0.86,
+              "is_on_target": true,
+              "goal_crossed_y": 35.68,
+              "goal_crossed_z": 1.46,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 44,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1Uce97",
+                "name": "Jan Oblak",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8c4679f32c6d97f4cd67446b14fe17b4a7e9eb186fb84a4bc78d112acaff8164.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_4IntyH",
+              "player": {
+                "id": "p_0aRMJc",
+                "name": "Johnny Cardoso",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/be9a76abee3710ff0906f9d73bfa01804dcd63113a8f4506c2c958fc23cd99ee.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 97.86,
+              "y": 35.45,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 57.64,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 50,
+              "event_type": "Miss",
+              "blocked_x": 98.25,
+              "blocked_y": 36.36
+            },
+            {
+              "id": "s_4CmSVU",
+              "player": {
+                "id": "p_01UDro",
+                "name": "Cristian Romero",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a3a1da5f1cac4a326a0618c02a6e4a2fcbbed0c05e3a692763719cef94fcd46a.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 97.47,
+              "y": 37.36,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 23.93,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 50,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_42DXl1",
+              "player": {
+                "id": "p_3fhVKD",
+                "name": "Kang-In Lee",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73d389aed61e91d0b1cab6bc61e9210f97dbaff01b2d639df736de33297a578e.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 80.68,
+              "y": 40.3,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 42,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 58,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4RqEId",
+              "player": {
+                "id": "p_1k6sEZ",
+                "name": "Marc Pubill",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/10df60d8551b2f8476123fdecd86ba6e15a38d396af5f7b76f817c4191833151.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 82.26,
+              "y": 14.82,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.13,
+              "goal_crossed_z": 3.74,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4EY4Vq",
+              "player": {
+                "id": "p_0wLs3b",
+                "name": "Alejandro Grimaldo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2df1af73452cc4611f4518bc4c9b11731571ac7a44f7ee9d5416042dba7659d3.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 88.39,
+              "y": 41.6,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 38.87,
+              "goal_crossed_z": 4.1,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 69,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2WwrIj",
+              "player": {
+                "id": "p_4TgwEn",
+                "name": "Pablo Barrios",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/180282813b9e80598cfdb4639985c1c000c46bc17673f9d38c8acf0eba901147.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 84.51,
+              "y": 51.29,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.11,
+              "goal_crossed_z": 3.5,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3dF6h2",
+              "player": {
+                "id": "p_3JyRN8",
+                "name": "Arnau Ortiz",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d020a7c29f42893138ec297d4e0b91285d345117d82534f86730ee5fc26d7783.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 85.28,
+              "y": 50.17,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.05,
+              "is_on_target": true,
+              "goal_crossed_y": 35.3,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 83,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.63,
+              "blocked_y": 34.84,
+              "keeper": {
+                "id": "p_1mDlqB",
+                "name": "Stole Dimitrievski",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c74a24a8964280cae20fa820fbaa9c0a69bfc548ebf52080a50c4fa49d17d0e2.webp"
+              }
+            },
+            {
+              "id": "s_22SC1v",
+              "player": {
+                "id": "p_3fhVKD",
+                "name": "Kang-In Lee",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73d389aed61e91d0b1cab6bc61e9210f97dbaff01b2d639df736de33297a578e.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 81.81,
+              "y": 23.09,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.96,
+              "blocked_y": 25.48
+            },
+            {
+              "id": "s_2bKmD7",
+              "player": {
+                "id": "p_4VErTb",
+                "name": "Dávid Hancko",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e78d1e90fc5c7a02c874adc7246591134a7f585cf734b6f60565bbe74e54faa5.webp"
+              },
+              "team_id": "t_3NIiXl",
+              "x": 92.8,
+              "y": 40.55,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 42.29,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

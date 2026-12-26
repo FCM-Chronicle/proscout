@@ -1,0 +1,950 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_4FLgN6/shots",
+  "fetched_at": "2026-12-26T17:08:24.747249+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_4FLgN6",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1D604r",
+              "player": {
+                "id": "p_3a9Ukh",
+                "name": "Chukwubuike Adamu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0ec5ceb906fe031f671dbb60f7fc89da458e85feb28734226f7d1badac292a59.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 86.67,
+              "y": 31.41,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 43.51,
+              "goal_crossed_z": 1.25,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 4,
+              "event_type": "Miss",
+              "blocked_x": 96.99,
+              "blocked_y": 36.59
+            },
+            {
+              "id": "s_36Mw3o",
+              "player": {
+                "id": "p_2YWsLE",
+                "name": "Moussa Sylla",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/cc41889afa13c1f400cb35610f8517f100a5acb0c46d4934b127e1dcb494fd48.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 102.16,
+              "y": 24.42,
+              "expected_goals": 0.37,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 6,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 30.72,
+              "is_saved_off_line": true
+            },
+            {
+              "id": "s_1AXmzY",
+              "player": {
+                "id": "p_0YUZtW",
+                "name": "Ron Schallenberg",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/badb47382d7f7b0bdf0859a721bdc36a81999d9dad6ff24bc9ee6380ac4207fb.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 96.8,
+              "y": 28.29,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.3,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 6,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.2,
+              "blocked_y": 32.09,
+              "keeper": {
+                "id": "p_4J5lV2",
+                "name": "Finn Dahmen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a6a4b963cc9d3f93446c507e2051db17396abd501baba69aea171ea2c0502c6c.webp"
+              }
+            },
+            {
+              "id": "s_3hKokC",
+              "player": {
+                "id": "p_2ia4rN",
+                "name": "Dejan Ljubičić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/aa8a579837a3b323e0df01204d7e421140b1c89a322697e5303b36670bc91e4a.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 94.96,
+              "y": 19.02,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.06,
+              "is_on_target": true,
+              "goal_crossed_y": 35.37,
+              "goal_crossed_z": 1.06,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 15,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_4J5lV2",
+                "name": "Finn Dahmen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a6a4b963cc9d3f93446c507e2051db17396abd501baba69aea171ea2c0502c6c.webp"
+              }
+            },
+            {
+              "id": "s_2pwhDH",
+              "player": {
+                "id": "p_3a9Ukh",
+                "name": "Chukwubuike Adamu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0ec5ceb906fe031f671dbb60f7fc89da458e85feb28734226f7d1badac292a59.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 100.45,
+              "y": 28.45,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.97,
+              "goal_crossed_z": 4.58,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 15,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0p2unr",
+              "player": {
+                "id": "p_0SOFp9",
+                "name": "Michael Gregoritsch",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/677c45f6a3efe9ec77775d60e89365bd885463aaa2d85b06768d645719ffaddc.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 102.53,
+              "y": 32.63,
+              "expected_goals": 0.92,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 0.61,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 18,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_15pqV5",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 91,
+              "y": 30.05,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0.24,
+              "is_on_target": true,
+              "goal_crossed_y": 34.23,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 20,
+              "event_type": "AttemptSaved",
+              "blocked_x": 92.8,
+              "blocked_y": 30.3,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_3EY8Qa",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 95.45,
+              "y": 26.69,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0.22,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 29,
+              "event_type": "AttemptSaved",
+              "blocked_x": 98.25,
+              "blocked_y": 29.63,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_078Ukf",
+              "player": {
+                "id": "p_0Wctu4",
+                "name": "Fabian Rieder",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b18aaa59a41c5b6090a69a41d0b5507f34ae0bf89a742abbee3ad2875dbeb67.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 79.56,
+              "y": 34.99,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 0.4,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 30,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 34.84,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_1tncX8",
+              "player": {
+                "id": "p_2YWsLE",
+                "name": "Moussa Sylla",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/cc41889afa13c1f400cb35610f8517f100a5acb0c46d4934b127e1dcb494fd48.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 92.2,
+              "y": 44.42,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 33,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.1,
+              "blocked_y": 43.04
+            },
+            {
+              "id": "s_20xSda",
+              "player": {
+                "id": "p_2YWsLE",
+                "name": "Moussa Sylla",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/cc41889afa13c1f400cb35610f8517f100a5acb0c46d4934b127e1dcb494fd48.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 100.64,
+              "y": 31.56,
+              "expected_goals": 0.29,
+              "expected_goals_on_target": 0.4,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 34,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.63,
+              "blocked_y": 32.25,
+              "keeper": {
+                "id": "p_4J5lV2",
+                "name": "Finn Dahmen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a6a4b963cc9d3f93446c507e2051db17396abd501baba69aea171ea2c0502c6c.webp"
+              }
+            },
+            {
+              "id": "s_2Asnfl",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 88.6,
+              "y": 35.6,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.2,
+              "blocked_y": 35.37
+            },
+            {
+              "id": "s_0uco7W",
+              "player": {
+                "id": "p_0t1WtC",
+                "name": "Adil Aouchiche",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/39df7e7f74e855ef2225a1a6a83c7efd05d05e33720ef9e55b6d65888dadbedb.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 87.32,
+              "y": 30.24,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.31,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 41,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2i4U5s",
+              "player": {
+                "id": "p_0t1WtC",
+                "name": "Adil Aouchiche",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/39df7e7f74e855ef2225a1a6a83c7efd05d05e33720ef9e55b6d65888dadbedb.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 79.89,
+              "y": 49.33,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.12,
+              "is_on_target": true,
+              "goal_crossed_y": 37.2,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "IndividualPlay",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 35.07,
+              "minute_added": 1,
+              "keeper": {
+                "id": "p_4J5lV2",
+                "name": "Finn Dahmen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a6a4b963cc9d3f93446c507e2051db17396abd501baba69aea171ea2c0502c6c.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_1voV9M",
+              "player": {
+                "id": "p_0Wctu4",
+                "name": "Fabian Rieder",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b18aaa59a41c5b6090a69a41d0b5507f34ae0bf89a742abbee3ad2875dbeb67.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 76.74,
+              "y": 30.3,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 35.6,
+              "goal_crossed_z": 1.55,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 46,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_0F0PM3",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 95.93,
+              "y": 35.98,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0.05,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.99,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 47,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 34.69,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_3FEo3W",
+              "player": {
+                "id": "p_1ORdbc",
+                "name": "Marius Wolf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e05cda22700fbb224a2a811bdbfe1048a0c520bb7034c2183eeb67031b7145f5.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 100.45,
+              "y": 41.23,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.08,
+              "is_on_target": true,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 1.1,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 47,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 35.37,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_1QIjZm",
+              "player": {
+                "id": "p_2YWsLE",
+                "name": "Moussa Sylla",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/cc41889afa13c1f400cb35610f8517f100a5acb0c46d4934b127e1dcb494fd48.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 79.56,
+              "y": 27.28,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.29,
+              "goal_crossed_z": 5.06,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 55,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2a0cQM",
+              "player": {
+                "id": "p_3f3f0Q",
+                "name": "Noahkai Banks",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f922d64eef9507c840774584bfd09a054f9f7aa1a470cd6be42fa46f83f7924b.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 95.06,
+              "y": 24.56,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.62,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 57,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.61,
+              "blocked_y": 25.77
+            },
+            {
+              "id": "s_3R1Q09",
+              "player": {
+                "id": "p_0K7e5R",
+                "name": "Robin Fellhauer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6011283dd1c5d1acde00db8a40f37c40a410459a7064f707e2f71b484f83a1d7.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 80.46,
+              "y": 27.61,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.39,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 59,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.6,
+              "blocked_y": 30.22
+            },
+            {
+              "id": "s_14SjDf",
+              "player": {
+                "id": "p_0SOFp9",
+                "name": "Michael Gregoritsch",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/677c45f6a3efe9ec77775d60e89365bd885463aaa2d85b06768d645719ffaddc.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 77.87,
+              "y": 30.26,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 64,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 32.93,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_1sMssh",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 102.06,
+              "y": 40.97,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.63,
+              "goal_crossed_z": 1.07,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 67,
+              "event_type": "Miss",
+              "blocked_x": 102.82,
+              "blocked_y": 34.69
+            },
+            {
+              "id": "s_2Vim9b",
+              "player": {
+                "id": "p_1oRJ9c",
+                "name": "Calvin Brackelmann",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9322cc11e70ca6a5f485b5dff2c835109383197ed60fefe774b6a0f183616e6e.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 76.85,
+              "y": 48.27,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.68,
+              "goal_crossed_z": 5.31,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 69,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0qPM6g",
+              "player": {
+                "id": "p_0SOFp9",
+                "name": "Michael Gregoritsch",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/677c45f6a3efe9ec77775d60e89365bd885463aaa2d85b06768d645719ffaddc.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 96.99,
+              "y": 36.82,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.12,
+              "is_on_target": true,
+              "goal_crossed_y": 35.07,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 70,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 34.69,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_25FsdG",
+              "player": {
+                "id": "p_3Ww0QO",
+                "name": "Robin Gosens",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1819fa5a2c17536e2f3568ebda2b8a9d25f76baa3fbe4b4c2416fc0b0ba9e52b.webp"
+              },
+              "team_id": "t_2yQXrt",
+              "x": 101.02,
+              "y": 28.45,
+              "expected_goals": 0.24,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.84,
+              "goal_crossed_z": 5.18,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 71,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_35tIWk",
+              "player": {
+                "id": "p_0K7e5R",
+                "name": "Robin Fellhauer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6011283dd1c5d1acde00db8a40f37c40a410459a7064f707e2f71b484f83a1d7.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 92.1,
+              "y": 41.43,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.45,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 71,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.63,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_3HHlhr",
+              "player": {
+                "id": "p_0K7e5R",
+                "name": "Robin Fellhauer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6011283dd1c5d1acde00db8a40f37c40a410459a7064f707e2f71b484f83a1d7.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 92.9,
+              "y": 42.29,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.39,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.49,
+              "blocked_y": 36.75
+            },
+            {
+              "id": "s_2vI00u",
+              "player": {
+                "id": "p_0SOFp9",
+                "name": "Michael Gregoritsch",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/677c45f6a3efe9ec77775d60e89365bd885463aaa2d85b06768d645719ffaddc.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 96.7,
+              "y": 35.83,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.74,
+              "goal_crossed_z": 5.06,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 75,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_34t7Vi",
+              "player": {
+                "id": "p_1ORdbc",
+                "name": "Marius Wolf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e05cda22700fbb224a2a811bdbfe1048a0c520bb7034c2183eeb67031b7145f5.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 96.8,
+              "y": 29.21,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 77,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.25,
+              "blocked_y": 30.22
+            },
+            {
+              "id": "s_4KaCgn",
+              "player": {
+                "id": "p_1oRJ9c",
+                "name": "Calvin Brackelmann",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9322cc11e70ca6a5f485b5dff2c835109383197ed60fefe774b6a0f183616e6e.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 101.87,
+              "y": 39.46,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 78,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_24yPXc",
+              "player": {
+                "id": "p_00cSnn",
+                "name": "Anton Kade",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a065f265a299e0e0efaf72357934e50194794da04f60a4664b4f55b45364cb2.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 84.29,
+              "y": 30.23,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.61,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 79,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_3ulkXD",
+              "player": {
+                "id": "p_4HEIZq",
+                "name": "Mert Kömür",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/abc2ccd73efed1f75fdda3cf9370c8f9e4b370b2faf916d661829982ac83f14f.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 96.51,
+              "y": 36.06,
+              "expected_goals": 0.3,
+              "expected_goals_on_target": 0.28,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 1.26,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 82,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.64,
+              "blocked_y": 35.07,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            },
+            {
+              "id": "s_2vDz1g",
+              "player": {
+                "id": "p_3f3f0Q",
+                "name": "Noahkai Banks",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f922d64eef9507c840774584bfd09a054f9f7aa1a470cd6be42fa46f83f7924b.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 101.78,
+              "y": 29.04,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 5.31,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 85,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4S8UHU",
+              "player": {
+                "id": "p_1DpBNM",
+                "name": "Rodrigo Ribeiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/508b701da7b2ce82f1734934dc285a8fe3e5da59640cbc939009412bf7aab2cb.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 96.7,
+              "y": 34.76,
+              "expected_goals": 0.37,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 6.03,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 87,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1asExb",
+              "player": {
+                "id": "p_1DpBNM",
+                "name": "Rodrigo Ribeiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/508b701da7b2ce82f1734934dc285a8fe3e5da59640cbc939009412bf7aab2cb.webp"
+              },
+              "team_id": "t_14USF9",
+              "x": 100.35,
+              "y": 21.9,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.19,
+              "is_on_target": true,
+              "goal_crossed_y": 31.64,
+              "goal_crossed_z": 1.06,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_2piu7n",
+                "name": "Loris Karius",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6e7284f844215a69fe130473dbe7ff7af1bed582bd8fbd3c566f7b715fef0328.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_0e2RrY/shots",
+  "fetched_at": "2026-12-26T17:27:20.478715+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_0e2RrY",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3rmjK9",
+              "player": {
+                "id": "p_1BWhyY",
+                "name": "Gabriel Gudmundsson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e64c7dc57a76ae6f97f3af2057d522d9b5a1c0fd31a13e86d4584de6b034210b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 87,
+              "y": 44.56,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 89.5,
+              "blocked_y": 43.16
+            },
+            {
+              "id": "s_4Nz5vQ",
+              "player": {
+                "id": "p_0Fu8Pp",
+                "name": "Dominic Calvert-Lewin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dab16616200db7156dee9f016d79589a4bb00206c3b1e106c93be85ec2bf228b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 100.54,
+              "y": 37.73,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0.26,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 4,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0ST1Dy",
+                "name": "Christian Walton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/282583431f9f534ae831bf33e2f846745ead85b8732273b3153e014090acf57f.webp"
+              }
+            },
+            {
+              "id": "s_4E5Wd6",
+              "player": {
+                "id": "p_4FOsGn",
+                "name": "Noah Okafor",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0ef73ed4b64d05e9043f83481a4b3ee7018aaf2acb2a4e3da69a0fc2edf5a369.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 95.25,
+              "y": 47.29,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 20,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.22,
+              "blocked_y": 45.82
+            },
+            {
+              "id": "s_10EQAe",
+              "player": {
+                "id": "p_02iv5F",
+                "name": "Jayden Bogle",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2390e6f048e8ef4e4bd8bc9df060df9caa2fe201fe0dc506c60bb9b6de9bfc1c.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 85.82,
+              "y": 30.87,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.28,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 25,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1rNIa7",
+              "player": {
+                "id": "p_1umqro",
+                "name": "Dara O'Shea",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/13dd06dac308a7c0a6a8afd02f5402371dcb55a89318df875194bb9e96d4be9c.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 97.76,
+              "y": 31.94,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.63,
+              "goal_crossed_z": 0.8,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 32,
+              "event_type": "Miss"
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_0NEnJj",
+              "player": {
+                "id": "p_0Fu8Pp",
+                "name": "Dominic Calvert-Lewin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dab16616200db7156dee9f016d79589a4bb00206c3b1e106c93be85ec2bf228b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 96.61,
+              "y": 44.35,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.88,
+              "goal_crossed_z": 3.38,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 53,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0aEWhX",
+              "player": {
+                "id": "p_23aMxH",
+                "name": "Brenden Aaronson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/92ba570b7e175359642050e7d9bacf802e6aa05d03505c9c2858cea47d2ad152.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 86.25,
+              "y": 39.04,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 0.82,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 34.15,
+              "keeper": {
+                "id": "p_0ST1Dy",
+                "name": "Christian Walton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/282583431f9f534ae831bf33e2f846745ead85b8732273b3153e014090acf57f.webp"
+              }
+            },
+            {
+              "id": "s_2hFt28",
+              "player": {
+                "id": "p_2fTcTY",
+                "name": "Leif Davis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b4fd23fa28da5296a09241498020eb3b4fd1eeb1d12df0681d4af0f1286f9b6.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 95.93,
+              "y": 43.04,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 65,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.67,
+              "blocked_y": 41.6
+            },
+            {
+              "id": "s_3BoTba",
+              "player": {
+                "id": "p_0rblRM",
+                "name": "Florentino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/bb81c4d7d02a5f4aa93575a053104bd41e84393dbcdcbd19def9e1ea0bf3bff7.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 94.96,
+              "y": 35.14,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 1.01,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 68,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0HZvtG",
+                "name": "James Trafford",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b167ef2dcabc68428c4296cb32443bbb386e82d02a0cdb20fa04cac4aaa7afba.webp"
+              }
+            },
+            {
+              "id": "s_4NA9sO",
+              "player": {
+                "id": "p_0hro26",
+                "name": "Emersonn",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b33ffedd00e2ba4392182ab1f6513a92d760dfeabfc0619c57c662473000189c.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 92.5,
+              "y": 39.29,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.14,
+              "goal_crossed_z": 1.25,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 72,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2jT5bx",
+              "player": {
+                "id": "p_0Fu8Pp",
+                "name": "Dominic Calvert-Lewin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dab16616200db7156dee9f016d79589a4bb00206c3b1e106c93be85ec2bf228b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 95.74,
+              "y": 38.7,
+              "expected_goals": 0.38,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 3.85,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2fo4Uj",
+              "player": {
+                "id": "p_23aMxH",
+                "name": "Brenden Aaronson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/92ba570b7e175359642050e7d9bacf802e6aa05d03505c9c2858cea47d2ad152.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 94.68,
+              "y": 40.39,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.94,
+              "goal_crossed_z": 2.41,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "Miss",
+              "blocked_x": 103.01,
+              "blocked_y": 30.27
+            },
+            {
+              "id": "s_1I1iEM",
+              "player": {
+                "id": "p_4TQwM7",
+                "name": "Daizen Maeda",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f32d94ff252b30c0a290e44f1737fb86b00c03cfafde3b43ba16396724e2013.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 87.53,
+              "y": 21.97,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.31,
+              "goal_crossed_z": 0.89,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 88,
+              "event_type": "Miss",
+              "blocked_x": 98.05,
+              "blocked_y": 34.99
+            },
+            {
+              "id": "s_3ACaLJ",
+              "player": {
+                "id": "p_1ZH6lJ",
+                "name": "Harry Wilson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d3e41223123d334e21383c90f481653e81dabc55709e2ab45e5e80acd561739b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 90.4,
+              "y": 37.77,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.5,
+              "blocked_y": 37.43,
+              "minute_added": 0
+            },
+            {
+              "id": "s_0jD69N",
+              "player": {
+                "id": "p_0Fu8Pp",
+                "name": "Dominic Calvert-Lewin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dab16616200db7156dee9f016d79589a4bb00206c3b1e106c93be85ec2bf228b.webp"
+              },
+              "team_id": "t_19Nr9K",
+              "x": 98.44,
+              "y": 30.27,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0.67,
+              "is_on_target": true,
+              "goal_crossed_y": 30.95,
+              "goal_crossed_z": 0.73,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 1,
+              "keeper": {
+                "id": "p_0ST1Dy",
+                "name": "Christian Walton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/282583431f9f534ae831bf33e2f846745ead85b8732273b3153e014090acf57f.webp"
+              }
+            },
+            {
+              "id": "s_2t0hNd",
+              "player": {
+                "id": "p_31V8k0",
+                "name": "Cédric Kipré",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/108d3df5109657fbddc9a94d68b8d23699f826627d4a9689afc08f6246f4d0d9.webp"
+              },
+              "team_id": "t_2C9laO",
+              "x": 93.1,
+              "y": 24.84,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.11,
+              "goal_crossed_z": 1.16,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 3
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

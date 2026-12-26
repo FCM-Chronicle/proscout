@@ -1,0 +1,625 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3flxzg/shots",
+  "fetched_at": "2026-12-26T17:26:22.966038+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3flxzg",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3lNczw",
+              "player": {
+                "id": "p_3vFeiC",
+                "name": "Andrew Robertson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3696ba6fbbae85aae1a763db5be9ae755c1057446fb508dc87987d2608728990.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 81.92,
+              "y": 60.46,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 4,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.39,
+              "blocked_y": 57.11
+            },
+            {
+              "id": "s_0nIKsq",
+              "player": {
+                "id": "p_2t8CbN",
+                "name": "Cole Palmer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85f90f9d5bcca5fe9d6abf283c8e91e7e31a5d84f7145f252be5593423cb63ab.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 95.54,
+              "y": 17.83,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 1.83,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.43,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_4EiPFC",
+                "name": "Antonín Kinský",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/20dc38647a2adb13b7995c3df07a12c7bb902b0155c5b192c69696d0401ac2e4.webp"
+              }
+            },
+            {
+              "id": "s_0A0VzO",
+              "player": {
+                "id": "p_1qIZBJ",
+                "name": "Mohammed Kudus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/34fa4c009628b0e334e550681922a7b5bef6ea84de1b0a90d6ac14fe26d9b44f.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 98.25,
+              "y": 19.09,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 47.78,
+              "goal_crossed_z": 3.62,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 20,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_23HmlC",
+              "player": {
+                "id": "p_0RQJnC",
+                "name": "Omar Marmoush",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73369ac20d93d2a75d1b8cbbaa1c71661766eda93ebfc46789348a4ffe2b8c7f.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 94.29,
+              "y": 37.28,
+              "expected_goals": 0.22,
+              "expected_goals_on_target": 0.7,
+              "is_on_target": true,
+              "goal_crossed_y": 31.18,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 29,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 34.53,
+              "keeper": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              }
+            },
+            {
+              "id": "s_0X24Ug",
+              "player": {
+                "id": "p_1qIZBJ",
+                "name": "Mohammed Kudus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/34fa4c009628b0e334e550681922a7b5bef6ea84de1b0a90d6ac14fe26d9b44f.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 100.54,
+              "y": 49.12,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 31,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 36.06,
+              "keeper": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              }
+            },
+            {
+              "id": "s_1642Uc",
+              "player": {
+                "id": "p_1Hb4kD",
+                "name": "Morgan Rogers",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/77e116b50e101d17f649fe59c77976c2cbc5c742f13fc0230c79bdef2f3ad5bd.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 97.09,
+              "y": 45.61,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 33,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.34,
+              "blocked_y": 43.79
+            },
+            {
+              "id": "s_1HpNtB",
+              "player": {
+                "id": "p_2R9Ynq",
+                "name": "Jordan Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/14c0c984a6bd8a71d937c194a68710f4c000e60e78eb547335ee67fcdf87585b.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 87.21,
+              "y": 33.77,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 36,
+              "event_type": "AttemptSaved",
+              "blocked_x": 101.97,
+              "blocked_y": 33.47,
+              "keeper": {
+                "id": "p_4EiPFC",
+                "name": "Antonín Kinský",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/20dc38647a2adb13b7995c3df07a12c7bb902b0155c5b192c69696d0401ac2e4.webp"
+              }
+            },
+            {
+              "id": "s_1XLeJm",
+              "player": {
+                "id": "p_0RQJnC",
+                "name": "Omar Marmoush",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73369ac20d93d2a75d1b8cbbaa1c71661766eda93ebfc46789348a4ffe2b8c7f.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 85.82,
+              "y": 35.6,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 38,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.29,
+              "blocked_y": 35.53
+            },
+            {
+              "id": "s_2NW10Y",
+              "player": {
+                "id": "p_0bFd2O",
+                "name": "Sandro Tonali",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8308e654e620c803720353052f4d50915b11413746c5b6bd5b94d7950217de9e.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 81.81,
+              "y": 33.01,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.49,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 38,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2SYUnx",
+              "player": {
+                "id": "p_0RQJnC",
+                "name": "Omar Marmoush",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73369ac20d93d2a75d1b8cbbaa1c71661766eda93ebfc46789348a4ffe2b8c7f.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 89.8,
+              "y": 31.18,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 23.58,
+              "goal_crossed_z": 1.7,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 42,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0wOvA9",
+              "player": {
+                "id": "p_1hk9Kg",
+                "name": "Pedro Neto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2a509fff6ff5c31273af4e7a0af9b74821e0994531d81d7bb282294496f96260.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 96.7,
+              "y": 50.66,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 44,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 37.05,
+              "keeper": {
+                "id": "p_4EiPFC",
+                "name": "Antonín Kinský",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/20dc38647a2adb13b7995c3df07a12c7bb902b0155c5b192c69696d0401ac2e4.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_1w94Uv",
+              "player": {
+                "id": "p_0q6dxA",
+                "name": "Mathys Tel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/13814d3eb5d4a6fe654b90a681037e81e4a6720a5e3310ffb68bfdbc43cd7cd2.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 98.63,
+              "y": 37.36,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 55,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.59,
+              "blocked_y": 36.9
+            },
+            {
+              "id": "s_3R4zfF",
+              "player": {
+                "id": "p_2t8CbN",
+                "name": "Cole Palmer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85f90f9d5bcca5fe9d6abf283c8e91e7e31a5d84f7145f252be5593423cb63ab.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 91,
+              "y": 23.72,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.6,
+              "blocked_y": 24.84
+            },
+            {
+              "id": "s_2Af0TK",
+              "player": {
+                "id": "p_1hk9Kg",
+                "name": "Pedro Neto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2a509fff6ff5c31273af4e7a0af9b74821e0994531d81d7bb282294496f96260.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 91,
+              "y": 30.24,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0.08,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.63,
+              "blocked_y": 32.25,
+              "keeper": {
+                "id": "p_4EiPFC",
+                "name": "Antonín Kinský",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/20dc38647a2adb13b7995c3df07a12c7bb902b0155c5b192c69696d0401ac2e4.webp"
+              }
+            },
+            {
+              "id": "s_29wrzf",
+              "player": {
+                "id": "p_3eqjYM",
+                "name": "Conor Gallagher",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98618a10b5507a619dec4603685f837e144164ff656e05fc103ac12f7b984b7c.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 74.15,
+              "y": 35.3,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 66,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 75.73,
+              "blocked_y": 35.22
+            },
+            {
+              "id": "s_27OxWP",
+              "player": {
+                "id": "p_0noAr9",
+                "name": "Estêvão",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/35c6332c69647f1fafa264fc91908f42669034b039eda73f666eba0c78814110.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 101.21,
+              "y": 21.97,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.55,
+              "goal_crossed_z": 1.25,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4Sod2q",
+              "player": {
+                "id": "p_0yykYj",
+                "name": "Mateus Fernandes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4cdc8b857d9dadc2c09269d5124f2274eac4a60689e3790bf9fb1fe849cc4c9b.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 76.18,
+              "y": 37.71,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87,
+              "blocked_y": 36.52
+            },
+            {
+              "id": "s_3Exd6S",
+              "player": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 5.22,
+              "y": 32.78,
+              "expected_goals": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "OtherBodyParts",
+              "situation": "FromCorner",
+              "minute": 77,
+              "event_type": "Goal",
+              "is_own_goal": true,
+              "keeper": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              }
+            },
+            {
+              "id": "s_3ZDUS5",
+              "player": {
+                "id": "p_0nWmNM",
+                "name": "Pedro Porro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/24da6fb5e0a4e66e68da71ea4ef46cc984886c766bf0f29b85ce2ec3507f7a54.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 78.99,
+              "y": 29.46,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.48,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 82,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.6,
+              "blocked_y": 30.29
+            },
+            {
+              "id": "s_4FHaBc",
+              "player": {
+                "id": "p_3eqjYM",
+                "name": "Conor Gallagher",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98618a10b5507a619dec4603685f837e144164ff656e05fc103ac12f7b984b7c.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 99.78,
+              "y": 19.73,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.08,
+              "is_on_target": true,
+              "goal_crossed_y": 36.14,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              }
+            },
+            {
+              "id": "s_3jkI7K",
+              "player": {
+                "id": "p_0bFd2O",
+                "name": "Sandro Tonali",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8308e654e620c803720353052f4d50915b11413746c5b6bd5b94d7950217de9e.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 88.9,
+              "y": 26.86,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.79,
+              "goal_crossed_z": 6.88,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1GmtTl",
+              "player": {
+                "id": "p_0q6dxA",
+                "name": "Mathys Tel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/13814d3eb5d4a6fe654b90a681037e81e4a6720a5e3310ffb68bfdbc43cd7cd2.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 78.54,
+              "y": 40.72,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.29,
+              "is_on_target": true,
+              "goal_crossed_y": 37.28,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 87,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_14wT5S",
+                "name": "Mike Penders",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/26c30b6b6023e5ef6f1898c883913c95e00b69686194982726816e85e1e9f59a.webp"
+              }
+            },
+            {
+              "id": "s_3BC1tl",
+              "player": {
+                "id": "p_0mZKDV",
+                "name": "Dejan Kulusevski",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7041fc4aa31bd540a8345e000dcae7357471a0f4df79282baf986ffe02979108.webp"
+              },
+              "team_id": "t_4A7FfD",
+              "x": 92.4,
+              "y": 16.78,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.6,
+              "blocked_y": 18.18,
+              "minute_added": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

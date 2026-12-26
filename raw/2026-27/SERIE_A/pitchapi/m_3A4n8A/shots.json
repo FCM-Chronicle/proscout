@@ -1,0 +1,771 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3A4n8A/shots",
+  "fetched_at": "2026-12-26T17:11:59.692021+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3A4n8A",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3G13GY",
+              "player": {
+                "id": "p_08WgTJ",
+                "name": "Antoine Hainaut",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9ce9029e99d5e5afe32f73d393e1da54227e9b2e2e5f7c632c033209a3839243.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 91.4,
+              "y": 30.65,
+              "expected_goals": 0.35,
+              "expected_goals_on_target": 0.28,
+              "is_on_target": true,
+              "goal_crossed_y": 33.85,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 6,
+              "event_type": "AttemptSaved",
+              "blocked_x": 99.31,
+              "blocked_y": 31.79,
+              "keeper": {
+                "id": "p_0ahDAk",
+                "name": "Maduka Okoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c6366567841edab7c2e6e24a7c571dd692f4ab3a424e3a42ae132aaff0bd1b1c.webp"
+              }
+            },
+            {
+              "id": "s_0i2sid",
+              "player": {
+                "id": "p_0QOVmx",
+                "name": "Nicolò Zaniolo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/27547f02ffe87c0308faecc533da1cac5b645978832d15575e457a9d3a0d4d8a.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 92.9,
+              "y": 27.61,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.4,
+              "goal_crossed_z": 1.25,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 7,
+              "event_type": "Miss",
+              "blocked_x": 98.92,
+              "blocked_y": 26.77
+            },
+            {
+              "id": "s_3fju8d",
+              "player": {
+                "id": "p_3qLLk1",
+                "name": "Juan Jesus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ae4135c8010038e207cdb69d415fc30fbed475efa3594addbc94a9a960eb8e4e.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 99.02,
+              "y": 38.28,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.75,
+              "goal_crossed_z": 4.58,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 19,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0dU6ht",
+              "player": {
+                "id": "p_4BItcK",
+                "name": "Pasquale Mazzocchi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/54c76edadac8992c30e6725980c5159fca469f7d6b85ca0e4eb194debb476578.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 82.37,
+              "y": 48.48,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 38.45,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 20,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3GdCH6",
+              "player": {
+                "id": "p_2dkJyH",
+                "name": "Akor Adams",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/40cf1ef17ad7b79b196e902cfbe11c194a16deb42764f0e7400dcd4b0325566b.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 91.1,
+              "y": 33.16,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.76,
+              "blocked_y": 33.7
+            },
+            {
+              "id": "s_4Hy7r6",
+              "player": {
+                "id": "p_18STgI",
+                "name": "John Yeboah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1bd36715ed51276588fc35d8063e8c32859585e1172ce049a451feaf7040a8d5.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 89.4,
+              "y": 21.2,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 42.99,
+              "goal_crossed_z": 5.55,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 22,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3oeyyj",
+              "player": {
+                "id": "p_4fqTol",
+                "name": "Toma Bašić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/221bc04fb08b4f3867b0f2b8b93316c8ab8e890f07b27611d02a3052af2b8315.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 83.61,
+              "y": 37.68,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.28,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 26,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1SFyt6",
+              "player": {
+                "id": "p_0A7mxg",
+                "name": "Hassane Kamara",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7d8b209ec3541d78082f6a833133216668071369012b0fb391a6bc5aa2ded85d.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 83.61,
+              "y": 34.76,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 33,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.32,
+              "blocked_y": 34.84
+            },
+            {
+              "id": "s_1hKaz8",
+              "player": {
+                "id": "p_1ksq6r",
+                "name": "Jurgen Ekkelenkamp",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a5adc9bae2ed8c765414c9900a3f8bd2837a8d99215bb98b6208a8489df55ad5.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 96.32,
+              "y": 18.25,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.77,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 33,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_2YCctB",
+              "player": {
+                "id": "p_1oR1q0",
+                "name": "Jakub Piotrowski",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/aac93baa41aba376c7b68365fe293c658dee317c1c95ee10bf811698d76c3c23.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 92.1,
+              "y": 18.25,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 48.91,
+              "goal_crossed_z": 0.71,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 36,
+              "event_type": "Miss",
+              "blocked_x": 100.73,
+              "blocked_y": 38.03
+            },
+            {
+              "id": "s_1ghqVg",
+              "player": {
+                "id": "p_08WgTJ",
+                "name": "Antoine Hainaut",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9ce9029e99d5e5afe32f73d393e1da54227e9b2e2e5f7c632c033209a3839243.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 95.54,
+              "y": 34.08,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.62,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.28,
+              "blocked_y": 34
+            },
+            {
+              "id": "s_1gMWo4",
+              "player": {
+                "id": "p_08WgTJ",
+                "name": "Antoine Hainaut",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9ce9029e99d5e5afe32f73d393e1da54227e9b2e2e5f7c632c033209a3839243.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 96.22,
+              "y": 33.16,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 67.54,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 40,
+              "event_type": "Miss",
+              "blocked_x": 99.11,
+              "blocked_y": 55.34
+            },
+            {
+              "id": "s_2MAvYD",
+              "player": {
+                "id": "p_0zDOqV",
+                "name": "Keinan Davis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa3855cb08f8aa66eceed622ff72ac8af056e0cc159c082601f4a7f6a4015487.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 90.1,
+              "y": 36.59,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.61,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 43,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.1,
+              "blocked_y": 36.36
+            },
+            {
+              "id": "s_47qAPE",
+              "player": {
+                "id": "p_18STgI",
+                "name": "John Yeboah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1bd36715ed51276588fc35d8063e8c32859585e1172ce049a451feaf7040a8d5.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 95.54,
+              "y": 20.29,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.76,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.67,
+              "blocked_y": 23.44,
+              "minute_added": 0
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_4erdAM",
+              "player": {
+                "id": "p_1ksq6r",
+                "name": "Jurgen Ekkelenkamp",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a5adc9bae2ed8c765414c9900a3f8bd2837a8d99215bb98b6208a8489df55ad5.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 78.54,
+              "y": 51.71,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 35.3,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 46,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 35.91,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_1wQexd",
+              "player": {
+                "id": "p_44jTda",
+                "name": "Oumar Solet",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/701f072aa84537cbc751e7b90cd70134e193c263e8d3e3724dae206201937cff.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 99.78,
+              "y": 33.16,
+              "expected_goals": 0.18,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 48,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.11,
+              "blocked_y": 33.01
+            },
+            {
+              "id": "s_0Pa0zH",
+              "player": {
+                "id": "p_0zDOqV",
+                "name": "Keinan Davis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa3855cb08f8aa66eceed622ff72ac8af056e0cc159c082601f4a7f6a4015487.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 95.06,
+              "y": 24,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 50,
+              "event_type": "AttemptSaved",
+              "blocked_x": 99.31,
+              "blocked_y": 27.7,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_0F3ta4",
+              "player": {
+                "id": "p_1ksq6r",
+                "name": "Jurgen Ekkelenkamp",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a5adc9bae2ed8c765414c9900a3f8bd2837a8d99215bb98b6208a8489df55ad5.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 93.5,
+              "y": 19.73,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 52,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 32.09,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_132uwi",
+              "player": {
+                "id": "p_0zDOqV",
+                "name": "Keinan Davis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa3855cb08f8aa66eceed622ff72ac8af056e0cc159c082601f4a7f6a4015487.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 92.3,
+              "y": 30.65,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 52,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.39,
+              "blocked_y": 30.95
+            },
+            {
+              "id": "s_0Bz1g5",
+              "player": {
+                "id": "p_2dkJyH",
+                "name": "Akor Adams",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/40cf1ef17ad7b79b196e902cfbe11c194a16deb42764f0e7400dcd4b0325566b.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 79.89,
+              "y": 18.39,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 31.71,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 52,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.43,
+              "blocked_y": 31.64,
+              "keeper": {
+                "id": "p_0ahDAk",
+                "name": "Maduka Okoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c6366567841edab7c2e6e24a7c571dd692f4ab3a424e3a42ae132aaff0bd1b1c.webp"
+              }
+            },
+            {
+              "id": "s_3xloyi",
+              "player": {
+                "id": "p_4fqTol",
+                "name": "Toma Bašić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/221bc04fb08b4f3867b0f2b8b93316c8ab8e890f07b27611d02a3052af2b8315.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 91.9,
+              "y": 32.7,
+              "expected_goals": 0.29,
+              "expected_goals_on_target": 0.2,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 53,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0ahDAk",
+                "name": "Maduka Okoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c6366567841edab7c2e6e24a7c571dd692f4ab3a424e3a42ae132aaff0bd1b1c.webp"
+              }
+            },
+            {
+              "id": "s_1R2ffF",
+              "player": {
+                "id": "p_3L1ImT",
+                "name": "Matías Moreno",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6d625c23748586244010fe7b8b4d225e1a68e8368e229fd12b19bee64a4b1835.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 5.12,
+              "y": 33.54,
+              "expected_goals": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.02,
+              "goal_crossed_z": 0.73,
+              "is_inside_box": true,
+              "shot_type": "OtherBodyParts",
+              "situation": "RegularPlay",
+              "minute": 57,
+              "event_type": "Goal",
+              "is_own_goal": true,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_4CSKE6",
+              "player": {
+                "id": "p_0zDOqV",
+                "name": "Keinan Davis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa3855cb08f8aa66eceed622ff72ac8af056e0cc159c082601f4a7f6a4015487.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 97.47,
+              "y": 38.12,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 25.01,
+              "goal_crossed_z": 0.8,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 57,
+              "event_type": "Miss",
+              "blocked_x": 101.02,
+              "blocked_y": 32.32
+            },
+            {
+              "id": "s_2UQwaN",
+              "player": {
+                "id": "p_1ksq6r",
+                "name": "Jurgen Ekkelenkamp",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a5adc9bae2ed8c765414c9900a3f8bd2837a8d99215bb98b6208a8489df55ad5.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 85.82,
+              "y": 49.4,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.7,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4Ok9JT",
+              "player": {
+                "id": "p_39Gy0B",
+                "name": "Kike Pérez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5d580828caef52ebd00b398ee48fa6183c0b9c6d22d00a2647d6067c94bdc664.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 83.16,
+              "y": 45.54,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.2,
+              "is_on_target": true,
+              "goal_crossed_y": 31.18,
+              "goal_crossed_z": 1.87,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 65,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0ahDAk",
+                "name": "Maduka Okoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c6366567841edab7c2e6e24a7c571dd692f4ab3a424e3a42ae132aaff0bd1b1c.webp"
+              }
+            },
+            {
+              "id": "s_3MzoUw",
+              "player": {
+                "id": "p_4CMqQa",
+                "name": "Giorgi Chakvetadze",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4f77c2f3b1889de738c7bd1443b77bad3a7721f7e25cdec8cc3c071bdbf118b4.webp"
+              },
+              "team_id": "t_2ur07g",
+              "x": 79.67,
+              "y": 9.64,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.18,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 99.97,
+              "blocked_y": 29.63,
+              "keeper": {
+                "id": "p_2PtSa0",
+                "name": "Filip Stanković",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/eabd5c4d869b63973eb013d38fc4f536a6398e970c29374ecbd57b55a5e54001.webp"
+              }
+            },
+            {
+              "id": "s_3HbZuQ",
+              "player": {
+                "id": "p_3qLLk1",
+                "name": "Juan Jesus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ae4135c8010038e207cdb69d415fc30fbed475efa3594addbc94a9a960eb8e4e.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 100.83,
+              "y": 49.89,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 4.71,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 78,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4GiY4b",
+              "player": {
+                "id": "p_0Gn9SB",
+                "name": "Simon Sohm",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/46ab2870c737d6f767f33c13f5b9356ff3f53e55a86d6a659716788d2823aa64.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 96.89,
+              "y": 35.98,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 78,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.73,
+              "blocked_y": 35.53
+            },
+            {
+              "id": "s_2QFhKm",
+              "player": {
+                "id": "p_08WgTJ",
+                "name": "Antoine Hainaut",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9ce9029e99d5e5afe32f73d393e1da54227e9b2e2e5f7c632c033209a3839243.webp"
+              },
+              "team_id": "t_3TALFY",
+              "x": 85.92,
+              "y": 33.62,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 79,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.18,
+              "blocked_y": 33.62
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

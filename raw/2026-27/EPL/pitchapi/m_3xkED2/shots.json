@@ -1,0 +1,527 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3xkED2/shots",
+  "fetched_at": "2026-12-26T17:26:59.254980+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3xkED2",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0Q9tec",
+              "player": {
+                "id": "p_0ofOv0",
+                "name": "Liam Delap",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7bb1d10118be46fa72a8490bae982b36a712c7b0ff4291e97f8d66d1ceaad66f.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 86.03,
+              "y": 37.28,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0.15,
+              "is_on_target": true,
+              "goal_crossed_y": 35.3,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_46bUIN",
+              "player": {
+                "id": "p_2dN9Ma",
+                "name": "Igor Jesus",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c4fe33db474bb258fc804847d072d563f6107c3fc03da386aa42e0b3d48e5ac0.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 92.5,
+              "y": 36.9,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.7,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 1.71,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 5,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_2q6DKQ",
+              "player": {
+                "id": "p_2GtD0C",
+                "name": "Morgan Gibbs-White",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/beb9ed3d70aea3d1c7fa946a0266cfc59b8eb0854b7fe8016c04e0a968c17dc3.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 77.64,
+              "y": 38.2,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 9,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.17,
+              "blocked_y": 37.67
+            },
+            {
+              "id": "s_3wbba8",
+              "player": {
+                "id": "p_1Hb4kD",
+                "name": "Morgan Rogers",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/77e116b50e101d17f649fe59c77976c2cbc5c742f13fc0230c79bdef2f3ad5bd.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 78.77,
+              "y": 41.14,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 25.71,
+              "goal_crossed_z": 7.24,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 22,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_423moQ",
+              "player": {
+                "id": "p_4ez1Ug",
+                "name": "Roméo Lavia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/14416f29ed3610899591f94ff4226b3d4b42c64cdbc6f131b838dd071219e868.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 86.67,
+              "y": 21.13,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 24,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.5,
+              "blocked_y": 24.07
+            },
+            {
+              "id": "s_4SQJ5F",
+              "player": {
+                "id": "p_2GtD0C",
+                "name": "Morgan Gibbs-White",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/beb9ed3d70aea3d1c7fa946a0266cfc59b8eb0854b7fe8016c04e0a968c17dc3.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 82.94,
+              "y": 41.37,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 41,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.06,
+              "blocked_y": 40.72
+            },
+            {
+              "id": "s_1yO6Ib",
+              "player": {
+                "id": "p_2GtD0C",
+                "name": "Morgan Gibbs-White",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/beb9ed3d70aea3d1c7fa946a0266cfc59b8eb0854b7fe8016c04e0a968c17dc3.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 78.99,
+              "y": 31.79,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 35.45,
+              "goal_crossed_z": 5.18,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 41,
+              "event_type": "Miss"
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_3Jc09l",
+              "player": {
+                "id": "p_2GtD0C",
+                "name": "Morgan Gibbs-White",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/beb9ed3d70aea3d1c7fa946a0266cfc59b8eb0854b7fe8016c04e0a968c17dc3.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 94,
+              "y": 34,
+              "expected_goals": 0.79,
+              "expected_goals_on_target": 0.81,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "Penalty",
+              "minute": 51,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_1a3hVP",
+              "player": {
+                "id": "p_2105OQ",
+                "name": "James McAtee",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8fc935f98c88890c19afc9be17e08845281fa14f7c16c05f87c09c16958d2873.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 84.51,
+              "y": 33.01,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 31.94,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 53,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_1trB8U",
+              "player": {
+                "id": "p_1hk9Kg",
+                "name": "Pedro Neto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2a509fff6ff5c31273af4e7a0af9b74821e0994531d81d7bb282294496f96260.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 77.75,
+              "y": 32.09,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.6,
+              "blocked_y": 33.47
+            },
+            {
+              "id": "s_2BKWbN",
+              "player": {
+                "id": "p_0iIXaZ",
+                "name": "Emanuel Emegha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1861ccaab307d790be4c2ff32e434cfc282e98d1b8c40543ab16e3875e4d7609.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 97.47,
+              "y": 36.59,
+              "expected_goals": 0.72,
+              "expected_goals_on_target": 0.92,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4fDFAn",
+                "name": "Matz Sels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2d02e93bad4e849d5dc1befbcbf4c488cd0130a30148c818a41fffe3a753c236.webp"
+              }
+            },
+            {
+              "id": "s_4HPRLY",
+              "player": {
+                "id": "p_2105OQ",
+                "name": "James McAtee",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8fc935f98c88890c19afc9be17e08845281fa14f7c16c05f87c09c16958d2873.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 93.7,
+              "y": 32.55,
+              "expected_goals": 0.19,
+              "expected_goals_on_target": 0.34,
+              "is_on_target": true,
+              "goal_crossed_y": 31.94,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.43,
+              "blocked_y": 33.31,
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_1Uifgy",
+              "player": {
+                "id": "p_3T1uZc",
+                "name": "Murillo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7bf91d29ba4d4c62737805d545e19e153017e512fbdef6725e20fe01d631e861.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 80.68,
+              "y": 44.35,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.13,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 1.18,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 36.06,
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_1N0t3E",
+              "player": {
+                "id": "p_1Hb4kD",
+                "name": "Morgan Rogers",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/77e116b50e101d17f649fe59c77976c2cbc5c742f13fc0230c79bdef2f3ad5bd.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 96.12,
+              "y": 28.88,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.7,
+              "goal_crossed_z": 0.09,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3CTcR3",
+              "player": {
+                "id": "p_2GtD0C",
+                "name": "Morgan Gibbs-White",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/beb9ed3d70aea3d1c7fa946a0266cfc59b8eb0854b7fe8016c04e0a968c17dc3.webp"
+              },
+              "team_id": "t_0msSwp",
+              "x": 96.41,
+              "y": 30.3,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.55,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 72,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2o1R3c",
+                "name": "Emiliano Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b7b36b90dd70bf736033e3ca46208b17383bde15cd327e31d8d662959843421.webp"
+              }
+            },
+            {
+              "id": "s_3CZIwq",
+              "player": {
+                "id": "p_4ez1Ug",
+                "name": "Roméo Lavia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/14416f29ed3610899591f94ff4226b3d4b42c64cdbc6f131b838dd071219e868.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 85.06,
+              "y": 27.61,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.87,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4cS2cD",
+              "player": {
+                "id": "p_4ez1Ug",
+                "name": "Roméo Lavia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/14416f29ed3610899591f94ff4226b3d4b42c64cdbc6f131b838dd071219e868.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 97.28,
+              "y": 27.7,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.23,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 84,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.63,
+              "blocked_y": 29.04
+            },
+            {
+              "id": "s_0tftXQ",
+              "player": {
+                "id": "p_0iIXaZ",
+                "name": "Emanuel Emegha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1861ccaab307d790be4c2ff32e434cfc282e98d1b8c40543ab16e3875e4d7609.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 97.76,
+              "y": 36.44,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.38,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 89,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4fDFAn",
+                "name": "Matz Sels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2d02e93bad4e849d5dc1befbcbf4c488cd0130a30148c818a41fffe3a753c236.webp"
+              }
+            },
+            {
+              "id": "s_3XAyDm",
+              "player": {
+                "id": "p_3BRyf4",
+                "name": "Geovany Quenda",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/77b0df742eecf9b8263922231c219e5ef91294ffeffbb689b18a1982b095242e.webp"
+              },
+              "team_id": "t_4R934X",
+              "x": 97.67,
+              "y": 38.62,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.44,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 34.53,
+              "minute_added": 5,
+              "keeper": {
+                "id": "p_4fDFAn",
+                "name": "Matz Sels",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2d02e93bad4e849d5dc1befbcbf4c488cd0130a30148c818a41fffe3a753c236.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

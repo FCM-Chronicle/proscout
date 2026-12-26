@@ -1,0 +1,551 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_4b9xEU/shots",
+  "fetched_at": "2026-12-26T15:25:27.904744+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_4b9xEU",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3cTnP4",
+              "player": {
+                "id": "p_2DQMAL",
+                "name": "Raphinha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f59696adb6518bd513468ce2f29cddabd4104194cd3fa789a885fcceac249bf7.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 99.5,
+              "y": 32.7,
+              "expected_goals": 0.59,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 8,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_0YKoz4",
+              "player": {
+                "id": "p_3MYJD2",
+                "name": "Abderrahman Rebbach",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/90c6b2c92c55cd0f3379066d96342ab7e4904c5f169d6a4277d87bf7e5279dce.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 93,
+              "y": 37.71,
+              "expected_goals": 0.27,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.3,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 11,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_11HnwT",
+              "player": {
+                "id": "p_3lgxKi",
+                "name": "Ángel Pérez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e412142b77a8d3de57089981f86deb0bbadfe377b49e00a5e98fa55270fa09ca.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 99.78,
+              "y": 19.52,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 30.95,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 12,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 30.3,
+              "keeper": {
+                "id": "p_4EUcyF",
+                "name": "Joan Garcia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f61f2425f1982886cb11e3fb8220282f411530bc8e1c43940f9c94e6c020dbd5.webp"
+              }
+            },
+            {
+              "id": "s_0UjwY3",
+              "player": {
+                "id": "p_3Nhh4z",
+                "name": "Lucas Boyé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b1257ad387e91537969f2bb7009add6c0d5a309499e84854c4a69eb045219161.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 95.35,
+              "y": 37.05,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.62,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 13,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.54,
+              "blocked_y": 35.91
+            },
+            {
+              "id": "s_4WMJLN",
+              "player": {
+                "id": "p_4foizb",
+                "name": "Fermín López",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9132f0140fa2bca66bb9f5cfafaa12a0bae3fb3cdb82f696f6801c6e61035f79.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 81.36,
+              "y": 45.82,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 90.8,
+              "blocked_y": 41.89
+            },
+            {
+              "id": "s_1MqSWD",
+              "player": {
+                "id": "p_4foizb",
+                "name": "Fermín López",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9132f0140fa2bca66bb9f5cfafaa12a0bae3fb3cdb82f696f6801c6e61035f79.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 101.4,
+              "y": 20.36,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.47,
+              "is_on_target": true,
+              "goal_crossed_y": 37.43,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 23,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_11cn3M",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 101.97,
+              "y": 21.27,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.21,
+              "goal_crossed_z": 0.71,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 26,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_05IPJ4",
+              "player": {
+                "id": "p_2DQMAL",
+                "name": "Raphinha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f59696adb6518bd513468ce2f29cddabd4104194cd3fa789a885fcceac249bf7.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 101.11,
+              "y": 34.15,
+              "expected_goals": 0.91,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 36.14,
+              "goal_crossed_z": 3.13,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 34,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3oRhw1",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 101.59,
+              "y": 29.21,
+              "expected_goals": 0.32,
+              "expected_goals_on_target": 0.52,
+              "is_on_target": true,
+              "goal_crossed_y": 32.47,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 33.01,
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_3yrRCS",
+              "player": {
+                "id": "p_3Nhh4z",
+                "name": "Lucas Boyé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b1257ad387e91537969f2bb7009add6c0d5a309499e84854c4a69eb045219161.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 91.8,
+              "y": 39.12,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.9,
+              "blocked_y": 38.54
+            },
+            {
+              "id": "s_1X4NBE",
+              "player": {
+                "id": "p_25szwt",
+                "name": "Carlos Protesoni",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/834025d227a8c6e1f72f8b457312f2829c419c9bea08bead83baac59168df48f.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 86.78,
+              "y": 34.76,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.13,
+              "is_on_target": true,
+              "goal_crossed_y": 36.52,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 34.53,
+              "keeper": {
+                "id": "p_4EUcyF",
+                "name": "Joan Garcia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f61f2425f1982886cb11e3fb8220282f411530bc8e1c43940f9c94e6c020dbd5.webp"
+              }
+            },
+            {
+              "id": "s_3Kzzk0",
+              "player": {
+                "id": "p_2DQMAL",
+                "name": "Raphinha",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f59696adb6518bd513468ce2f29cddabd4104194cd3fa789a885fcceac249bf7.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 89.6,
+              "y": 27.78,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0.75,
+              "is_on_target": true,
+              "goal_crossed_y": 36.9,
+              "goal_crossed_z": 1.01,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 41,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_22uFQD",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 93.8,
+              "y": 18.53,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.92,
+              "blocked_y": 26.11,
+              "minute_added": 0
+            },
+            {
+              "id": "s_2AzX5g",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 84.96,
+              "y": 25.71,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.31,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "Goal",
+              "minute_added": 1,
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_0RPG83",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 82.82,
+              "y": 25.19,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.96,
+              "blocked_y": 30.22,
+              "minute_added": 5
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2ArHJj",
+              "player": {
+                "id": "p_2csCfX",
+                "name": "Karim Adeyemi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9aedcdfa3554af47a67221cd26605c02e243f41aaf88c69a47e4f0a440c591fc.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 95.83,
+              "y": 37.43,
+              "expected_goals": 0.25,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.4,
+              "goal_crossed_z": 5.55,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_31HcIl",
+              "player": {
+                "id": "p_2e0FPo",
+                "name": "Lamine Yamal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/60531580698d915721def4245586cbf0f4512edc93317b14fd02652eca3434ca.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 91.6,
+              "y": 38.7,
+              "expected_goals": 0.29,
+              "expected_goals_on_target": 0.3,
+              "is_on_target": true,
+              "goal_crossed_y": 31.64,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_20tH5s",
+              "player": {
+                "id": "p_0vTa4b",
+                "name": "Anthony Gordon",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/764e3f2e6a84acf465282a4a53f95dfe5148fac8c6493d1a6c38b1680e5e3f59.webp"
+              },
+              "team_id": "t_32jSEF",
+              "x": 93.8,
+              "y": 42.87,
+              "expected_goals": 0.43,
+              "expected_goals_on_target": 0.27,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 81,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1qm8Pk",
+                "name": "Antonio Sivera",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a85f3128ef67c83f760b835a4883c6bed3e799c4a39e1f1c053b7cd48926fcae.webp"
+              }
+            },
+            {
+              "id": "s_4NeGk1",
+              "player": {
+                "id": "p_1tfQKD",
+                "name": "Mariano Díaz",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/97ab0c8d99734bd0c0f364bb7addd557762256641cf480ea90d498cf2127b895.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 92.1,
+              "y": 30.95,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.83,
+              "is_on_target": true,
+              "goal_crossed_y": 36.82,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 84,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_4EUcyF",
+                "name": "Joan Garcia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f61f2425f1982886cb11e3fb8220282f411530bc8e1c43940f9c94e6c020dbd5.webp"
+              }
+            },
+            {
+              "id": "s_1yzV4g",
+              "player": {
+                "id": "p_2FZ2mE",
+                "name": "Toni Martínez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e3feab26fb799367b4b9b1c7f3e65db1fdbc949b758808865a66de64775668d3.webp"
+              },
+              "team_id": "t_1cpTpB",
+              "x": 93.4,
+              "y": 27.45,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.86,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.18,
+              "blocked_y": 29.46,
+              "minute_added": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3qap9x/shots",
+  "fetched_at": "2026-12-26T15:28:20.352143+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3qap9x",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3B13a2",
+              "player": {
+                "id": "p_4cffMU",
+                "name": "Nuno Mendes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e1be93c3688af3827afa153b9691c5f2c5f71a8fd891015f893e1e652519382f.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 79.11,
+              "y": 46.24,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 6.51,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 7,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3FCjuB",
+              "player": {
+                "id": "p_3c51wq",
+                "name": "Mohamed Amoura",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1835feaf5d744c515d63af54c03bf9f499371e8842cc49fc69ac1e9b5bae1665.webp"
+              },
+              "team_id": "t_0QUJ2Y",
+              "x": 96.03,
+              "y": 25.36,
+              "expected_goals": 0.34,
+              "expected_goals_on_target": 0.44,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 8,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_2Hn7OB",
+                "name": "Matvey Safonov",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2904e656ccc03cd08e3ee2c67308a36b8e53c88068ada2bd7d8af5ec89d827fe.webp"
+              }
+            },
+            {
+              "id": "s_290zYr",
+              "player": {
+                "id": "p_1oz2X0",
+                "name": "Senny Mayulu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0571cb77e00e7715fc43938741af86e5cb79d01432ea7e01cd81b1f1d744c737.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 85.71,
+              "y": 34.53,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.31,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 10,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1ne4ev",
+              "player": {
+                "id": "p_1oz2X0",
+                "name": "Senny Mayulu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0571cb77e00e7715fc43938741af86e5cb79d01432ea7e01cd81b1f1d744c737.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 94,
+              "y": 34,
+              "expected_goals": 0.79,
+              "expected_goals_on_target": 0.85,
+              "is_on_target": true,
+              "goal_crossed_y": 36.36,
+              "goal_crossed_z": 1.26,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "Penalty",
+              "minute": 31,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3ngpOg",
+                "name": "Yéhvann Diouf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4aa6f9edb305a5d8f3b6dd9a4bde6cf21ba6105ca221ad2cc50d10a3196a6a6b.webp"
+              }
+            },
+            {
+              "id": "s_0SYulQ",
+              "player": {
+                "id": "p_4bGFWS",
+                "name": "Désiré Doué",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/40ddd878f8126cdfe301c42861b8d7c613d668a12fcf540d9018be59c6d2676c.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 101.97,
+              "y": 38.7,
+              "expected_goals": 0.39,
+              "expected_goals_on_target": 0.9,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 32,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3ngpOg",
+                "name": "Yéhvann Diouf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4aa6f9edb305a5d8f3b6dd9a4bde6cf21ba6105ca221ad2cc50d10a3196a6a6b.webp"
+              }
+            },
+            {
+              "id": "s_1nzdD0",
+              "player": {
+                "id": "p_0NNMGQ",
+                "name": "Warren Zaïre-Emery",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/379bd80a5461f6996f5c2bd9e9eb1d524321f8bade1782803713588164a741e5.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 85.92,
+              "y": 32.78,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.64,
+              "goal_crossed_z": 6.88,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 36,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2AL9ku",
+              "player": {
+                "id": "p_01Prno",
+                "name": "Ferrán Torres",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a389a20bd7c7c522a663fe48353647e7ff4d66c06ad5d3e72a064f3fda6efa89.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 88.39,
+              "y": 37.58,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.14,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 45,
+              "event_type": "Miss",
+              "minute_added": 6
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2bWRlD",
+              "player": {
+                "id": "p_4cffMU",
+                "name": "Nuno Mendes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e1be93c3688af3827afa153b9691c5f2c5f71a8fd891015f893e1e652519382f.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 80.91,
+              "y": 26.63,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 5.43,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 55,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4Y0CKQ",
+              "player": {
+                "id": "p_4QqLFm",
+                "name": "Achraf Hakimi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/df6f50ddd944ad5e786717a0ee639adf395e49c69255cd251a1e5efabc0c7778.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 100.16,
+              "y": 20.08,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.89,
+              "goal_crossed_z": 3.13,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 61,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2z1KN3",
+              "player": {
+                "id": "p_2BrVbu",
+                "name": "Mika Godts",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa46635f2dd3c546e21bbf8832c1461a7295a15df3ec302ec19697ac0db3e9a5.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 86.89,
+              "y": 23.16,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.08,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 32.32,
+              "keeper": {
+                "id": "p_3ngpOg",
+                "name": "Yéhvann Diouf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4aa6f9edb305a5d8f3b6dd9a4bde6cf21ba6105ca221ad2cc50d10a3196a6a6b.webp"
+              }
+            },
+            {
+              "id": "s_3VDeus",
+              "player": {
+                "id": "p_31z06m",
+                "name": "Fabián Ruiz",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/17c3dc8fdff63f4f9219a1587495a7e8e07ea7440b7946ddcb26202738a4bb1d.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 77.08,
+              "y": 38.28,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.22,
+              "goal_crossed_z": 3.74,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2BeP1t",
+              "player": {
+                "id": "p_01Prno",
+                "name": "Ferrán Torres",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a389a20bd7c7c522a663fe48353647e7ff4d66c06ad5d3e72a064f3fda6efa89.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 96.32,
+              "y": 37.68,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3ngpOg",
+                "name": "Yéhvann Diouf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4aa6f9edb305a5d8f3b6dd9a4bde6cf21ba6105ca221ad2cc50d10a3196a6a6b.webp"
+              }
+            },
+            {
+              "id": "s_04Cw76",
+              "player": {
+                "id": "p_2BrVbu",
+                "name": "Mika Godts",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/fa46635f2dd3c546e21bbf8832c1461a7295a15df3ec302ec19697ac0db3e9a5.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 89.7,
+              "y": 45.12,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.52,
+              "goal_crossed_z": 4.94,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 88,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0VQ1UX",
+              "player": {
+                "id": "p_4QqLFm",
+                "name": "Achraf Hakimi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/df6f50ddd944ad5e786717a0ee639adf395e49c69255cd251a1e5efabc0c7778.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 101.11,
+              "y": 23.3,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 32.09,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.43,
+              "blocked_y": 31.41,
+              "minute_added": 1,
+              "keeper": {
+                "id": "p_3ngpOg",
+                "name": "Yéhvann Diouf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4aa6f9edb305a5d8f3b6dd9a4bde6cf21ba6105ca221ad2cc50d10a3196a6a6b.webp"
+              }
+            },
+            {
+              "id": "s_27DavL",
+              "player": {
+                "id": "p_0hSwTd",
+                "name": "João Neves",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d4868f33f5ccc14dcb50957dca75779acbd7556698e23c9367a4e2f900e212c0.webp"
+              },
+              "team_id": "t_41iFW3",
+              "x": 95.74,
+              "y": 26.17,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.09,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.67,
+              "blocked_y": 27.36,
+              "minute_added": 1
+            },
+            {
+              "id": "s_4H1K0k",
+              "player": {
+                "id": "p_2pyh6T",
+                "name": "Ali Abdi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b4308a8ccc199e0c1ce522b7fa6e7915c6e5b10b076f0805ffabf502da31cc0f.webp"
+              },
+              "team_id": "t_0QUJ2Y",
+              "x": 93.8,
+              "y": 44.49,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.18,
+              "blocked_y": 41.37,
+              "minute_added": 4
+            },
+            {
+              "id": "s_3UHwvd",
+              "player": {
+                "id": "p_1hY6KX",
+                "name": "Niels Nkounkou",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/de58e3346729058735ab560c40c4bb355086baeb369d94654462e7e902efd2a1.webp"
+              },
+              "team_id": "t_0QUJ2Y",
+              "x": 75.84,
+              "y": 45.61,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 101.78,
+              "blocked_y": 35.68,
+              "minute_added": 4,
+              "keeper": {
+                "id": "p_2Hn7OB",
+                "name": "Matvey Safonov",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2904e656ccc03cd08e3ee2c67308a36b8e53c88068ada2bd7d8af5ec89d827fe.webp"
+              }
+            },
+            {
+              "id": "s_1Q65OG",
+              "player": {
+                "id": "p_2pyh6T",
+                "name": "Ali Abdi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b4308a8ccc199e0c1ce522b7fa6e7915c6e5b10b076f0805ffabf502da31cc0f.webp"
+              },
+              "team_id": "t_0QUJ2Y",
+              "x": 98.25,
+              "y": 34.46,
+              "expected_goals": 0.34,
+              "expected_goals_on_target": 0.37,
+              "is_on_target": true,
+              "goal_crossed_y": 35.07,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 5,
+              "keeper": {
+                "id": "p_2Hn7OB",
+                "name": "Matvey Safonov",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2904e656ccc03cd08e3ee2c67308a36b8e53c88068ada2bd7d8af5ec89d827fe.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

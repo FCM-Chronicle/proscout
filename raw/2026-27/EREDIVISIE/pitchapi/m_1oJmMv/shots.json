@@ -1,0 +1,632 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1oJmMv/shots",
+  "fetched_at": "2026-12-26T15:31:17.956872+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1oJmMv",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_2hE3WU",
+              "player": {
+                "id": "p_3EGFFh",
+                "name": "Ayoub Oufkir",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9c4ab7383d268218c51a6714fa104fa43dceaf4a810ca326486b86ac5c56d3bc.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.89,
+              "y": 20.78,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 34.23,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 4,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 30.42,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_0n1jqI",
+              "player": {
+                "id": "p_40OAal",
+                "name": "Peer Koopmeiners",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c31c7d00842f39327bfc473edae1d1a83d3edc56aa3fd3e97805805925ba1123.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 82.37,
+              "y": 32.4,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.3,
+              "goal_crossed_z": 3.38,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 4,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0u2WKu",
+              "player": {
+                "id": "p_3EGFFh",
+                "name": "Ayoub Oufkir",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9c4ab7383d268218c51a6714fa104fa43dceaf4a810ca326486b86ac5c56d3bc.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.32,
+              "y": 19.02,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 8,
+              "event_type": "AttemptSaved",
+              "blocked_x": 99.31,
+              "blocked_y": 23.86,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_49Dpvc",
+              "player": {
+                "id": "p_3dS68v",
+                "name": "Sven Mijnans",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce94c8f3aea1c16ad52964d9f05bfeb64bd44dcc81e18c3053fa1755040dcf44.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 95.16,
+              "y": 39.38,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 36.52,
+              "goal_crossed_z": 1.95,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 9,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_060HKh",
+                "name": "Jari De Busser",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/12bd0b0c6e59164960e1fffdc00b38ce8658b87f9d22efcb6690035d6611801c.webp"
+              }
+            },
+            {
+              "id": "s_2ieGJB",
+              "player": {
+                "id": "p_3W1d1z",
+                "name": "Paul Wanner",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f807a25a0ad6cafaaf45eea57f61c43c9502a3c085fc9ae70062c1b1121e74f1.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 87,
+              "y": 36.75,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.05,
+              "goal_crossed_z": 1.96,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 21,
+              "event_type": "Miss",
+              "blocked_x": 87.75,
+              "blocked_y": 38.7
+            },
+            {
+              "id": "s_3zoqnf",
+              "player": {
+                "id": "p_40OAal",
+                "name": "Peer Koopmeiners",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c31c7d00842f39327bfc473edae1d1a83d3edc56aa3fd3e97805805925ba1123.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 77.42,
+              "y": 32.78,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.76,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 23,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.43,
+              "blocked_y": 33.47
+            },
+            {
+              "id": "s_368PhX",
+              "player": {
+                "id": "p_3W1d1z",
+                "name": "Paul Wanner",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f807a25a0ad6cafaaf45eea57f61c43c9502a3c085fc9ae70062c1b1121e74f1.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 79.44,
+              "y": 29.88,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 83.72,
+              "blocked_y": 30.29
+            },
+            {
+              "id": "s_3NSIR8",
+              "player": {
+                "id": "p_3EGFFh",
+                "name": "Ayoub Oufkir",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9c4ab7383d268218c51a6714fa104fa43dceaf4a810ca326486b86ac5c56d3bc.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 98.05,
+              "y": 47.36,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 34.61,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 41,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 37.58,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_0i0l3b",
+              "player": {
+                "id": "p_2NyWHJ",
+                "name": "Mexx Meerdink",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85fa4c585704e75a85fc1464318ce1cd69a28ee3971b4bf3d4f2ffd695f99551.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 87.75,
+              "y": 37.72,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 31.56,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 44,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 33.62,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_4JbWAX",
+              "player": {
+                "id": "p_1nnCzO",
+                "name": "Kodai Sano",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b079cc461a53d863577ff041a86da0fde4d878c179b2d6f0792cf5479367258.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 91.1,
+              "y": 25.82,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.25,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 50,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.7,
+              "blocked_y": 26.4
+            },
+            {
+              "id": "s_0QJPQY",
+              "player": {
+                "id": "p_22INsL",
+                "name": "Ruben van Bommel",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7779fec5a4997c6689ecc5013196b16b5af166a8160ff58e6de626edce1f3b84.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 92.7,
+              "y": 44.42,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 1.26,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 50,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 35.91,
+              "keeper": {
+                "id": "p_060HKh",
+                "name": "Jari De Busser",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/12bd0b0c6e59164960e1fffdc00b38ce8658b87f9d22efcb6690035d6611801c.webp"
+              }
+            },
+            {
+              "id": "s_2UQMcu",
+              "player": {
+                "id": "p_4CKrh4",
+                "name": "Dave Kwakman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/92498e098903e52956428503079633418aca6bff097aded434b35dca9b461ae1.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.22,
+              "y": 27.95,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.93,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.25,
+              "blocked_y": 29.3
+            },
+            {
+              "id": "s_3OfKMt",
+              "player": {
+                "id": "p_40OAal",
+                "name": "Peer Koopmeiners",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c31c7d00842f39327bfc473edae1d1a83d3edc56aa3fd3e97805805925ba1123.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 95.45,
+              "y": 33.85,
+              "expected_goals": 0.73,
+              "expected_goals_on_target": 0.72,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "AttemptSaved",
+              "blocked_x": 99.11,
+              "blocked_y": 33.62,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_102VoZ",
+              "player": {
+                "id": "p_4Cd0jw",
+                "name": "Calvin Stengs",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/be2c6bdd1404be671842d86a45126f60c97def9ebfefb330247c35954bbfd5fb.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 90,
+              "y": 31.03,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94,
+              "blocked_y": 31.79
+            },
+            {
+              "id": "s_2Fxcu6",
+              "player": {
+                "id": "p_4Cd0jw",
+                "name": "Calvin Stengs",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/be2c6bdd1404be671842d86a45126f60c97def9ebfefb330247c35954bbfd5fb.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 101.59,
+              "y": 24.56,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.41,
+              "is_on_target": true,
+              "goal_crossed_y": 37.51,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 30.3,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_4TgmzV",
+              "player": {
+                "id": "p_2NyWHJ",
+                "name": "Mexx Meerdink",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85fa4c585704e75a85fc1464318ce1cd69a28ee3971b4bf3d4f2ffd695f99551.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 100.92,
+              "y": 30.34,
+              "expected_goals": 0.22,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.69,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2PnUON",
+              "player": {
+                "id": "p_1t68jD",
+                "name": "Mees de Wit",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8b1c41bdf400d888f49ca5f24cc52b599d80258a404cd5ee2820c8026eef617e.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 95.93,
+              "y": 41.31,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 48.55,
+              "goal_crossed_z": 1.16,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "Miss",
+              "blocked_x": 101.02,
+              "blocked_y": 45.82
+            },
+            {
+              "id": "s_2EDKVc",
+              "player": {
+                "id": "p_3ziGkO",
+                "name": "Wesley Hoedt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c517e8efdf2fc9a0435fbfd81f57e91cd199f96b5d992543fd6e267c307a7739.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.89,
+              "y": 41.48,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.66,
+              "goal_crossed_z": 4.94,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "ThrowInSetPiece",
+              "minute": 84,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3PVgWH",
+              "player": {
+                "id": "p_40OAal",
+                "name": "Peer Koopmeiners",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c31c7d00842f39327bfc473edae1d1a83d3edc56aa3fd3e97805805925ba1123.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 94.68,
+              "y": 23.93,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 47.5,
+              "goal_crossed_z": 0.62,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Miss",
+              "blocked_x": 101.87,
+              "blocked_y": 36.52,
+              "minute_added": 1
+            },
+            {
+              "id": "s_4PYw1M",
+              "player": {
+                "id": "p_2NyWHJ",
+                "name": "Mexx Meerdink",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85fa4c585704e75a85fc1464318ce1cd69a28ee3971b4bf3d4f2ffd695f99551.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 84.29,
+              "y": 28.12,
+              "expected_goals": 0.98,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 36.59,
+              "goal_crossed_z": 1.46,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 1,
+              "keeper": {
+                "id": "p_1LzjTb",
+                "name": "Matěj Kovár",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ef8eb4fced7e4e5c9bfcea217abf62813095354750085cd1c14e0fed6410878.webp"
+              }
+            },
+            {
+              "id": "s_11CvUB",
+              "player": {
+                "id": "p_1nnCzO",
+                "name": "Kodai Sano",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b079cc461a53d863577ff041a86da0fde4d878c179b2d6f0792cf5479367258.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 91.6,
+              "y": 39.55,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 44.21,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 6
+            },
+            {
+              "id": "s_0yzJ5A",
+              "player": {
+                "id": "p_3v6ZtK",
+                "name": "Esmir Bajraktarević",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dacfb9e1be35bbb5214a66951dc447eaeb96fd33b11645405fcda3c232dd618c.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 95.16,
+              "y": 26.34,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.24,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.59,
+              "blocked_y": 30.72,
+              "minute_added": 7
+            },
+            {
+              "id": "s_3wTFU6",
+              "player": {
+                "id": "p_1bflqs",
+                "name": "Lutsharel Geertruida",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5021ddd3fb416af745be77f1629ac32d634c970a9812964c84d40a220f82dcac.webp"
+              },
+              "team_id": "t_1jOgDP",
+              "x": 101.78,
+              "y": 37.74,
+              "expected_goals": 0.28,
+              "expected_goals_on_target": 0.97,
+              "is_on_target": true,
+              "goal_crossed_y": 37.2,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 8,
+              "keeper": {
+                "id": "p_060HKh",
+                "name": "Jari De Busser",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/12bd0b0c6e59164960e1fffdc00b38ce8658b87f9d22efcb6690035d6611801c.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

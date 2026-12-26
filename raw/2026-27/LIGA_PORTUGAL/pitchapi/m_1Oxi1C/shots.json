@@ -1,0 +1,856 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1Oxi1C/shots",
+  "fetched_at": "2026-12-26T15:32:22.612883+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1Oxi1C",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_2ySrRl",
+              "player": {
+                "id": "p_3AlqLk",
+                "name": "Oumar Camara",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2713af63633976e27b5b2ce19c8c4163d2cf73a9d0e04d0c9792c28410c4fc15.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 87.21,
+              "y": 49.12,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.61,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 3,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 35.37,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_3BIR15",
+              "player": {
+                "id": "p_1tO42b",
+                "name": "Gustavo Silva",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e07a55a7f9bdcdd9ece60e551633560e47b61b4896f948afb569ea527e8bb582.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 96.03,
+              "y": 37.05,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.29,
+              "goal_crossed_z": 0.89,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 6,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3NGmxX",
+              "player": {
+                "id": "p_0SJ1jp",
+                "name": "João Mendes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/01e7950a0481395d8144460859ff5279905919020b1ed16ce68bb5f8ef7a179f.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 81.02,
+              "y": 47.99,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.86,
+              "goal_crossed_z": 0.44,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 11,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3EnHre",
+              "player": {
+                "id": "p_1vyo9z",
+                "name": "Samu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1716856c62290cc90d46039a9ae40093a492e85702368294878234ce4e0a6969.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 95.54,
+              "y": 36.44,
+              "expected_goals": 0.65,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 4.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 14,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0PFDBE",
+              "player": {
+                "id": "p_4VoUD1",
+                "name": "Soufiane Messeguem",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0df0ac06d166d5169db5d6795c3d81e724f1bf418270fc2b7194351653a29070.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 83.16,
+              "y": 25.19,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 86.78,
+              "blocked_y": 26.34
+            },
+            {
+              "id": "s_1tkI3A",
+              "player": {
+                "id": "p_2nnP4t",
+                "name": "Nikolaos Michelis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7fc4d7b9e00861323646edbbffb2ae3e9086504fc6ce50f156ea7787bd00b5e7.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 90.7,
+              "y": 35.14,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.39,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.51,
+              "blocked_y": 36.75
+            },
+            {
+              "id": "s_0fwaVY",
+              "player": {
+                "id": "p_1tO42b",
+                "name": "Gustavo Silva",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e07a55a7f9bdcdd9ece60e551633560e47b61b4896f948afb569ea527e8bb582.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 91.7,
+              "y": 36.06,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 42.76,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 26,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1etylt",
+              "player": {
+                "id": "p_0SJ1jp",
+                "name": "João Mendes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/01e7950a0481395d8144460859ff5279905919020b1ed16ce68bb5f8ef7a179f.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 75.16,
+              "y": 37.28,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 22.39,
+              "goal_crossed_z": 0.62,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 27,
+              "event_type": "Miss",
+              "blocked_x": 92.2,
+              "blocked_y": 30.57
+            },
+            {
+              "id": "s_2getAC",
+              "player": {
+                "id": "p_3DL4jr",
+                "name": "André Clóvis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0cf79a37df80dd1491007d6d9c14b6006d5ee4bd63b5587ddb3908bd1deca45f.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 101.49,
+              "y": 41.66,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 49.4,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4XgsnH",
+              "player": {
+                "id": "p_3DL4jr",
+                "name": "André Clóvis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0cf79a37df80dd1491007d6d9c14b6006d5ee4bd63b5587ddb3908bd1deca45f.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 98.25,
+              "y": 31.79,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0.43,
+              "is_on_target": true,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 36,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 34.15,
+              "keeper": {
+                "id": "p_3ZMZY7",
+                "name": "Oliwier Zych",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/95f0ed58c3ffcd3926f0fa2a52eab09d65766ae5e9edb0c9fcc11034cdd0b09c.webp"
+              }
+            },
+            {
+              "id": "s_4cYDj4",
+              "player": {
+                "id": "p_3X2MO5",
+                "name": "Arnel Jakupović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/469f09fe34cdc0831885d322610820586a05787754cd4c1598f6d134f50c43a1.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 83.95,
+              "y": 37.28,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.05,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 40,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 34,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_3IBwGJ",
+              "player": {
+                "id": "p_3X2MO5",
+                "name": "Arnel Jakupović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/469f09fe34cdc0831885d322610820586a05787754cd4c1598f6d134f50c43a1.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 81.02,
+              "y": 42.06,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.62,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 43,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.4,
+              "blocked_y": 38.37
+            },
+            {
+              "id": "s_4NMWbe",
+              "player": {
+                "id": "p_3X2MO5",
+                "name": "Arnel Jakupović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/469f09fe34cdc0831885d322610820586a05787754cd4c1598f6d134f50c43a1.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 93.7,
+              "y": 40.13,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 44,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2Y1Njm",
+              "player": {
+                "id": "p_3DL4jr",
+                "name": "André Clóvis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0cf79a37df80dd1491007d6d9c14b6006d5ee4bd63b5587ddb3908bd1deca45f.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 98.25,
+              "y": 32.32,
+              "expected_goals": 0.31,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 2.48,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 53,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_1i0rRv",
+              "player": {
+                "id": "p_0TF3gL",
+                "name": "Lorougnon Gohi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/dfadffc11bf47e4a5d08a50b0631f7acb0f972377bede95191f2a5da9c703ca2.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 95.25,
+              "y": 41.06,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0.64,
+              "is_on_target": true,
+              "goal_crossed_y": 36.44,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 53,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3ZMZY7",
+                "name": "Oliwier Zych",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/95f0ed58c3ffcd3926f0fa2a52eab09d65766ae5e9edb0c9fcc11034cdd0b09c.webp"
+              }
+            },
+            {
+              "id": "s_3wPCPK",
+              "player": {
+                "id": "p_1C3Fff",
+                "name": "Thiago Balieiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/bdde6f27111ec4e984fbfdd3ce71728326b770b4a7980bb37d7b0bb37cd99e83.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 93,
+              "y": 33.62,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 57,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1bw9qU",
+              "player": {
+                "id": "p_1vyo9z",
+                "name": "Samu",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1716856c62290cc90d46039a9ae40093a492e85702368294878234ce4e0a6969.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 94.39,
+              "y": 23.86,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 26.94,
+              "goal_crossed_z": 5.06,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_246CoN",
+              "player": {
+                "id": "p_1tO42b",
+                "name": "Gustavo Silva",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e07a55a7f9bdcdd9ece60e551633560e47b61b4896f948afb569ea527e8bb582.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 100.07,
+              "y": 35.07,
+              "expected_goals": 0.43,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.3,
+              "goal_crossed_z": 0.71,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4IaUf6",
+              "player": {
+                "id": "p_1Kkcgl",
+                "name": "Alan",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ef33d503c7562b8e20613d4e5c8e9f4a57b958ff02d02d1ded4eb11e2d6b6315.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 79.22,
+              "y": 36.59,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 65,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 83.27,
+              "blocked_y": 36.21
+            },
+            {
+              "id": "s_4Q4Uq7",
+              "player": {
+                "id": "p_3WJNsh",
+                "name": "Gonçalo Nogueira",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a10cb777da825de4eefba3000e58531087fbf3934e98485612be00c0a1343b15.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 82.48,
+              "y": 31.25,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.24,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 0.69,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 67,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_1puC5Z",
+              "player": {
+                "id": "p_3DL4jr",
+                "name": "André Clóvis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0cf79a37df80dd1491007d6d9c14b6006d5ee4bd63b5587ddb3908bd1deca45f.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 99.02,
+              "y": 20.15,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.43,
+              "goal_crossed_z": 0.44,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 69,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1Iwxfp",
+              "player": {
+                "id": "p_1tO42b",
+                "name": "Gustavo Silva",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e07a55a7f9bdcdd9ece60e551633560e47b61b4896f948afb569ea527e8bb582.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 95.64,
+              "y": 43.65,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.27,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 71,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_036ASe",
+              "player": {
+                "id": "p_3X2MO5",
+                "name": "Arnel Jakupović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/469f09fe34cdc0831885d322610820586a05787754cd4c1598f6d134f50c43a1.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 93,
+              "y": 30.26,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.61,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 72,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.99,
+              "blocked_y": 31.41
+            },
+            {
+              "id": "s_1lYMxt",
+              "player": {
+                "id": "p_1Kkcgl",
+                "name": "Alan",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ef33d503c7562b8e20613d4e5c8e9f4a57b958ff02d02d1ded4eb11e2d6b6315.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 80.35,
+              "y": 28.62,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.16,
+              "is_on_target": true,
+              "goal_crossed_y": 31.03,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 33.47,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_12JoAy",
+              "player": {
+                "id": "p_1SnmA9",
+                "name": "Luís Silva",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8fa41eb4a01d4b91f390a773c7d6dddf885477d735cf2457c6ad253df9299ae3.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 100.07,
+              "y": 42.7,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.26,
+              "goal_crossed_z": 4.83,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 80,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_32QsLw",
+              "player": {
+                "id": "p_3WJNsh",
+                "name": "Gonçalo Nogueira",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a10cb777da825de4eefba3000e58531087fbf3934e98485612be00c0a1343b15.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 87.1,
+              "y": 28.45,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.3,
+              "goal_crossed_z": 6.64,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 82,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_47rhDk",
+              "player": {
+                "id": "p_3IzdR1",
+                "name": "Alioune Ndoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5d3d791acf112a83839ab32e77e4f4595a8c34dd2f2c0985bb95f0eb184c4d98.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 94.87,
+              "y": 25.53,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 49.96,
+              "goal_crossed_z": 0.27,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 83,
+              "event_type": "Miss",
+              "blocked_x": 98.25,
+              "blocked_y": 32.63
+            },
+            {
+              "id": "s_34NM8t",
+              "player": {
+                "id": "p_3IzdR1",
+                "name": "Alioune Ndoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5d3d791acf112a83839ab32e77e4f4595a8c34dd2f2c0985bb95f0eb184c4d98.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 97.38,
+              "y": 33.31,
+              "expected_goals": 0.09,
+              "expected_goals_on_target": 0.72,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.83,
+              "blocked_y": 33.16,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_3rnrFn",
+              "player": {
+                "id": "p_1Kkcgl",
+                "name": "Alan",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ef33d503c7562b8e20613d4e5c8e9f4a57b958ff02d02d1ded4eb11e2d6b6315.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 80.8,
+              "y": 50.17,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.06,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 87,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 35.07,
+              "keeper": {
+                "id": "p_0WwWTs",
+                "name": "Ewerton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3025e59266ea488835de872883e4b2377a3ecf4322fa6dcbea54023bc80786ba.webp"
+              }
+            },
+            {
+              "id": "s_4NPcYE",
+              "player": {
+                "id": "p_0GcIoD",
+                "name": "Nils Mortimer Moreno",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8aaf02a81b43cd16ac27e667620a22ba5a8fb9dfe76499f532ff75239351b805.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 93.8,
+              "y": 12.99,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 37.43,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 89,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.93,
+              "blocked_y": 17.41
+            },
+            {
+              "id": "s_2e4F17",
+              "player": {
+                "id": "p_3IzdR1",
+                "name": "Alioune Ndoye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5d3d791acf112a83839ab32e77e4f4595a8c34dd2f2c0985bb95f0eb184c4d98.webp"
+              },
+              "team_id": "t_2S7UQI",
+              "x": 97.47,
+              "y": 37.67,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.22,
+              "goal_crossed_z": 2.66,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "ThrowInSetPiece",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 2
+            },
+            {
+              "id": "s_01Pp8d",
+              "player": {
+                "id": "p_0GcIoD",
+                "name": "Nils Mortimer Moreno",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8aaf02a81b43cd16ac27e667620a22ba5a8fb9dfe76499f532ff75239351b805.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 90.4,
+              "y": 29.72,
+              "expected_goals": 0.18,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 34.61,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.44,
+              "blocked_y": 34.15,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_3ZMZY7",
+                "name": "Oliwier Zych",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/95f0ed58c3ffcd3926f0fa2a52eab09d65766ae5e9edb0c9fcc11034cdd0b09c.webp"
+              }
+            },
+            {
+              "id": "s_4Ct5nM",
+              "player": {
+                "id": "p_3Ehv8o",
+                "name": "Mohamed Bouldini",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/437623889e2525cabd618b3fe0dabb6268cc81724ef248253c39795a3b0095b1.webp"
+              },
+              "team_id": "t_4gF23N",
+              "x": 98.34,
+              "y": 36.44,
+              "expected_goals": 0.9,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 3,
+              "keeper": {
+                "id": "p_3ZMZY7",
+                "name": "Oliwier Zych",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/95f0ed58c3ffcd3926f0fa2a52eab09d65766ae5e9edb0c9fcc11034cdd0b09c.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

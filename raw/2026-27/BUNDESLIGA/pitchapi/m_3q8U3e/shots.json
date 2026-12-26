@@ -1,0 +1,701 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3q8U3e/shots",
+  "fetched_at": "2026-12-26T17:08:29.672449+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3q8U3e",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3PMeEJ",
+              "player": {
+                "id": "p_2sQv0j",
+                "name": "Ibrahim Maza",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0d2cff3b36781af705853a1a801d211386217624881a18ad84365363173818c.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 94.77,
+              "y": 32.02,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 46.45,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 1,
+              "event_type": "Miss",
+              "blocked_x": 104.05,
+              "blocked_y": 42.12
+            },
+            {
+              "id": "s_0mvuCv",
+              "player": {
+                "id": "p_4BYN00",
+                "name": "Equi Fernández",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/927d5964d5c377c1642c38207178473cf16f0d9240a63e6d7e68a32f3a3e6fa6.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 100.64,
+              "y": 35.53,
+              "expected_goals": 0.36,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 36.82,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 1,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_12vvTl",
+              "player": {
+                "id": "p_2sQv0j",
+                "name": "Ibrahim Maza",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0d2cff3b36781af705853a1a801d211386217624881a18ad84365363173818c.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 99.97,
+              "y": 46.31,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 1.18,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 6,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.53,
+              "blocked_y": 37.28,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_33NpBI",
+              "player": {
+                "id": "p_0mvFmY",
+                "name": "Patrik Schick",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/93dce5cca35e341bde8b0239304b78d7aa2aea86bbdb7ceacb79b2e0ccfef448.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 97.76,
+              "y": 30.05,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0.06,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.38,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 9,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.53,
+              "blocked_y": 33.01,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_0PpYd9",
+              "player": {
+                "id": "p_0lnf8c",
+                "name": "Afonso Moreira",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4172406ba7a1791c34dbab171e7d29a96921b8dc833aee4fe1e2f39eef7d405f.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 84.17,
+              "y": 22.53,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.05,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 33.01,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_3jWYz1",
+              "player": {
+                "id": "p_0mvFmY",
+                "name": "Patrik Schick",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/93dce5cca35e341bde8b0239304b78d7aa2aea86bbdb7ceacb79b2e0ccfef448.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 101.4,
+              "y": 29.46,
+              "expected_goals": 0.12,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.93,
+              "goal_crossed_z": 2.52,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 28,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_4Bgl7C",
+              "player": {
+                "id": "p_4HN6xF",
+                "name": "Facundo Medina",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5605d9214c01ab4481a654b3419cba7bb4dc057cb2a89b6fc8f8635d46dbda5d.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 100.64,
+              "y": 34,
+              "expected_goals": 0.42,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 33.77,
+              "goal_crossed_z": 1.71,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 28,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_3tvsl9",
+              "player": {
+                "id": "p_0lnf8c",
+                "name": "Afonso Moreira",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4172406ba7a1791c34dbab171e7d29a96921b8dc833aee4fe1e2f39eef7d405f.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 91.4,
+              "y": 18.04,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 34,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.64,
+              "blocked_y": 23.09
+            },
+            {
+              "id": "s_47bJmz",
+              "player": {
+                "id": "p_2sQv0j",
+                "name": "Ibrahim Maza",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0d2cff3b36781af705853a1a801d211386217624881a18ad84365363173818c.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 87,
+              "y": 37.13,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 89.1,
+              "blocked_y": 37.2
+            },
+            {
+              "id": "s_0FIuev",
+              "player": {
+                "id": "p_4WAkVm",
+                "name": "Aleix García",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b2e2e40d88267898a050ba713ebbeb1b32201811b91334b9cf9c032013343b8.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 102.06,
+              "y": 21.06,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.26,
+              "is_on_target": true,
+              "goal_crossed_y": 36.29,
+              "goal_crossed_z": 1.71,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 30.72,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_3Y9fKb",
+              "player": {
+                "id": "p_2mC5N2",
+                "name": "Malik Tillman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4e5e7ea20cdae8746d961235b6a3a15c17c83d0134ae2a79e792ad28593db33a.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 90.7,
+              "y": 33.62,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.47,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 38,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.6,
+              "blocked_y": 33.62
+            },
+            {
+              "id": "s_3yAnrc",
+              "player": {
+                "id": "p_4BYN00",
+                "name": "Equi Fernández",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/927d5964d5c377c1642c38207178473cf16f0d9240a63e6d7e68a32f3a3e6fa6.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 87.43,
+              "y": 32.63,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.55,
+              "goal_crossed_z": 4.94,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 38,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_43f2Hv",
+              "player": {
+                "id": "p_4YCxIa",
+                "name": "Josip Juranović",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0f9973de408e386d301aa2f45e8bada2187a9bb77fb7f5deff8855bd1e169cc.webp"
+              },
+              "team_id": "t_1VWvPZ",
+              "x": 84.17,
+              "y": 26.17,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 43,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 87.86,
+              "blocked_y": 27.78
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_1rKHyd",
+              "player": {
+                "id": "p_0mvFmY",
+                "name": "Patrik Schick",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/93dce5cca35e341bde8b0239304b78d7aa2aea86bbdb7ceacb79b2e0ccfef448.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 98.34,
+              "y": 35.83,
+              "expected_goals": 0.55,
+              "expected_goals_on_target": 0.65,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 48,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_2YaulN",
+              "player": {
+                "id": "p_1Zt3wZ",
+                "name": "Emmanuel Latte Lath",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2fa070baa818d27605c59bce32b3f56d1f8ccd6d78fd3a476c9db3a7683b3bbf.webp"
+              },
+              "team_id": "t_1VWvPZ",
+              "x": 98.15,
+              "y": 32.47,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 0.98,
+              "goal_crossed_z": 1.52,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 53,
+              "event_type": "Miss",
+              "blocked_x": 96.22,
+              "blocked_y": 19.94
+            },
+            {
+              "id": "s_4DkjLs",
+              "player": {
+                "id": "p_0lnf8c",
+                "name": "Afonso Moreira",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4172406ba7a1791c34dbab171e7d29a96921b8dc833aee4fe1e2f39eef7d405f.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 95.06,
+              "y": 28.45,
+              "expected_goals": 0.2,
+              "expected_goals_on_target": 0.35,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 60,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 32.09,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_1OLcaW",
+              "player": {
+                "id": "p_0mvFmY",
+                "name": "Patrik Schick",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/93dce5cca35e341bde8b0239304b78d7aa2aea86bbdb7ceacb79b2e0ccfef448.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 101.02,
+              "y": 37.71,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.98,
+              "goal_crossed_z": 1.25,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.97,
+              "blocked_y": 37.2
+            },
+            {
+              "id": "s_4PMQyX",
+              "player": {
+                "id": "p_2sQv0j",
+                "name": "Ibrahim Maza",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0d2cff3b36781af705853a1a801d211386217624881a18ad84365363173818c.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 86.89,
+              "y": 34,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.6,
+              "is_on_target": true,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 1.5,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 66,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            },
+            {
+              "id": "s_2NxoUE",
+              "player": {
+                "id": "p_0psxvC",
+                "name": "Christian Kofane",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c0fee8d5efa6bfae7b1f654d55d62a8f0da8f3715ad33b1d2ab4bb1fe96aa63b.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 98.73,
+              "y": 39.04,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 68,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.97,
+              "blocked_y": 37.95
+            },
+            {
+              "id": "s_4VoNA7",
+              "player": {
+                "id": "p_04ZQgF",
+                "name": "Janik Haberer",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3b62b0b7398f9ffacf119c56619be224ddce644dbd35002661cc9c5f1e5dc81a.webp"
+              },
+              "team_id": "t_1VWvPZ",
+              "x": 78.66,
+              "y": 41.06,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.8,
+              "goal_crossed_z": 5.91,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "IndividualPlay",
+              "minute": 70,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1oivOh",
+              "player": {
+                "id": "p_10XzBP",
+                "name": "Tim Skarke",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/330d7e51f7b16eb6b8fa0a638a41b3402ec3c0cb1a1ead5fb383ffd951955a9d.webp"
+              },
+              "team_id": "t_1VWvPZ",
+              "x": 87.64,
+              "y": 46.73,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.8,
+              "blocked_y": 44.42
+            },
+            {
+              "id": "s_2QzRo1",
+              "player": {
+                "id": "p_2sQv0j",
+                "name": "Ibrahim Maza",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0d2cff3b36781af705853a1a801d211386217624881a18ad84365363173818c.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 82.71,
+              "y": 44.35,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.29,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 77,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.92,
+              "blocked_y": 43.3
+            },
+            {
+              "id": "s_0Dlx6c",
+              "player": {
+                "id": "p_31wH0Y",
+                "name": "Felix Uduokhai",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d0ef24d76ad2450a036448b5c29cfd7a22209317c1894ecae4a9028703470eb2.webp"
+              },
+              "team_id": "t_1VWvPZ",
+              "x": 100.16,
+              "y": 36.59,
+              "expected_goals": 0.21,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 3.74,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 82,
+              "event_type": "Miss",
+              "blocked_x": 102.25,
+              "blocked_y": 25.48
+            },
+            {
+              "id": "s_0B96qx",
+              "player": {
+                "id": "p_0psxvC",
+                "name": "Christian Kofane",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c0fee8d5efa6bfae7b1f654d55d62a8f0da8f3715ad33b1d2ab4bb1fe96aa63b.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 95.06,
+              "y": 35.14,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 63.61,
+              "goal_crossed_z": 1.07,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 83,
+              "event_type": "Miss",
+              "blocked_x": 94.87,
+              "blocked_y": 36.75
+            },
+            {
+              "id": "s_3R9WZB",
+              "player": {
+                "id": "p_2DtX5S",
+                "name": "Jarell Quansah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5a4ff5e331d07c74ed70f154f320467add985eccf6dc5b97d59fe69f5a687752.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 96.12,
+              "y": 41.43,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 35.07,
+              "goal_crossed_z": 3.62,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 0
+            },
+            {
+              "id": "s_3rf5vQ",
+              "player": {
+                "id": "p_4WAkVm",
+                "name": "Aleix García",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9b2e2e40d88267898a050ba713ebbeb1b32201811b91334b9cf9c032013343b8.webp"
+              },
+              "team_id": "t_2lHR8t",
+              "x": 88.6,
+              "y": 22.39,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 1.83,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.2,
+              "blocked_y": 32.09,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_3wvyG4",
+                "name": "Frederik Rønnow",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e0f0bf080effc9c248a89c5ef600f66311f319563fdf521b14b59341dc2a4591.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

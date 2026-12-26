@@ -1,0 +1,542 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1cmXYH/shots",
+  "fetched_at": "2026-12-26T17:27:07.362490+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1cmXYH",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_1yUiJJ",
+              "player": {
+                "id": "p_0SYHW1",
+                "name": "Lucas Gourna-Douath",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/87a0e1c651259ff938f3295943586670ab3f647d78f3f1f585dc3fd50382f495.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 96.12,
+              "y": 24.96,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.38,
+              "goal_crossed_z": 6.64,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 5,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4X17Qg",
+              "player": {
+                "id": "p_0oxg7h",
+                "name": "Dwight McNeil",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e5644bc0e95b4bb7990ee95b0a0c96a7ece0e57c2a4906802a77547d24c3863e.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 96.8,
+              "y": 38.96,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.2,
+              "goal_crossed_z": 2.46,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 13,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_2wnuvl",
+              "player": {
+                "id": "p_0oxg7h",
+                "name": "Dwight McNeil",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e5644bc0e95b4bb7990ee95b0a0c96a7ece0e57c2a4906802a77547d24c3863e.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 85.49,
+              "y": 29.21,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 13,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.7,
+              "blocked_y": 30.05
+            },
+            {
+              "id": "s_0m0F35",
+              "player": {
+                "id": "p_2uu1nI",
+                "name": "Elliot Stroud",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a7de8a26c1f8064305ed81d622574e2a04d00128fab5140980d5cc015dc8def7.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 95.35,
+              "y": 47.5,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 37.58,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_1rVigF",
+              "player": {
+                "id": "p_0AJ3rl",
+                "name": "Mohamed Belloumi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5efb584d3af45c7e1bef95a17d8936e59fb749e63d4cf0f94558a68966fd47c2.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 92.7,
+              "y": 29.88,
+              "expected_goals": 0.19,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.01,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 22,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.99,
+              "blocked_y": 30.57
+            },
+            {
+              "id": "s_3plxPZ",
+              "player": {
+                "id": "p_3unUtY",
+                "name": "Regan Slater",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/53e2d9422a169ff5e3860c47f7ef6f40b7f781e9ddbc61bfd723948d052bcf9b.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 91.7,
+              "y": 34.31,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.25,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.11,
+              "blocked_y": 32.63
+            },
+            {
+              "id": "s_0eXFj0",
+              "player": {
+                "id": "p_3jfbcw",
+                "name": "John Egan",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/687847c30b9eda16e17b1de062810d1fc3785f8a0ddcc23594b43f07c4caea62.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 86.46,
+              "y": 40.22,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.37,
+              "goal_crossed_z": 1.96,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 36,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0aZHpn",
+              "player": {
+                "id": "p_0j0g0T",
+                "name": "Jørgen Strand Larsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c165535538d26832c7cca5e58606cb7af355bb153de1da7859c6737f10f7b8bd.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 94.58,
+              "y": 47.92,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 38.62,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 36,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4XfNfH",
+              "player": {
+                "id": "p_1PfXEl",
+                "name": "Oli McBurnie",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0c082baf3b3137457736660718b0bf4f9cb4bf11ac234b98744e776ebdb35a1a.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 100.92,
+              "y": 28.29,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.76,
+              "is_on_target": true,
+              "goal_crossed_y": 36.9,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 38,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_2VbtlS",
+              "player": {
+                "id": "p_3ZTLLa",
+                "name": "Sorba Thomas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/da00010f33dd20b78cf2a4377b1f2b399d30aee0e4835a56f2a0d564ea64c17e.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 94.29,
+              "y": 48.2,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.51,
+              "is_on_target": true,
+              "goal_crossed_y": 30.72,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 48,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_2zEMv1",
+              "player": {
+                "id": "p_3ZTLLa",
+                "name": "Sorba Thomas",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/da00010f33dd20b78cf2a4377b1f2b399d30aee0e4835a56f2a0d564ea64c17e.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 94.48,
+              "y": 50.38,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.46,
+              "goal_crossed_z": 1.7,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 52,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_45kqOk",
+              "player": {
+                "id": "p_16zhjr",
+                "name": "Axel Disasi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4ed7db7f54851045bebaa6713435f6d397279e7a4430c6e13de3f00c5be60a99.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 96.41,
+              "y": 33.08,
+              "expected_goals": 0.28,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.38,
+              "goal_crossed_z": 5.18,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 55,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0HrY4n",
+              "player": {
+                "id": "p_0AJ3rl",
+                "name": "Mohamed Belloumi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/5efb584d3af45c7e1bef95a17d8936e59fb749e63d4cf0f94558a68966fd47c2.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 94.77,
+              "y": 27.19,
+              "expected_goals": 0.41,
+              "expected_goals_on_target": 0.8,
+              "is_on_target": true,
+              "goal_crossed_y": 32.02,
+              "goal_crossed_z": 1.62,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 56,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.26,
+              "blocked_y": 30.57,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_2sULNj",
+              "player": {
+                "id": "p_3RqAXX",
+                "name": "Evann Guessand",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ce24a2bbe6f7da1e31aa47edcfc28ac97b020bf11dac6f946c28f56bbec5a879.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 98.63,
+              "y": 44.98,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 22.39,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 73,
+              "event_type": "Miss",
+              "blocked_x": 101.59,
+              "blocked_y": 31.41
+            },
+            {
+              "id": "s_0c079S",
+              "player": {
+                "id": "p_2R2GBR",
+                "name": "Matt Crooks",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/962d797651497ecb204b460e63b9483fafd3ac5377676f5613ec8f3e1ad427e8.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 92.5,
+              "y": 19.16,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 80,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.86,
+              "blocked_y": 25.19
+            },
+            {
+              "id": "s_2k3Ox7",
+              "player": {
+                "id": "p_3unUtY",
+                "name": "Regan Slater",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/53e2d9422a169ff5e3860c47f7ef6f40b7f781e9ddbc61bfd723948d052bcf9b.webp"
+              },
+              "team_id": "t_0HV3k6",
+              "x": 87.21,
+              "y": 42.99,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.18,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 80,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_16el65",
+              "player": {
+                "id": "p_1gE7Gs",
+                "name": "Darío Osorio",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/936d3daf82c6ff9b1781155dc5ed3db1644b4a07aad758cd5c9173cac1987704.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 87.96,
+              "y": 20.64,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.28,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 86,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.86,
+              "blocked_y": 33.16,
+              "keeper": {
+                "id": "p_0gZZhJ",
+                "name": "Konstantinos Tzolakis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ac4f09ec79efbcdf909e7755da3b20d58927e8882cea72d5e511103000b94225.webp"
+              }
+            },
+            {
+              "id": "s_2yFiGO",
+              "player": {
+                "id": "p_0j0g0T",
+                "name": "Jørgen Strand Larsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c165535538d26832c7cca5e58606cb7af355bb153de1da7859c6737f10f7b8bd.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 85.6,
+              "y": 31.1,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.1,
+              "is_on_target": true,
+              "goal_crossed_y": 31.1,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 0,
+              "keeper": {
+                "id": "p_0gZZhJ",
+                "name": "Konstantinos Tzolakis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ac4f09ec79efbcdf909e7755da3b20d58927e8882cea72d5e511103000b94225.webp"
+              }
+            },
+            {
+              "id": "s_336iyV",
+              "player": {
+                "id": "p_1yhD0c",
+                "name": "Zavier Gozo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/98b0b034f9c8ce3717dae9aeabf0d880140f9ae4e4393d6aa06d6d1bb0f9b402.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 73.25,
+              "y": 32.86,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.6,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 79.11,
+              "blocked_y": 32.63,
+              "minute_added": 4,
+              "keeper": {
+                "id": "p_0gZZhJ",
+                "name": "Konstantinos Tzolakis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ac4f09ec79efbcdf909e7755da3b20d58927e8882cea72d5e511103000b94225.webp"
+              }
+            },
+            {
+              "id": "s_1cWFqs",
+              "player": {
+                "id": "p_0lX8fQ",
+                "name": "Adam Wharton",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0c0238658ca85da9c16a200bbe1b917f8a33ebfbb24c77377bdd1cfa959d5eb5.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 89.6,
+              "y": 34.76,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.16,
+              "is_on_target": true,
+              "goal_crossed_y": 33.47,
+              "goal_crossed_z": 0.61,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 5,
+              "keeper": {
+                "id": "p_0gZZhJ",
+                "name": "Konstantinos Tzolakis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ac4f09ec79efbcdf909e7755da3b20d58927e8882cea72d5e511103000b94225.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

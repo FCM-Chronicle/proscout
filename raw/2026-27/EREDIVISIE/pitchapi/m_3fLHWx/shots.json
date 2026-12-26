@@ -1,0 +1,810 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_3fLHWx/shots",
+  "fetched_at": "2026-12-26T15:29:08.160556+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_3fLHWx",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0njja0",
+              "player": {
+                "id": "p_24M29E",
+                "name": "Uriël van Aalst",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a7145767acd96784a86ac36a65fc2feb021e4560401e41e253b7afd8688150c2.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 99.02,
+              "y": 30.49,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.76,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 5,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.21,
+              "blocked_y": 32.09
+            },
+            {
+              "id": "s_1070z0",
+              "player": {
+                "id": "p_1NISZY",
+                "name": "Devin Haen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/93cecd941e0ad21c33efa4ad5db33f0246a3ecd60d16e03000088c685bcbcf9b.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 79.67,
+              "y": 57.77,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 38.2,
+              "goal_crossed_z": 6.51,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 18,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1mwoXu",
+              "player": {
+                "id": "p_4G89zb",
+                "name": "Per van Loon",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f447960ad0f18333bcf69b0d4bb7860fd05131cea456e36d1bf6f05bcaf1cf3f.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 101.3,
+              "y": 28.45,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.23,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 27,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.87,
+              "blocked_y": 29.46
+            },
+            {
+              "id": "s_3mNnAu",
+              "player": {
+                "id": "p_4Aweav",
+                "name": "Adam Tahaui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d5e4ba5fff5bc84c2853c711b8fde5dead1f87135f3a804d1306c8e33c977704.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 86.57,
+              "y": 36.75,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.04,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 34,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 33.7,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_2YlPhD",
+              "player": {
+                "id": "p_3nTeWu",
+                "name": "Jaden Slory",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ded3b0efc69b4970abc5e5d8b28571167c3c836c38e13a07897149ce4f078d37.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 80.91,
+              "y": 43.51,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 37,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.15,
+              "blocked_y": 34.15,
+              "keeper": {
+                "id": "p_0HUWtB",
+                "name": "Gonzalo Crettaz",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85313875f018a46299b85968b54f8d7c161f8ab349c132174beaf1675898ad8a.webp"
+              }
+            },
+            {
+              "id": "s_3kHcTs",
+              "player": {
+                "id": "p_2jdcXz",
+                "name": "Bryan Linssen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1666c58ff51a421a2527917ebc3c992e2c49dee674a675ae625b6d8e8777b175.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 94.1,
+              "y": 36.06,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 35.6,
+              "goal_crossed_z": 3.74,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 40,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4TBUiC",
+              "player": {
+                "id": "p_3jcKka",
+                "name": "Clement Bischoff",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f3d73219eeb0c3170eb900a007f6af2ce53f6fe6de0580447fdde7e5a3830c8.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 92.1,
+              "y": 32.86,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.86,
+              "blocked_y": 33.62,
+              "minute_added": 0,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_3IphN3",
+              "player": {
+                "id": "p_4TgOXp",
+                "name": "Darko Nejašmić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c160989a01716ce48b1c4c7faee73617a2c1009c3330374b8692a35d6e0adc4e.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 71.9,
+              "y": 34.46,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.13,
+              "is_on_target": true,
+              "goal_crossed_y": 37.2,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.72,
+              "blocked_y": 34.31,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_3M6qRO",
+              "player": {
+                "id": "p_3pBVyu",
+                "name": "Jamiro Monteiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/afa6007c7e670c1b7539c08e0bfa7f2255120683eae7778fdb9682eaca2fbf7c.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 91.9,
+              "y": 48.06,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.95,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.2,
+              "blocked_y": 34.84,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_0EwdF8",
+              "player": {
+                "id": "p_4Aweav",
+                "name": "Adam Tahaui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d5e4ba5fff5bc84c2853c711b8fde5dead1f87135f3a804d1306c8e33c977704.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 99.21,
+              "y": 31.1,
+              "expected_goals": 0.18,
+              "expected_goals_on_target": 0.7,
+              "is_on_target": true,
+              "goal_crossed_y": 32.17,
+              "goal_crossed_z": 0.4,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "Goal",
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_3BfB9S",
+              "player": {
+                "id": "p_2jdcXz",
+                "name": "Bryan Linssen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1666c58ff51a421a2527917ebc3c992e2c49dee674a675ae625b6d8e8777b175.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 102.53,
+              "y": 33.31,
+              "expected_goals": 0.45,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 3.98,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 46,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1TlAca",
+              "player": {
+                "id": "p_3nTeWu",
+                "name": "Jaden Slory",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ded3b0efc69b4970abc5e5d8b28571167c3c836c38e13a07897149ce4f078d37.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 92.9,
+              "y": 39.46,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 51,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.96,
+              "blocked_y": 38.54
+            },
+            {
+              "id": "s_3aWZfR",
+              "player": {
+                "id": "p_1ilVAh",
+                "name": "Tjaronn Chery",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/045fedb7864cd655455369f5d5cecbe1ac4532e7e84b8c2b66a405e869229c89.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 78.32,
+              "y": 30.05,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 82.6,
+              "blocked_y": 30.3
+            },
+            {
+              "id": "s_2hQm9T",
+              "player": {
+                "id": "p_3jcKka",
+                "name": "Clement Bischoff",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f3d73219eeb0c3170eb900a007f6af2ce53f6fe6de0580447fdde7e5a3830c8.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 86.25,
+              "y": 46.17,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.86,
+              "blocked_y": 38.2
+            },
+            {
+              "id": "s_40ygBb",
+              "player": {
+                "id": "p_1ilVAh",
+                "name": "Tjaronn Chery",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/045fedb7864cd655455369f5d5cecbe1ac4532e7e84b8c2b66a405e869229c89.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 101.59,
+              "y": 33.85,
+              "expected_goals": 0.98,
+              "expected_goals_on_target": 1,
+              "is_on_target": true,
+              "goal_crossed_y": 31.87,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 54,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_0ole1N",
+              "player": {
+                "id": "p_3pBVyu",
+                "name": "Jamiro Monteiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/afa6007c7e670c1b7539c08e0bfa7f2255120683eae7778fdb9682eaca2fbf7c.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 77.98,
+              "y": 43.51,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 25.36,
+              "goal_crossed_z": 1.07,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 56,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_04ZY5D",
+              "player": {
+                "id": "p_4TgOXp",
+                "name": "Darko Nejašmić",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c160989a01716ce48b1c4c7faee73617a2c1009c3330374b8692a35d6e0adc4e.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 75.62,
+              "y": 37.77,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.17,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 1.3,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.44,
+              "blocked_y": 34.15,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_1IJqAm",
+              "player": {
+                "id": "p_3pBVyu",
+                "name": "Jamiro Monteiro",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/afa6007c7e670c1b7539c08e0bfa7f2255120683eae7778fdb9682eaca2fbf7c.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 83.5,
+              "y": 39.8,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 60,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 88.39,
+              "blocked_y": 38.54
+            },
+            {
+              "id": "s_4cGtlo",
+              "player": {
+                "id": "p_2jdcXz",
+                "name": "Bryan Linssen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1666c58ff51a421a2527917ebc3c992e2c49dee674a675ae625b6d8e8777b175.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 93.8,
+              "y": 44.84,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.87,
+              "is_on_target": true,
+              "goal_crossed_y": 30.95,
+              "goal_crossed_z": 1.75,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 64,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_3X84KM",
+              "player": {
+                "id": "p_2LoiA5",
+                "name": "Kaj Sierhuis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8bea3f95b12e488a094e3e4d21aaf342920c1f95331e3c0cc2895fe094f9df54.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 95.35,
+              "y": 30.49,
+              "expected_goals": 0.16,
+              "expected_goals_on_target": 0.62,
+              "is_on_target": true,
+              "goal_crossed_y": 30.8,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 67,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_3iE3JD",
+              "player": {
+                "id": "p_1wngMs",
+                "name": "Emre Mor",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e008135ffdc7cd0dcc66d6dcc1658d72b143f2515edf3111269662ae22831ee1.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 75.39,
+              "y": 33.24,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 5.67,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1lMRKA",
+              "player": {
+                "id": "p_4EqnMn",
+                "name": "Thomas Verheijdt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c6a63a121e861642604bb7177f84480ae1a7a413be5aead5752d2c88d8304337.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 96.61,
+              "y": 35.83,
+              "expected_goals": 0.47,
+              "expected_goals_on_target": 0.96,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.04,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 77,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0HUWtB",
+                "name": "Gonzalo Crettaz",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85313875f018a46299b85968b54f8d7c161f8ab349c132174beaf1675898ad8a.webp"
+              }
+            },
+            {
+              "id": "s_0pEPjE",
+              "player": {
+                "id": "p_24M29E",
+                "name": "Uriël van Aalst",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a7145767acd96784a86ac36a65fc2feb021e4560401e41e253b7afd8688150c2.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 94.58,
+              "y": 42.7,
+              "expected_goals": 0.39,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.71,
+              "goal_crossed_z": 1.3,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 83,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_1U3saN",
+              "player": {
+                "id": "p_3nTeWu",
+                "name": "Jaden Slory",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ded3b0efc69b4970abc5e5d8b28571167c3c836c38e13a07897149ce4f078d37.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 91.5,
+              "y": 31.41,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 83,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.31,
+              "blocked_y": 32.63
+            },
+            {
+              "id": "s_1Sl7oy",
+              "player": {
+                "id": "p_4Aweav",
+                "name": "Adam Tahaui",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d5e4ba5fff5bc84c2853c711b8fde5dead1f87135f3a804d1306c8e33c977704.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 91,
+              "y": 37.43,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 7,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 84,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1xKUqj",
+              "player": {
+                "id": "p_2LoiA5",
+                "name": "Kaj Sierhuis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8bea3f95b12e488a094e3e4d21aaf342920c1f95331e3c0cc2895fe094f9df54.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 97.76,
+              "y": 34.23,
+              "expected_goals": 0.23,
+              "expected_goals_on_target": 0.43,
+              "is_on_target": true,
+              "goal_crossed_y": 35.75,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_2nzAUq",
+              "player": {
+                "id": "p_1ilVAh",
+                "name": "Tjaronn Chery",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/045fedb7864cd655455369f5d5cecbe1ac4532e7e84b8c2b66a405e869229c89.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 83.95,
+              "y": 25.53,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.44,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.7,
+              "blocked_y": 30.29
+            },
+            {
+              "id": "s_195ZzF",
+              "player": {
+                "id": "p_1ilVAh",
+                "name": "Tjaronn Chery",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/045fedb7864cd655455369f5d5cecbe1ac4532e7e84b8c2b66a405e869229c89.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 91.7,
+              "y": 44.07,
+              "expected_goals": 0.28,
+              "expected_goals_on_target": 0.27,
+              "is_on_target": true,
+              "goal_crossed_y": 33.24,
+              "goal_crossed_z": 0.82,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 88,
+              "event_type": "AttemptSaved",
+              "blocked_x": 96.22,
+              "blocked_y": 41.6,
+              "keeper": {
+                "id": "p_1b4Iy8",
+                "name": "Karst de Leeuw",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/748db2be8072025ae8f80b468ee69cf5fb2d6689968227a0c1ef3b92df30ddb3.webp"
+              }
+            },
+            {
+              "id": "s_14IxtC",
+              "player": {
+                "id": "p_0asHFE",
+                "name": "Bram Nuytinck",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/49dc96f565e17c6b7d5e3fcc3b0a03801a80e64d15feb846c2a03b93e833e179.webp"
+              },
+              "team_id": "t_20mGQ4",
+              "x": 95.83,
+              "y": 31.18,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 50.24,
+              "goal_crossed_z": 2.05,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 89,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0wU06s",
+              "player": {
+                "id": "p_24M29E",
+                "name": "Uriël van Aalst",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a7145767acd96784a86ac36a65fc2feb021e4560401e41e253b7afd8688150c2.webp"
+              },
+              "team_id": "t_0Y6Ely",
+              "x": 94.48,
+              "y": 46.24,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.21,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.8,
+              "blocked_y": 44,
+              "minute_added": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

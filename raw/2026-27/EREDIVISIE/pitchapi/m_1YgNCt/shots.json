@@ -1,0 +1,583 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_1YgNCt/shots",
+  "fetched_at": "2026-12-26T15:30:03.157657+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_1YgNCt",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_4dAyoU",
+              "player": {
+                "id": "p_2NyWHJ",
+                "name": "Mexx Meerdink",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85fa4c585704e75a85fc1464318ce1cd69a28ee3971b4bf3d4f2ffd695f99551.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 95.35,
+              "y": 37.51,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0.33,
+              "is_on_target": true,
+              "goal_crossed_y": 36.44,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_0UN3jO",
+              "player": {
+                "id": "p_0B1H5G",
+                "name": "Rui Mendes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2e7ee0fde6dd3eb9a72847eb7af126e0d3f4a06a87bb79b909b73553e8731cc2.webp"
+              },
+              "team_id": "t_0OrDTY",
+              "x": 81.58,
+              "y": 22.81,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.38,
+              "goal_crossed_z": 1.79,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 28,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 32.93,
+              "keeper": {
+                "id": "p_060HKh",
+                "name": "Jari De Busser",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/12bd0b0c6e59164960e1fffdc00b38ce8658b87f9d22efcb6690035d6611801c.webp"
+              }
+            },
+            {
+              "id": "s_0gX5PV",
+              "player": {
+                "id": "p_3dpeP3",
+                "name": "Valdemar Byskov",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/af4680adb3fa7f14f00a1b964359c24ec6dffddf401054166c2d003c5f9fe9a9.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.61,
+              "y": 26.69,
+              "expected_goals": 0.36,
+              "expected_goals_on_target": 0.18,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 30,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.34,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_0BdH7R",
+              "player": {
+                "id": "p_01s8si",
+                "name": "Sem Valk",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/942d067c363c32102861050c43584f9c648f1598e5ccbe525b9c2bfaa23e4bf8.webp"
+              },
+              "team_id": "t_0OrDTY",
+              "x": 90.7,
+              "y": 32.55,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 10.23,
+              "goal_crossed_z": 0.18,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "ThrowInSetPiece",
+              "minute": 30,
+              "event_type": "Miss",
+              "blocked_x": 93.1,
+              "blocked_y": 28.29
+            },
+            {
+              "id": "s_1VnYkj",
+              "player": {
+                "id": "p_4Cd0jw",
+                "name": "Calvin Stengs",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/be2c6bdd1404be671842d86a45126f60c97def9ebfefb330247c35954bbfd5fb.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 77.53,
+              "y": 35.45,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.14,
+              "goal_crossed_z": 0.62,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "Miss"
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_39Y8Wv",
+              "player": {
+                "id": "p_2NyWHJ",
+                "name": "Mexx Meerdink",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/85fa4c585704e75a85fc1464318ce1cd69a28ee3971b4bf3d4f2ffd695f99551.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 100.92,
+              "y": 33.08,
+              "expected_goals": 0.7,
+              "expected_goals_on_target": 0.29,
+              "is_on_target": true,
+              "goal_crossed_y": 33.47,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 55,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 33.31,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_3BJgxI",
+              "player": {
+                "id": "p_0GSVYp",
+                "name": "Ro-Zangelo Daal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a789fffe4773f6e4dc4de8a9f98ddb715e146c76247ba141b153784d6d0777d.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 90.9,
+              "y": 41.06,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 34.92,
+              "goal_crossed_z": 1.34,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 58,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_47p4nE",
+              "player": {
+                "id": "p_3WDi9X",
+                "name": "Kees Smit",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d1341186ac294b2acc93be79b5fdb5c722e8865fa9c55b5382b5879a8f0045f8.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 82.71,
+              "y": 42.52,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.89,
+              "blocked_y": 36.52,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_3Gs4yu",
+              "player": {
+                "id": "p_0GSVYp",
+                "name": "Ro-Zangelo Daal",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6a789fffe4773f6e4dc4de8a9f98ddb715e146c76247ba141b153784d6d0777d.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 74.6,
+              "y": 32.4,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 44.56,
+              "goal_crossed_z": 3.26,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 66,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2mUw4J",
+              "player": {
+                "id": "p_3EGFFh",
+                "name": "Ayoub Oufkir",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/9c4ab7383d268218c51a6714fa104fa43dceaf4a810ca326486b86ac5c56d3bc.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 94,
+              "y": 21.2,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.03,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 0.12,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 72,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 32.63,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_3oySSJ",
+              "player": {
+                "id": "p_3CY5iX",
+                "name": "Weslley Pinto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a4d2d4965f43deb6daef917a9f9a569c366a0af0ee18a44a6bc706d5d99936.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 88.29,
+              "y": 20.57,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.54,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.4,
+              "blocked_y": 23.72
+            },
+            {
+              "id": "s_2Rka62",
+              "player": {
+                "id": "p_2Vn16K",
+                "name": "Lewis Schouten",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/68dfb69528ff0e40e638ba37f7b925a510f0e2e51e6868237f518d33b052ec0a.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 95.64,
+              "y": 25.65,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 44.84,
+              "goal_crossed_z": 1.07,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 74,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1c6cBm",
+              "player": {
+                "id": "p_3WDi9X",
+                "name": "Kees Smit",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d1341186ac294b2acc93be79b5fdb5c722e8865fa9c55b5382b5879a8f0045f8.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 101.97,
+              "y": 26.23,
+              "expected_goals": 0.3,
+              "expected_goals_on_target": 0.77,
+              "is_on_target": true,
+              "goal_crossed_y": 36.36,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 75,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 29.46,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_1tzmLL",
+              "player": {
+                "id": "p_0wwHWN",
+                "name": "Mateo Chávez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a87bed14b5f305f48c734bc7b070738c5180990f465e329a6919e351c477fa24.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 93,
+              "y": 40.22,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0.29,
+              "is_on_target": true,
+              "goal_crossed_y": 35.53,
+              "goal_crossed_z": 0.57,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_1WgBEO",
+              "player": {
+                "id": "p_0wwHWN",
+                "name": "Mateo Chávez",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a87bed14b5f305f48c734bc7b070738c5180990f465e329a6919e351c477fa24.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 96.61,
+              "y": 37.43,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 29.63,
+              "goal_crossed_z": 5.43,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 82,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_07pQRe",
+              "player": {
+                "id": "p_4BtNlQ",
+                "name": "Abdelnor Soualhia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2cec055fc145ac22847b337ac445a2e045339509fae499cd24d212d9f15a61a1.webp"
+              },
+              "team_id": "t_0OrDTY",
+              "x": 96.61,
+              "y": 30.95,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.46,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 85,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.78,
+              "blocked_y": 34
+            },
+            {
+              "id": "s_0C2rnQ",
+              "player": {
+                "id": "p_1Ywcg7",
+                "name": "Prince Aning",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/828ed96cabfee2acf1e083e06b2c6b37d0b4a71941b401a9d90106c6f03aa75e.webp"
+              },
+              "team_id": "t_0OrDTY",
+              "x": 96.32,
+              "y": 37.74,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 64.39,
+              "goal_crossed_z": 0.44,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 85,
+              "event_type": "Miss",
+              "blocked_x": 95.25,
+              "blocked_y": 42.52
+            },
+            {
+              "id": "s_4dj7zv",
+              "player": {
+                "id": "p_3CY5iX",
+                "name": "Weslley Pinto",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/73a4d2d4965f43deb6daef917a9f9a569c366a0af0ee18a44a6bc706d5d99936.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 92.1,
+              "y": 32.4,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.25,
+              "is_on_target": true,
+              "goal_crossed_y": 35.91,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 86,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.01,
+              "blocked_y": 33.85,
+              "keeper": {
+                "id": "p_27EEXB",
+                "name": "Ronald Koeman",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e15f0c68a9c39fe0e3787eb2ada20dcfcda83db7a86781db4418bb86d6e42e44.webp"
+              }
+            },
+            {
+              "id": "s_4MykiJ",
+              "player": {
+                "id": "p_3WDi9X",
+                "name": "Kees Smit",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d1341186ac294b2acc93be79b5fdb5c722e8865fa9c55b5382b5879a8f0045f8.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 95.45,
+              "y": 23.3,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.62,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.99,
+              "blocked_y": 24.96,
+              "minute_added": 2
+            },
+            {
+              "id": "s_22p4yQ",
+              "player": {
+                "id": "p_1xUI2Y",
+                "name": "Jizz Hornkamp",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/b042ad133e1d3626b04fe5f26a48c00fb8e4ed32b8dab3693a9ebb1a1f03f4df.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 90.1,
+              "y": 30.95,
+              "expected_goals": 0.06,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93,
+              "blocked_y": 31.41,
+              "minute_added": 2
+            },
+            {
+              "id": "s_3pWar1",
+              "player": {
+                "id": "p_3WDi9X",
+                "name": "Kees Smit",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d1341186ac294b2acc93be79b5fdb5c722e8865fa9c55b5382b5879a8f0045f8.webp"
+              },
+              "team_id": "t_1cDwJb",
+              "x": 94,
+              "y": 37.43,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 37.72,
+              "goal_crossed_z": 7,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

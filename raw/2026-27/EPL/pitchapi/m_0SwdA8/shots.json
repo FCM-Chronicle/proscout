@@ -1,0 +1,718 @@
+{
+  "url": "https://api.pitchapi.dev/v1/matches/m_0SwdA8/shots",
+  "fetched_at": "2026-12-26T17:27:22.501691+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "data": {
+    "data": {
+      "match_id": "m_0SwdA8",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_3t5cVL",
+              "player": {
+                "id": "p_1gjdst",
+                "name": "Jean-Philippe Mateta",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4de2ec92cd589f4f7ec25f507ce91e5056717bd867764bd8529b7aa18ce7ec2.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 83.72,
+              "y": 37.72,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.45,
+              "is_on_target": true,
+              "goal_crossed_y": 31.33,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 13,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3YwFnk",
+                "name": "Zion Suzuki",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0fe3fe9b5a4a05e7373e4ee4124e7eed19df8118ea0bce89947501af49f8f8c9.webp"
+              }
+            },
+            {
+              "id": "s_0bcPUu",
+              "player": {
+                "id": "p_3giUjN",
+                "name": "Nicolas Jackson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7beff16265daaa054beae366aa55851b4fe81e2f9f8a78663a7b3507f92fdfe7.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 80.12,
+              "y": 36.82,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 31.79,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 82.03,
+              "blocked_y": 36.52
+            },
+            {
+              "id": "s_3XKpKI",
+              "player": {
+                "id": "p_49VLdA",
+                "name": "Emiliano Buendía",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/da4017d3bbe2e08ad672e3b48c27cae4c08d0002fd6a37eae14d9d1d8420d8a4.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 90.8,
+              "y": 33.62,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.63,
+              "goal_crossed_z": 5.43,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 21,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4UHf9D",
+              "player": {
+                "id": "p_3giUjN",
+                "name": "Nicolas Jackson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7beff16265daaa054beae366aa55851b4fe81e2f9f8a78663a7b3507f92fdfe7.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 93.9,
+              "y": 24.28,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.64,
+              "goal_crossed_z": 0.89,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 23,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1wwUZn",
+              "player": {
+                "id": "p_0QgSKb",
+                "name": "Pau Torres",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/cbf9088b30624079156a740874a033a27ddd4a1c97a43f97ba8280891ae3191b.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 98.54,
+              "y": 34.76,
+              "expected_goals": 0.37,
+              "expected_goals_on_target": 0.25,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 1.18,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 26,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.1,
+              "blocked_y": 34.31,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_1z06tY",
+              "player": {
+                "id": "p_4WMacA",
+                "name": "Johan Manzambi",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f04f43a60c2fff8a756e79f91bcf86b70fdeac02a9f9919fcb30bbe8b9f43ba5.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 86.67,
+              "y": 19.02,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.89,
+              "goal_crossed_z": 1.16,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 26,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4aqLRf",
+              "player": {
+                "id": "p_49VLdA",
+                "name": "Emiliano Buendía",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/da4017d3bbe2e08ad672e3b48c27cae4c08d0002fd6a37eae14d9d1d8420d8a4.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 74.49,
+              "y": 33.16,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FreeKick",
+              "minute": 31,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 85.82,
+              "blocked_y": 33.7
+            },
+            {
+              "id": "s_4IlEdW",
+              "player": {
+                "id": "p_2xoong",
+                "name": "Yéremi Pino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a24f35bacdaa6bfec1d656bdb2876a458143e2b2639f3205b53950627b50d11b.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 99.02,
+              "y": 21.9,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.23,
+              "is_on_target": true,
+              "goal_crossed_y": 36.59,
+              "goal_crossed_z": 0.08,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3YwFnk",
+                "name": "Zion Suzuki",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0fe3fe9b5a4a05e7373e4ee4124e7eed19df8118ea0bce89947501af49f8f8c9.webp"
+              }
+            },
+            {
+              "id": "s_45bTGP",
+              "player": {
+                "id": "p_1gjdst",
+                "name": "Jean-Philippe Mateta",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4de2ec92cd589f4f7ec25f507ce91e5056717bd867764bd8529b7aa18ce7ec2.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 97.86,
+              "y": 30.95,
+              "expected_goals": 0.25,
+              "expected_goals_on_target": 0.75,
+              "is_on_target": true,
+              "goal_crossed_y": 30.95,
+              "goal_crossed_z": 0.61,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 42,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3YwFnk",
+                "name": "Zion Suzuki",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0fe3fe9b5a4a05e7373e4ee4124e7eed19df8118ea0bce89947501af49f8f8c9.webp"
+              }
+            },
+            {
+              "id": "s_40ap5h",
+              "player": {
+                "id": "p_05Kbzt",
+                "name": "Ian Maatsen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8952866bd2dab41a70b603dfc6f81c3eaaafbf622c4cff37cd1330ab26fda736.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 86.03,
+              "y": 31.1,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.75,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 34,
+              "minute_added": 4,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_3tC3Bc",
+              "player": {
+                "id": "p_0ClNLd",
+                "name": "Taylor Harwood-Bellis",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/743971cf684af4a530f0cabd15861298adf7a3a73ba365ed6b93e190b45689a4.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 95.93,
+              "y": 44.21,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.47,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.28,
+              "blocked_y": 42.64,
+              "minute_added": 1
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_3WEFK6",
+              "player": {
+                "id": "p_49VLdA",
+                "name": "Emiliano Buendía",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/da4017d3bbe2e08ad672e3b48c27cae4c08d0002fd6a37eae14d9d1d8420d8a4.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 80.01,
+              "y": 42.93,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.63,
+              "goal_crossed_z": 0.44,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 47,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4YD3kr",
+              "player": {
+                "id": "p_3gdecS",
+                "name": "John McGinn",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/d513c48a07b4f74df1182bcd6d142889583eaf22be0c649111fb5e77eb8be599.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 84.29,
+              "y": 19.23,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.8,
+              "goal_crossed_z": 3.38,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 48,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2A4q0D",
+              "player": {
+                "id": "p_179WVr",
+                "name": "João Gomes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f357763473585a27e591323020d8a6b7e5a8eb0edb5585cf3bb959e9ddefbc5d.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 89.2,
+              "y": 34.31,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.29,
+              "goal_crossed_z": 1.7,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 49,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0VI7Ph",
+              "player": {
+                "id": "p_3xRkyt",
+                "name": "Ibrahim Mbaye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1eefd5b3e216ef926f55ec60e0b7496f9482e2829d9a7eb47a3bb3fc16355abc.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 102.44,
+              "y": 46.03,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 18.04,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 51,
+              "event_type": "Miss",
+              "blocked_x": 103.58,
+              "blocked_y": 37.28
+            },
+            {
+              "id": "s_1iCQBj",
+              "player": {
+                "id": "p_3giUjN",
+                "name": "Nicolas Jackson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/7beff16265daaa054beae366aa55851b4fe81e2f9f8a78663a7b3507f92fdfe7.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 97.96,
+              "y": 37.95,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.3,
+              "goal_crossed_z": 1.61,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 51,
+              "event_type": "Miss",
+              "blocked_x": 103.2,
+              "blocked_y": 38.79
+            },
+            {
+              "id": "s_1eb9YQ",
+              "player": {
+                "id": "p_1gE7Gs",
+                "name": "Darío Osorio",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/936d3daf82c6ff9b1781155dc5ed3db1644b4a07aad758cd5c9173cac1987704.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 89.3,
+              "y": 22.74,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 44.42,
+              "goal_crossed_z": 6.51,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 57,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2RBdLt",
+              "player": {
+                "id": "p_3FRiNW",
+                "name": "Alysson Edward",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2adc596f5c532abf932daf01ef06d117fc2593c8483f8673cdc933a7efccf80.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 92.5,
+              "y": 20.71,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 60,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.64,
+              "blocked_y": 23.72
+            },
+            {
+              "id": "s_2ibZcq",
+              "player": {
+                "id": "p_3xRkyt",
+                "name": "Ibrahim Mbaye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1eefd5b3e216ef926f55ec60e0b7496f9482e2829d9a7eb47a3bb3fc16355abc.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 85.39,
+              "y": 50.17,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 28.12,
+              "goal_crossed_z": 4.46,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 60,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0SOjZN",
+              "player": {
+                "id": "p_4U79m4",
+                "name": "Victor Nilsson Lindelöf",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/33c53b55aa64c42207acc746a2b16c86967eb1600a50118f51c18ac2625e2472.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 101.3,
+              "y": 26,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.09,
+              "is_on_target": true,
+              "goal_crossed_y": 32.32,
+              "goal_crossed_z": 1.01,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "SetPiece",
+              "minute": 62,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 31.1,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_4dfJco",
+              "player": {
+                "id": "p_27qlxE",
+                "name": "Leon Goretzka",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f0dcde9ffe03f1f80728946d3daa57aab941b087a2478edf4d4526ccfcc178ef.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 97.96,
+              "y": 30.24,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.26,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 63,
+              "event_type": "AttemptSaved",
+              "blocked_x": 102.82,
+              "blocked_y": 32.63,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_3ZyWtA",
+              "player": {
+                "id": "p_3FRiNW",
+                "name": "Alysson Edward",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2adc596f5c532abf932daf01ef06d117fc2593c8483f8673cdc933a7efccf80.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 92.1,
+              "y": 20.57,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 73,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.8,
+              "blocked_y": 25.24
+            },
+            {
+              "id": "s_34VtZR",
+              "player": {
+                "id": "p_27qlxE",
+                "name": "Leon Goretzka",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f0dcde9ffe03f1f80728946d3daa57aab941b087a2478edf4d4526ccfcc178ef.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 89.6,
+              "y": 30.28,
+              "expected_goals": 0.12,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 97.47,
+              "blocked_y": 32.09
+            },
+            {
+              "id": "s_3tnrKI",
+              "player": {
+                "id": "p_1gjdst",
+                "name": "Jean-Philippe Mateta",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f4de2ec92cd589f4f7ec25f507ce91e5056717bd867764bd8529b7aa18ce7ec2.webp"
+              },
+              "team_id": "t_4bz4EP",
+              "x": 95.35,
+              "y": 32.25,
+              "expected_goals": 0.14,
+              "expected_goals_on_target": 0.15,
+              "is_on_target": true,
+              "goal_crossed_y": 33.92,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "AttemptSaved",
+              "blocked_x": 98.63,
+              "blocked_y": 32.47,
+              "keeper": {
+                "id": "p_3YwFnk",
+                "name": "Zion Suzuki",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0fe3fe9b5a4a05e7373e4ee4124e7eed19df8118ea0bce89947501af49f8f8c9.webp"
+              }
+            },
+            {
+              "id": "s_19howT",
+              "player": {
+                "id": "p_3FRiNW",
+                "name": "Alysson Edward",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a2adc596f5c532abf932daf01ef06d117fc2593c8483f8673cdc933a7efccf80.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 101.87,
+              "y": 22.25,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.34,
+              "is_on_target": true,
+              "goal_crossed_y": 31.56,
+              "goal_crossed_z": 1.67,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 79,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_1igmvC",
+              "player": {
+                "id": "p_2J3fmy",
+                "name": "Brian Madjo",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/744166ddb146163779ec6ee0a3305ee0421ae14109e953520fc8a291d5fcf5dd.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 99.78,
+              "y": 33.77,
+              "expected_goals": 0.41,
+              "expected_goals_on_target": 0.78,
+              "is_on_target": true,
+              "goal_crossed_y": 35.22,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 84,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            },
+            {
+              "id": "s_2hdfP9",
+              "player": {
+                "id": "p_3xRkyt",
+                "name": "Ibrahim Mbaye",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1eefd5b3e216ef926f55ec60e0b7496f9482e2829d9a7eb47a3bb3fc16355abc.webp"
+              },
+              "team_id": "t_4RqKpo",
+              "x": 92.8,
+              "y": 43.16,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0.42,
+              "is_on_target": true,
+              "goal_crossed_y": 31.71,
+              "goal_crossed_z": 0.98,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 5,
+              "keeper": {
+                "id": "p_0T4t92",
+                "name": "Dean Henderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6fa0ca74b924b0ab5d51b0465e3b2f299e96ba87eeb065c06fc7bfb37b1ebd76.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
